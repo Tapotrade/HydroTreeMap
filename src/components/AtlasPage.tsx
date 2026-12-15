@@ -3,6 +3,7 @@ import data from '../../data/river-atlas.json'
 import { type Atlas, type AtlasBasin, type RiverNode, riverTree, searchRivers, slugOf } from '../lib/atlas.ts'
 import { AtlasMap } from './AtlasMap.tsx'
 import './AtlasPage.css'
+import { AtlasSheets } from './AtlasSheets.tsx'
 import './SummaryBar.css'
 import { Footer } from './Footer.tsx'
 
@@ -74,7 +75,10 @@ export default function AtlasPage({ slug }: { slug: string }) {
         </nav>
 
         <main className="atlas-main">
-          <AtlasMap basins={atlas.basins} current={basin} />
+          <div className="atlas-top">
+            <AtlasMap basins={atlas.basins} current={basin} />
+            <AtlasSheets key={basin.name} basin={basin} />
+          </div>
           <BasinView key={basin.name} basin={basin} />
           <p className="atlas-source">
             <strong>Source:</strong> {atlas.source.title}, {atlas.source.publisher}. {atlas.source.note}{' '}
@@ -167,6 +171,7 @@ function RiverItem({ node }: { node: RiverNode }) {
   const { river, children } = node
   const facts = [
     river.length && ['Length', river.length],
+    river.tableLength && ['Length in table', river.tableLength],
     river.area && ['Catchment', river.area],
     river.at && ['Joins at', river.at],
     river.china && ['In China', river.china],

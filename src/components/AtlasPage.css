@@ -32,8 +32,18 @@
 }
 .atlas-nav a span { font-size: 0.85rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .atlas-nav a:hover { background: var(--card); }
-.atlas-nav a[aria-current='page'] { color: #fff; background: var(--water-deep); }
-.atlas-nav a[aria-current='page'] span { color: #c8dfe7; }
+.atlas-nav a[aria-current='page'] { font-weight: 600; color: var(--brand-strong); background: var(--brand-soft); border-radius: 0 6px 6px 0; box-shadow: none; }
+.atlas-nav a { position: relative; }
+.atlas-nav a[aria-current='page']::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--brand);
+}
+.atlas-nav a[aria-current='page'] span { color: var(--brand-strong); }
 .atlas-results a { flex-direction: column; gap: 0; }
 .atlas-empty { padding: 7px 10px; color: var(--ink-soft); }
 
@@ -51,6 +61,7 @@
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 10px;
+  box-shadow: var(--shadow);
 }
 .atlas-main h3 { margin: 0 0 6px; font-size: 1.05rem; }
 .section-hint { margin-bottom: 12px; font-size: 0.85rem; color: var(--ink-soft); }
@@ -63,8 +74,8 @@
   background: var(--ground);
   border-radius: 8px;
 }
-.river-tree > li > .river { color: #fff; background: var(--water-deep); }
-.river-tree > li > .river :is(dt, .river-note) { color: #c8dfe7; }
+.river-tree > li > .river { color: #fff; background: var(--node-basin); }
+.river-tree > li > .river :is(dt, .river-note) { color: var(--on-dark-soft); }
 .river-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; }
 .river-name .badge { margin: 0; }
 .river-facts { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 2px; font-size: 0.85rem; }
@@ -80,7 +91,7 @@
 .features dd { font-size: 0.92rem; overflow-wrap: anywhere; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chips li { padding: 2px 10px; font-size: 0.88rem; background: #d3e7ed; border-radius: 99px; }
+.chips li { padding: 2px 10px; font-size: 0.88rem; background: var(--node-sub); border: 1px solid var(--node-sub-line); border-radius: 99px; }
 .plain-list { display: grid; gap: 3px; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 
 .atlas-source { margin-top: 24px; font-size: 0.82rem; color: var(--ink-soft); }
@@ -95,25 +106,68 @@
   .features div { grid-template-columns: 1fr; gap: 0; }
 }
 
-/* ---------- Sketch map of Nepal (AtlasMap.tsx) ---------- */
-.atlas-map {
-  margin: 0 0 20px;
+/* ---------- Map and atlas pages, side by side on wide screens ---------- */
+.atlas-top { display: grid; grid-template-columns: 1fr; gap: 16px; margin-bottom: 20px; }
+@media (min-width: 1200px) {
+  .atlas-top { grid-template-columns: 1fr 1fr; align-items: start; }
+}
+
+/* ---------- The atlas's own pages (AtlasSheets.tsx) ---------- */
+.atlas-sheets {
+  margin: 0;
   padding: 12px 16px;
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.sheet-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.sheet-tab {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.sheet-tab span { color: var(--ink-faint); }
+.sheet-tab:hover { border-color: var(--brand); }
+.sheet-tab[aria-pressed='true'] { font-weight: 600; color: #fff; background: var(--brand-button); border-color: var(--brand-button); }
+.sheet-tab[aria-pressed='true'] span { color: #fff; }
+.sheet-frame { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: zoom-in; }
+.sheet-frame img { display: block; width: 100%; height: auto; }
+.atlas-sheets figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.atlas-sheets figcaption span { margin-right: auto; }
+.atlas-sheets figcaption a { color: var(--brand-strong); font-weight: 600; }
+
+/* ---------- Sketch map of Nepal (AtlasMap.tsx) ---------- */
+.atlas-map {
+  margin: 0;
+  padding: 12px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
 }
 .atlas-map > svg { display: block; width: 100%; max-height: 420px; }
-.map-nepal { fill: #e3eef1; stroke: var(--water-deep); stroke-width: 1.5; stroke-linejoin: round; }
+.map-nepal { fill: var(--node-sub); stroke: var(--ink-faint); stroke-width: 1.5; stroke-linejoin: round; }
 .map-compass { font-size: 16px; letter-spacing: 0.4em; fill: var(--ink-faint); }
-.map-extent { fill: rgb(31 122 153 / 0.12); stroke: var(--water); stroke-width: 1.5; stroke-dasharray: 5 4; }
-.pin-dot { fill: var(--water); stroke: #fff; stroke-width: 2; }
-.pin-dot.block { fill: #b07a00; }
+.map-extent { fill: rgb(236 70 0 / 0.08); stroke: var(--brand); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.pin-dot { fill: var(--node-basin); stroke: #fff; stroke-width: 2; }
+.pin-dot.block { fill: #c27c0e; }
 .pin-approx { fill: none; stroke: var(--ink-soft); stroke-width: 1.2; stroke-dasharray: 2 2; }
 .map-pin text { font-size: 17px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
-.map-pin:hover .pin-dot, .map-pin:focus-visible .pin-dot { fill: var(--water-deep); }
-.map-pin[aria-current='page'] .pin-dot { fill: var(--water-deep); stroke: #fff; stroke-width: 3; r: 9; }
-.map-pin[aria-current='page'] text { font-size: 20px; fill: var(--water-deep); }
+.map-pin:hover .pin-dot, .map-pin:focus-visible .pin-dot { fill: var(--brand); }
+.map-pin[aria-current='page'] .pin-dot { fill: var(--brand); stroke: #fff; stroke-width: 3; r: 9; }
+.map-pin[aria-current='page'] text { font-size: 20px; fill: var(--brand-strong); }
 .atlas-map figcaption {
   display: flex;
   flex-wrap: wrap;

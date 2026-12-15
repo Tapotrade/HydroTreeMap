@@ -20,14 +20,10 @@ export const NEPAL_OUTLINE: [number, number][] = [
  */
 export const BOUNDS_OVERRIDES: Record<string, { bounds: Bounds; reason: string }> = {
   Gandaki: {
+    // The atlas's table repeats Babai's longitudes here, so the data keeps only the latitudes.
     // Latitudes are the atlas's; longitudes are a rough reading of its River System map.
     bounds: { west: 82.88, east: 85.8, south: 27.35, north: 29.33 },
-    reason: 'The atlas prints Babai\'s longitudes for Gandaki, so its east-west extent here is approximate.',
-  },
-  Kankai: {
-    // The table misprints the first latitude; the basin's text gives 26° 26' 11".
-    bounds: { west: 87.68, east: 88.136, south: 26.436, north: 27.107 },
-    reason: 'Latitude taken from the atlas text, as the table misprints it.',
+    reason: 'East-west extent read from the atlas\'s River System map, so it is approximate.',
   },
 }
 

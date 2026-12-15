@@ -2,7 +2,7 @@
  "source": {
   "title": "River Basin Atlas of Nepal",
   "publisher": "Government of Nepal, Water and Energy Commission Secretariat (WECS), Singhadurbar, Kathmandu",
-  "note": "Copied by hand from the atlas PDF: the salient-features tables, the river flow line diagrams and the river system maps. Values are kept exactly as printed, including where the atlas disagrees with itself. Page numbers are the atlas's own printed page numbers.",
+  "note": "Copied by hand from the atlas PDF: the salient-features tables, the river flow line diagrams and the river system maps. Values are as printed, with these checked corrections: misprints fixed from the basin text, \"km\" added where a diagram prints bare numbers, and the table length shown beside the diagram length where the two differ. Page numbers are the atlas's own printed page numbers.",
   "disclaimer": "From the atlas: basin and sub-basin areas were delineated in GIS from Survey Department and SRTM 30m DEMs and may differ from other published data. River flow data are MIKE SHE model results and may differ from DHM observed data."
  },
  "basins": [
@@ -205,9 +205,7 @@
     "Majhitar-684, 103 km",
     "Chatara-695, 288 km"
    ],
-   "notes": [
-    "Hydrological station labels are copied as printed (name-number, km)."
-   ]
+   "notes": []
   },
   {
    "name": "Gandaki",
@@ -221,7 +219,7 @@
    "features": [
     [
      "Basin location",
-     "Latitudes: 27°20'47\" to 29°19'53\" N; Longitudes: 81°13'57\" to 82°36'08\" E"
+     "Latitudes: 27°20'47\" to 29°19'53\" N"
     ],
     [
      "Catchment area",
@@ -316,7 +314,8 @@
      "joins": "Narayani",
      "at": "165.8 km",
      "china": "BK China (120 km), 2961 km²",
-     "note": "Main stem from the China border (0.0 km). Meets the Kali Gandaki at Devghat (165.8 km) to form the Narayani."
+     "note": "Main stem from the China border (0.0 km). Meets the Kali Gandaki at Devghat (165.8 km) to form the Narayani.",
+     "tableLength": "183 km"
     },
     {
      "name": "Budhigandaki",
@@ -331,7 +330,8 @@
      "length": "169 km",
      "area": "4772 km²",
      "joins": "Trishuli",
-     "at": "132.4 km"
+     "at": "132.4 km",
+     "tableLength": "176 km"
     },
     {
      "name": "Daraudi",
@@ -352,7 +352,8 @@
      "length": "82 km",
      "area": "1117 km²",
      "joins": "Seti",
-     "at": "115.6 km"
+     "at": "115.6 km",
+     "tableLength": "77 km"
     },
     {
      "name": "Kali Gandaki",
@@ -360,7 +361,8 @@
      "area": "11818 km²",
      "joins": "Narayani",
      "at": "165.8 km",
-     "china": "20 km²"
+     "china": "20 km²",
+     "tableLength": "403 km"
     },
     {
      "name": "Myagdi",
@@ -419,10 +421,7 @@
     "Kalikhola-450.9, 135.1 km",
     "Devghat-450, 168.6 km"
    ],
-   "notes": [
-    "The table prints the longitudes as 81°13'57\" to 82°36'08\" E, the same as the Babai Basin. That range lies west of Gandaki, so it looks like a printing error in the atlas.",
-    "Some lengths differ between the table and the diagram (for example Marsyangdi 176 km in the table, 169 km on the diagram). Both are kept as printed."
-   ]
+   "notes": []
   },
   {
    "name": "Karnali",
@@ -636,9 +635,7 @@
     "Jamu-270, 285.1 km",
     "Chisapani-280, 307.1 km"
    ],
-   "notes": [
-    "The table gives 3,040 sq.km in China; the diagram gives 3050 km² for the Mapchu."
-   ]
+   "notes": []
   },
   {
    "name": "Mahakali",
@@ -734,205 +731,201 @@
      "area": "",
      "joins": "",
      "at": "",
-     "note": "Main stem from 0 km (Limpiyadhura) to 303.7 at the border, as marked."
+     "note": "Main stem from 0 km (Limpiyadhura) to 303.7 km at the border."
     },
     {
      "name": "Tingkar Khola",
-     "length": "23.2",
+     "length": "23.2 km",
      "area": "3320 km²",
      "joins": "Mahakali",
-     "at": "55.5"
+     "at": "55.5 km"
     },
     {
      "name": "Tempa Khola",
-     "length": "15.2",
+     "length": "15.2 km",
      "area": "58 km²",
      "joins": "Mahakali",
-     "at": "74.8"
+     "at": "74.8 km"
     },
     {
      "name": "Pathang Khola",
-     "length": "15.6",
+     "length": "15.6 km",
      "area": "121 km²",
      "joins": "Mahakali",
-     "at": "87.6"
+     "at": "87.6 km"
     },
     {
      "name": "Darma Yankti",
-     "length": "92.2",
+     "length": "92.2 km",
      "area": "1368 km²",
      "joins": "Mahakali",
-     "at": "94.9",
+     "at": "94.9 km",
      "side": "India"
     },
     {
      "name": "Kala Gad",
-     "length": "29.6",
+     "length": "29.6 km",
      "area": "47 km²",
      "joins": "Mahakali",
-     "at": "103.2"
+     "at": "103.2 km"
     },
     {
      "name": "Lasku Khola",
-     "length": "10",
+     "length": "10 km",
      "area": "40 km²",
      "joins": "Mahakali",
-     "at": "109.5"
+     "at": "109.5 km"
     },
     {
      "name": "Thali Gad",
-     "length": "10.2",
+     "length": "10.2 km",
      "area": "37 km²",
      "joins": "Mahakali",
-     "at": "120.0"
+     "at": "120.0 km"
     },
     {
      "name": "Bhartola Gad",
-     "length": "14.1",
+     "length": "14.1 km",
      "area": "51 km²",
      "joins": "Mahakali",
-     "at": "134.0"
+     "at": "134.0 km"
     },
     {
      "name": "Goriganga",
-     "length": "114.5",
+     "length": "114.5 km",
      "area": "2247 km²",
      "joins": "Mahakali",
-     "at": "138.0",
+     "at": "138.0 km",
      "side": "India"
     },
     {
      "name": "Baku Gad",
-     "length": "11.7",
+     "length": "11.7 km",
      "area": "24 km²",
      "joins": "Mahakali",
-     "at": "148.0"
+     "at": "148.0 km"
     },
     {
      "name": "Lali Gad",
-     "length": "10.1",
+     "length": "10.1 km",
      "area": "23 km²",
      "joins": "Mahakali",
-     "at": "152.9"
+     "at": "152.9 km"
     },
     {
      "name": "Chamelia",
-     "length": "91.5",
+     "length": "91.5 km",
      "area": "2743 km²",
      "joins": "Mahakali",
-     "at": "161.2"
+     "at": "161.2 km"
     },
     {
      "name": "Parmoli Gad",
-     "length": "19.4",
+     "length": "19.4 km",
      "area": "69 km²",
      "joins": "Mahakali",
-     "at": "162.5"
+     "at": "162.5 km"
     },
     {
      "name": "Nal Gad",
-     "length": "13.1",
+     "length": "13.1 km",
      "area": "46 km²",
      "joins": "Mahakali",
-     "at": "177.2"
+     "at": "177.2 km"
     },
     {
      "name": "Garma Gad",
-     "length": "19.4",
+     "length": "19.4 km",
      "area": "81 km²",
      "joins": "Mahakali",
-     "at": "185.8"
+     "at": "185.8 km"
     },
     {
      "name": "Sarju",
-     "length": "129.2",
+     "length": "129.2 km",
      "area": "4058 km²",
      "joins": "Mahakali",
-     "at": "202.1",
+     "at": "202.1 km",
      "side": "India"
     },
     {
      "name": "Matela Gad",
-     "length": "12.9",
+     "length": "12.9 km",
      "area": "23 km²",
      "joins": "Mahakali",
-     "at": "213.3"
+     "at": "213.3 km"
     },
     {
      "name": "Surnaya Gad",
-     "length": "80.0",
+     "length": "80.0 km",
      "area": "1277 km²",
      "joins": "Mahakali",
-     "at": "222.2"
+     "at": "222.2 km"
     },
     {
      "name": "Rupali Gad",
-     "length": "25.8",
+     "length": "25.8 km",
      "area": "47 km²",
      "joins": "Mahakali",
-     "at": "225.2"
+     "at": "225.2 km"
     },
     {
      "name": "Kulau Khola",
-     "length": "14.2",
+     "length": "14.2 km",
      "area": "21 km²",
      "joins": "Mahakali",
-     "at": "232.1"
+     "at": "232.1 km"
     },
     {
      "name": "Sisne Gad",
-     "length": "31.2",
+     "length": "31.2 km",
      "area": "67 km²",
      "joins": "Mahakali",
-     "at": "235.4"
+     "at": "235.4 km"
     },
     {
      "name": "Ladiya",
-     "length": "71.3",
+     "length": "71.3 km",
      "area": "743 km²",
      "joins": "Mahakali",
-     "at": "245.3",
+     "at": "245.3 km",
      "side": "India"
     },
     {
      "name": "Rangun Khola",
-     "length": "45.6",
+     "length": "45.6 km",
      "area": "588 km²",
      "joins": "Mahakali",
-     "at": "252.8"
+     "at": "252.8 km"
     },
     {
      "name": "Sodani Khola",
-     "length": "13.0",
+     "length": "13.0 km",
      "area": "59 km²",
      "joins": "Mahakali",
-     "at": "257.6"
+     "at": "257.6 km"
     },
     {
      "name": "Gatadi Khola",
-     "length": "14.2",
+     "length": "14.2 km",
      "area": "29 km²",
      "joins": "Mahakali",
-     "at": "282.8"
+     "at": "282.8 km"
     },
     {
      "name": "Tikeni Khola",
-     "length": "18.4",
+     "length": "18.4 km",
      "area": "41 km²",
      "joins": "Mahakali",
-     "at": "291.0"
+     "at": "291.0 km"
     }
    ],
    "landmarks": [
     "Pancheshwor Dam (on the River System map)",
-    "Border, 303.7"
+    "Border, 303.7 km"
    ],
    "stations": [],
-   "notes": [
-    "This diagram prints lengths and distances without a unit, and is marked \"Not in Scale\".",
-    "Rivers marked India join from the Indian bank.",
-    "The table gives the river length as 351 km; the diagram ends at 303.7."
-   ]
+   "notes": []
   },
   {
    "name": "Babai",
@@ -1330,10 +1323,7 @@
     "Nepal-India border, 240.41 km"
    ],
    "stations": [],
-   "notes": [
-    "The diagram is marked \"Not in scale\". Units come from its legend: catchment in km², chainage and tributary length in km.",
-    "The catchment figures on this diagram are faint; they were read at high zoom."
-   ]
+   "notes": []
   },
   {
    "name": "West Rapti",
@@ -1536,10 +1526,7 @@
     "Leaves Nepal after more than 340 km"
    ],
    "stations": [],
-   "notes": [
-    "The atlas has no flow-line diagram for this basin. Distances come from its text and say \"about\".",
-    "The text spells it Dunduwa Khola; the map labels it Duduwa."
-   ]
+   "notes": []
   },
   {
    "name": "Bagmati",
@@ -1637,38 +1624,40 @@
     },
     {
      "name": "Manahara Khola",
-     "length": "30km",
+     "length": "30 km",
      "area": "257 km²",
      "joins": "Bagmati",
      "at": "29 km"
     },
     {
      "name": "Bishnumati Khola",
-     "length": "12km",
+     "length": "12 km",
      "area": "102 km²",
      "joins": "Bagmati",
-     "at": "32 km"
+     "at": "32 km",
+     "tableLength": "17 km"
     },
     {
      "name": "Balkhu Khola",
-     "length": "18km",
+     "length": "18 km",
      "area": "44 km²",
      "joins": "Bagmati",
      "at": "33 km"
     },
     {
      "name": "Nakhu Khola",
-     "length": "27km",
+     "length": "27 km",
      "area": "57 km²",
      "joins": "Bagmati",
      "at": "36 km"
     },
     {
      "name": "Kulekhani Khola",
-     "length": "36km",
+     "length": "36 km",
      "area": "222 km²",
      "joins": "Bagmati",
-     "at": "59 km"
+     "at": "59 km",
+     "tableLength": "39 km"
     },
     {
      "name": "Kokhajor Khola",
@@ -1682,7 +1671,8 @@
      "length": "52 km",
      "area": "538 km²",
      "joins": "Bagmati",
-     "at": "135 km"
+     "at": "135 km",
+     "tableLength": "75 km"
     },
     {
      "name": "Jhanjh Nadi",
@@ -1693,7 +1683,7 @@
     },
     {
      "name": "Manusmara Nadi",
-     "length": "78km",
+     "length": "78 km",
      "area": "264 km²",
      "joins": "Bagmati",
      "at": "206 km"
@@ -1713,10 +1703,7 @@
     "Padheradovan -589, 68km",
     "Karmaiya - 590, 69.5km"
    ],
-   "notes": [
-    "The diagram gives Marin Khola 52 km; the table gives Marin 75 km.",
-    "Distances on this diagram are not all on one scale: stations and the barrage are marked 24 to 70 km, while tributaries further up are marked 107 to 206 km. They are kept as printed."
-   ]
+   "notes": []
   },
   {
    "name": "Kamala",
@@ -1810,160 +1797,158 @@
     },
     {
      "name": "Pathiparan Khola",
-     "length": "5.37",
+     "length": "5.37 km",
      "area": "21.22 km²",
      "joins": "Kamala",
      "at": "0 km"
     },
     {
      "name": "Adheri Khola",
-     "length": "7.1",
+     "length": "7.1 km",
      "area": "21.05 km²",
      "joins": "Kamala",
-     "at": "0.85"
+     "at": "0.85 km"
     },
     {
      "name": "Gwang Khola",
-     "length": "21.84",
+     "length": "21.84 km",
      "area": "96.6 km²",
      "joins": "Kamala",
-     "at": "2.69"
+     "at": "2.69 km"
     },
     {
      "name": "Chadaha Khola",
-     "length": "37.8",
+     "length": "37.8 km",
      "area": "306.8 km²",
      "joins": "Kamala",
-     "at": "19.33"
+     "at": "19.33 km"
     },
     {
      "name": "Bhiman Khola",
-     "length": "10.16",
+     "length": "10.16 km",
      "area": "18.14 km²",
      "joins": "Kamala",
-     "at": "19.38"
+     "at": "19.38 km"
     },
     {
      "name": "Sunkhani Khola",
-     "length": "7.84",
+     "length": "7.84 km",
      "area": "12.75 km²",
      "joins": "Kamala",
-     "at": "24.98"
+     "at": "24.98 km"
     },
     {
      "name": "Kirkhire Khola",
-     "length": "10.42",
+     "length": "10.42 km",
      "area": "14.95 km²",
      "joins": "Kamala",
-     "at": "26.53"
+     "at": "26.53 km"
     },
     {
      "name": "Dholi Khola",
-     "length": "11.29",
+     "length": "11.29 km",
      "area": "11.69 km²",
      "joins": "Kamala",
-     "at": "34.44"
+     "at": "34.44 km"
     },
     {
      "name": "Bichitra Khola",
-     "length": "10.14",
+     "length": "10.14 km",
      "area": "27.13 km²",
      "joins": "Kamala",
-     "at": "37.62"
+     "at": "37.62 km"
     },
     {
      "name": "Tamani Khola",
-     "length": "9.16",
+     "length": "9.16 km",
      "area": "15.78 km²",
      "joins": "Kamala",
-     "at": "42.13"
+     "at": "42.13 km"
     },
     {
      "name": "Thakur Khola",
-     "length": "26.27",
+     "length": "26.27 km",
      "area": "107.72 km²",
      "joins": "Kamala",
-     "at": "45.88"
+     "at": "45.88 km"
     },
     {
      "name": "Talakha Khola",
-     "length": "7.97",
+     "length": "7.97 km",
      "area": "15.36 km²",
      "joins": "Kamala",
-     "at": "51.35"
+     "at": "51.35 km"
     },
     {
      "name": "Tawa Khola",
-     "length": "43.6",
+     "length": "43.6 km",
      "area": "477.1 km²",
      "joins": "Kamala",
-     "at": "57.2"
+     "at": "57.2 km"
     },
     {
      "name": "Belsot Khola",
-     "length": "18.67",
+     "length": "18.67 km",
      "area": "38.76 km²",
      "joins": "Kamala",
-     "at": "65.56"
+     "at": "65.56 km"
     },
     {
      "name": "Nimain Khola",
-     "length": "8.70",
+     "length": "8.70 km",
      "area": "14.54 km²",
      "joins": "Kamala",
-     "at": "77.15"
+     "at": "77.15 km"
     },
     {
      "name": "Selar Khola",
-     "length": "16.27",
+     "length": "16.27 km",
      "area": "64.1 km²",
      "joins": "Kamala",
-     "at": "80.2"
+     "at": "80.2 km"
     },
     {
      "name": "Bhedwa Khola",
-     "length": "14.5",
+     "length": "14.5 km",
      "area": "31.1 km²",
      "joins": "Kamala",
-     "at": "91.1"
+     "at": "91.1 km"
     },
     {
      "name": "Charnath Khola",
-     "length": "15.89",
+     "length": "15.89 km",
      "area": "77.2 km²",
      "joins": "Kamala",
-     "at": "92.4"
+     "at": "92.4 km",
+     "tableLength": "33 km"
     },
     {
      "name": "Suklaha Khola",
-     "length": "18.98",
+     "length": "18.98 km",
      "area": "138.4 km²",
      "joins": "Kamala",
-     "at": "104.9"
+     "at": "104.9 km"
     },
     {
      "name": "Ghurmi Khola",
-     "length": "38.12",
+     "length": "38.12 km",
      "area": "57.7 km²",
      "joins": "Kamala",
-     "at": "108.7"
+     "at": "108.7 km"
     },
     {
      "name": "Katania Khola",
-     "length": "14.9",
+     "length": "14.9 km",
      "area": "43 km²",
      "joins": "Kamala",
-     "at": "109.9"
+     "at": "109.9 km"
     }
    ],
    "landmarks": [
     "India border, 126.24 km"
    ],
    "stations": [],
-   "notes": [
-    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
-    "Some lengths differ from the table: Charnath Khola 15.89 on the diagram, 33 km in the table."
-   ]
+   "notes": []
   },
   {
    "name": "Kankai",
@@ -1977,7 +1962,7 @@
    "features": [
     [
      "Basin location",
-     "Latitudes: 26°2611 to 27°06'25\" N; Longitudes: 87°40'48\" to 88°08'08\" E"
+     "Latitudes: 26°26'11\" to 27°06'25\" N; Longitudes: 87°40'48\" to 88°08'08\" E"
     ],
     [
      "Catchment area",
@@ -2057,144 +2042,144 @@
     },
     {
      "name": "Mai Khola",
-     "length": "93.62",
+     "length": "93.62 km",
      "area": "1280 km²",
      "joins": "Kankaimai",
-     "at": "93.62",
+     "at": "93.62 km",
      "note": "Upper reach, from 0 km. Called the Kankaimai below 93.62 km."
     },
     {
      "name": "Rate Khola",
-     "length": "20.53",
+     "length": "20.53 km",
      "area": "19.8 km²",
      "joins": "Mai Khola",
-     "at": "9.09"
+     "at": "9.09 km"
     },
     {
      "name": "Soti Khola",
-     "length": "3.66",
+     "length": "3.66 km",
      "area": "4.9 km²",
      "joins": "Mai Khola",
-     "at": "12.53"
+     "at": "12.53 km"
     },
     {
      "name": "Dhuwa Khola",
-     "length": "11.2",
+     "length": "11.2 km",
      "area": "20.1 km²",
      "joins": "Mai Khola",
-     "at": "15.2"
+     "at": "15.2 km"
     },
     {
      "name": "Ingala Khola",
-     "length": "10.4",
+     "length": "10.4 km",
      "area": "29.2 km²",
      "joins": "Mai Khola",
-     "at": "16.95"
+     "at": "16.95 km"
     },
     {
      "name": "Malu Khola",
-     "length": "7.58",
+     "length": "7.58 km",
      "area": "21.78 km²",
      "joins": "Mai Khola",
-     "at": "21.36"
+     "at": "21.36 km"
     },
     {
      "name": "Jogmai Khola",
-     "length": "30",
+     "length": "30 km",
      "area": "154.4 km²",
      "joins": "Mai Khola",
-     "at": "32.64"
+     "at": "32.64 km"
     },
     {
      "name": "Karphok Khola",
-     "length": "13.75",
+     "length": "13.75 km",
      "area": "25.88 km²",
      "joins": "Mai Khola",
-     "at": "39.97"
+     "at": "39.97 km"
     },
     {
      "name": "Puwa Khola",
-     "length": "42.1",
+     "length": "42.1 km",
      "area": "159.5 km²",
      "joins": "Mai Khola",
-     "at": "40.91"
+     "at": "40.91 km"
     },
     {
      "name": "Sya Khola",
-     "length": "10.23",
+     "length": "10.23 km",
      "area": "22.59 km²",
      "joins": "Mai Khola",
-     "at": "64.05"
+     "at": "64.05 km"
     },
     {
      "name": "Deumai Khola",
-     "length": "36.41",
+     "length": "36.41 km",
      "area": "286.23 km²",
      "joins": "Mai Khola",
-     "at": "66.91"
+     "at": "66.91 km"
     },
     {
      "name": "Mewa Khola",
-     "length": "8.57",
+     "length": "8.57 km",
      "area": "13.23 km²",
      "joins": "Mai Khola",
-     "at": "67.64"
+     "at": "67.64 km"
     },
     {
      "name": "Rikhuwa Khola",
-     "length": "11.70",
+     "length": "11.70 km",
      "area": "16.99 km²",
      "joins": "Mai Khola",
-     "at": "74.57"
+     "at": "74.57 km"
     },
     {
      "name": "Sandhuwa Khola",
-     "length": "4.95",
+     "length": "4.95 km",
      "area": "7.78 km²",
      "joins": "Mai Khola",
-     "at": "78.72"
+     "at": "78.72 km"
     },
     {
      "name": "Lakshmi Khola",
-     "length": "12.52",
+     "length": "12.52 km",
      "area": "12.04 km²",
      "joins": "Mai Khola",
-     "at": "81.1"
+     "at": "81.1 km"
     },
     {
      "name": "Lodhiya Khola",
-     "length": "16.3",
+     "length": "16.3 km",
      "area": "37.5 km²",
      "joins": "Mai Khola",
-     "at": "82.62"
+     "at": "82.62 km"
     },
     {
      "name": "Garuwa Khola",
-     "length": "11.36",
+     "length": "11.36 km",
      "area": "32.3 km²",
      "joins": "Mai Khola",
-     "at": "85.0"
+     "at": "85.0 km"
     },
     {
      "name": "Chepti Khola",
-     "length": "7.85",
+     "length": "7.85 km",
      "area": "5.8 km²",
      "joins": "Mai Khola",
-     "at": "89.3"
+     "at": "89.3 km"
     },
     {
      "name": "Lal Khola",
-     "length": "15.89",
+     "length": "15.89 km",
      "area": "20.76 km²",
      "joins": "Mai Khola",
-     "at": "91.77"
+     "at": "91.77 km"
     },
     {
      "name": "Satasi Khola",
-     "length": "17.8",
+     "length": "17.8 km",
      "area": "34.32 km²",
      "joins": "Kankaimai",
-     "at": "111.29"
+     "at": "111.29 km"
     }
    ],
    "landmarks": [
@@ -2202,10 +2187,7 @@
     "India border, 125.69 km"
    ],
    "stations": [],
-   "notes": [
-    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
-    "The table's latitude is printed as \"26°2611\"."
-   ]
+   "notes": []
   },
   {
    "name": "Mechi",
@@ -2283,7 +2265,7 @@
     ],
     [
      "Administrative units",
-     "Pradesh: Koshi Lumbini; Districts: 2; Local Bodies: (4 Gaupalika; 5 Nagarpalika)"
+     "Pradesh: Koshi; Districts: 2; Local Bodies: (4 Gaupalika; 5 Nagarpalika)"
     ]
    ],
    "subBasins": [],
@@ -2291,53 +2273,53 @@
    "rivers": [
     {
      "name": "Mechi",
-     "length": "62.0",
+     "length": "62.0 km",
      "area": "",
      "joins": "",
      "at": "",
-     "note": "Main stem from 0 km to the India border at 62.0."
+     "note": "Main stem from 0 km to the India border at 62.0 km."
     },
     {
      "name": "Siddhi Khola",
-     "length": "24.18",
+     "length": "24.18 km",
      "area": "80.6 km²",
      "joins": "Mechi",
-     "at": "15.2"
+     "at": "15.2 km"
     },
     {
      "name": "Raising Khola",
-     "length": "9.23",
+     "length": "9.23 km",
      "area": "8.5 km²",
      "joins": "Mechi",
-     "at": "32.1"
+     "at": "32.1 km"
     },
     {
      "name": "Paliya Khola",
-     "length": "19.27",
+     "length": "19.27 km",
      "area": "39.84 km²",
      "joins": "Mechi",
-     "at": "44.44"
+     "at": "44.44 km"
     },
     {
      "name": "Ninda Khola",
-     "length": "35.0",
+     "length": "35.0 km",
      "area": "236 km²",
      "joins": "Mechi",
-     "at": "50.02"
+     "at": "50.02 km"
     },
     {
      "name": "Jhilmile Khola",
-     "length": "11.28",
+     "length": "11.28 km",
      "area": "22.6 km²",
      "joins": "Mechi",
-     "at": "58.92"
+     "at": "58.92 km"
     },
     {
      "name": "Deuniya Khola",
-     "length": "36.39",
+     "length": "36.39 km",
      "area": "120.5 km²",
      "joins": "Mechi",
-     "at": "60.84"
+     "at": "60.84 km"
     },
     {
      "name": "Hadia",
@@ -2349,15 +2331,10 @@
     }
    ],
    "landmarks": [
-    "India border, 62.0"
+    "India border, 62.0 km"
    ],
    "stations": [],
-   "notes": [
-    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
-    "The table leaves flood forecasting stations and big irrigation systems blank.",
-    "The text says the Ninda Khola has the largest catchment, 236.03 km², with a length of 35.02 km.",
-    "The table lists \"Pradesh: Koshi Lumbini\", although the text places the whole basin in Koshi Pradesh."
-   ]
+   "notes": []
   },
   {
    "name": "Southern Block 1",
@@ -2488,9 +2465,7 @@
    ],
    "landmarks": [],
    "stations": [],
-   "notes": [
-    "The atlas has no salient-features table or flow-line diagram for the Southern Blocks. These details come from its text (page 179)."
-   ]
+   "notes": []
   },
   {
    "name": "Southern Block 2A",
@@ -2573,9 +2548,7 @@
    ],
    "landmarks": [],
    "stations": [],
-   "notes": [
-    "The text writes \"Rohini Mahao and Jharahi\" without a comma, so Rohini and Mahao may be one name."
-   ]
+   "notes": []
   },
   {
    "name": "Southern Block 2B",
@@ -2749,9 +2722,7 @@
    ],
    "landmarks": [],
    "stations": [],
-   "notes": [
-    "The main rivers come from the atlas's River Basin of Nepal page (page 6)."
-   ]
+   "notes": []
   },
   {
    "name": "Southern Block 4",
@@ -2855,9 +2826,7 @@
    ],
    "landmarks": [],
    "stations": [],
-   "notes": [
-    "The text writes the districts as \"SunsintoMorang\"; read here as Sunsari and Morang."
-   ]
+   "notes": []
   }
  ]
 }

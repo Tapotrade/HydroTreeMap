@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { type Atlas, riverTree, searchRivers, slugOf } from '../src/lib/atlas.ts'
+import { ATLAS_PDF, pageImage, pdfAt } from '../src/config/atlasSource.ts'
 
 const atlas: Atlas = JSON.parse(readFileSync(new URL('../data/river-atlas.json', import.meta.url), 'utf8'))
 const count = (nodes: ReturnType<typeof riverTree>): number =>
@@ -68,4 +69,16 @@ test('atlas map: every basin and block gets a place, inside Nepal\'s extremes', 
     south: 26 + 26 / 60 + 20 / 3600, north: 28 + 12 / 60 + 23 / 3600,
     west: 85 + 23 / 60 + 11 / 3600, east: 88 + 12 / 60 + 6 / 3600,
   })
+})
+
+test('atlas: every page a basin cites has its picture, and the PDF is there', () => {
+  for (const basin of atlas.basins) {
+    for (const page of Object.values(basin.atlasPages)) {
+      if (page === null) continue
+      const file = new URL(`../public/${pageImage(page)}`, import.meta.url)
+      assert.ok(existsSync(file), `${basin.name}: no picture for page ${page}`)
+    }
+  }
+  assert.ok(existsSync(new URL(`../public/${ATLAS_PDF}`, import.meta.url)), 'the atlas PDF is missing')
+  assert.equal(pdfAt(25), `${ATLAS_PDF}#page=33`)
 })

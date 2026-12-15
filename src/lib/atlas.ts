@@ -1,11 +1,14 @@
 /**
  * The River Basin Atlas of Nepal (WECS), copied by hand into data/river-atlas.json.
- * Every value is a string exactly as the atlas prints it, so nothing here does arithmetic on it.
+ * Every value is a string as the atlas prints it (with checked corrections, see the data's
+ * source note), so nothing here does arithmetic on it.
  */
 export interface AtlasRiver {
   name: string
-  /** As printed, e.g. "32 km". Some diagrams print no unit: "23.2". Empty when not given. */
+  /** From the flow line diagram, e.g. "32 km". Empty when not given. */
   length: string
+  /** The salient-features table's figure, only where it differs from the diagram's. */
+  tableLength?: string
   /** Catchment area as printed, e.g. "2367 km²". */
   area: string
   /** The river it flows into. Empty for a main stem. */
