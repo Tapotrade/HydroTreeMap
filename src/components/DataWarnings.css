@@ -2,7 +2,7 @@
   padding: 10px var(--gutter);
   color: var(--note-ink);
   background: var(--note-bg);
-  border-bottom: 1px solid #e2cd88;
+  border-bottom: 1px solid var(--note-line);
 }
 .warnings summary { font-weight: 600; cursor: pointer; }
 .warnings ul { max-height: 30vh; margin-top: 6px; overflow: auto; }

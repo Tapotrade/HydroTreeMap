@@ -30,7 +30,7 @@
   cursor: pointer;
 }
 .category-filter label:hover { border-color: var(--control-border); }
-.category-filter label:has(:focus-visible) { outline: 3px solid var(--water); outline-offset: 1px; }
+.category-filter label:has(:focus-visible) { outline: 3px solid var(--brand); outline-offset: 1px; }
 .category-filter input {
   appearance: none;
   flex: none;

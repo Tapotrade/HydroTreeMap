@@ -25,6 +25,14 @@ function toggled(set: ReadonlySet<string>, key: string): Set<string> {
   return next
 }
 
+/** Replays the button's click ripple (.btn.pressed in base.css), even on rapid repeat clicks. */
+function pulse(button: HTMLElement) {
+  button.classList.remove('pressed')
+  void button.offsetWidth // force a reflow so the animation starts again
+  button.classList.add('pressed')
+  button.addEventListener('animationend', () => button.classList.remove('pressed'), { once: true })
+}
+
 export function Explorer({ data }: { data: LoadResult }) {
   // Data flow: all files -> filters -> full tree and totals -> search -> shown tree.
   const projects = useMemo(() => data.provinces.flatMap((p) => p.projects), [data])
@@ -116,8 +124,8 @@ export function Explorer({ data }: { data: LoadResult }) {
         }
         view={
           <>
-            <button type="button" className="btn" onClick={expandAll}>Expand all</button>
-            <button type="button" className="btn" onClick={collapseAll}>Collapse all</button>
+            <button type="button" className="btn" onClick={(e) => { pulse(e.currentTarget); expandAll(); }}>Expand all</button>
+            <button type="button" className="btn" onClick={(e) => { pulse(e.currentTarget); collapseAll(); }}>Collapse all</button>
             <ZoomControls zoom={zoom} />
           </>
         }
