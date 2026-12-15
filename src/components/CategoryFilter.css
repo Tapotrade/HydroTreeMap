@@ -1,0 +1,68 @@
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.category-filter legend {
+  float: left; /* lets the legend sit in the row like a label */
+  margin-right: 4px;
+  padding: 0;
+  font-size: 0.87rem;
+  color: var(--ink-soft);
+}
+
+/* Each category is a chip; its tick box is the colour key. */
+.category-filter label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 10px 0 8px;
+  font-size: 0.87rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  cursor: pointer;
+}
+.category-filter label:hover { border-color: var(--control-border); }
+.category-filter label:has(:focus-visible) { outline: 3px solid var(--water); outline-offset: 1px; }
+.category-filter input {
+  appearance: none;
+  flex: none;
+  display: grid;
+  place-content: center;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  background: var(--cat);
+  border: 2px solid var(--cat);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.category-filter input:focus-visible { outline: none; }
+.category-filter input::after {
+  content: '';
+  width: 9px;
+  height: 5px;
+  margin-top: -2px;
+  border: solid var(--cat-ink);
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg);
+}
+.category-filter input:not(:checked) { background: var(--card); }
+.category-filter input:not(:checked)::after { display: none; }
+.category-filter label:has(input:not(:checked)) { background: var(--ground); }
+.category-filter label:has(input:not(:checked)) :is(.category-name, .category-count) {
+  color: var(--ink-soft);
+  text-decoration: line-through;
+}
+.category-count { font-weight: 650; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 899px) {
+  .category-filter legend { float: none; width: 100%; margin: 0 0 2px; }
+}

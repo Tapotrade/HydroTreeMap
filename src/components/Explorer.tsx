@@ -1,14 +1,20 @@
-import { useCallback, useMemo, useState } from 'react'
-import { allBranches, branchKeysOf, buildTree } from '../data/buildTree.ts'
-import { activeFilterCount, applyFilters, type Filters, NO_FILTERS } from '../data/filters.ts'
-import type { LoadResult } from '../data/loadProvinces.ts'
-import { normalise, searchProjects } from '../data/search.ts'
-import type { Project } from '../data/types.ts'
+import { useCallback, useMemo, useRef, useState } from 'react'
+import { useMapZoom } from '../hooks/useMapZoom.ts'
+import { allBranches, branchKeysOf, buildTree } from '../lib/buildTree.ts'
+import { activeFilterCount, applyFilters, type Filters, NO_FILTERS } from '../lib/filters.ts'
+import type { LoadResult } from '../lib/loadProvinces.ts'
+import { normalise, searchProjects } from '../lib/search.ts'
+import type { Project } from '../lib/types.ts'
+import { CapacityFilter } from './CapacityFilter.tsx'
+import { CategoryFilter } from './CategoryFilter.tsx'
 import { DataWarnings } from './DataWarnings.tsx'
 import { DetailPanel } from './DetailPanel.tsx'
+import './Explorer.css'
+import { SearchBox } from './SearchBox.tsx'
 import { SummaryBar } from './SummaryBar.tsx'
 import { Toolbar } from './Toolbar.tsx'
 import { TreeView } from './TreeView.tsx'
+import { ZoomControls } from './ZoomControls.tsx'
 
 function toggled(set: ReadonlySet<string>, key: string): Set<string> {
   const next = new Set(set)
@@ -78,30 +84,58 @@ export function Explorer({ data }: { data: LoadResult }) {
   // A project hidden by a filter also leaves the side panel.
   const shownSelected = selected && filtered.includes(selected) ? selected : null
 
+  const mapRef = useRef<HTMLElement>(null)
+  const zoom = useMapZoom(mapRef)
+  const activeFilters = activeFilterCount(filters)
+
   return (
     <div className="app">
       <SummaryBar
         provinces={data.provinces.map((p) => p.province)}
+        sources={[...new Set(data.provinces.map((p) => p.source).filter(Boolean))]}
         shown={filtered}
-        forCategoryCounts={forCategoryCounts}
         allCount={projects.length}
-        hiddenCategories={filters.hiddenCategories}
-        onToggleCategory={toggleCategory}
       />
       <Toolbar
-        query={query}
-        onSearch={search}
-        matchCount={searching ? matches.length : null}
-        minMw={filters.minMw}
-        onMinMw={(minMw) => setFilters((f) => ({ ...f, minMw }))}
-        activeFilters={activeFilterCount(filters)}
-        onClearFilters={() => setFilters(NO_FILTERS)}
-        onExpandAll={expandAll}
-        onCollapseAll={collapseAll}
+        search={
+          <SearchBox
+            query={query}
+            onSearch={search}
+            matchCount={searching ? matches.length : null}
+          />
+        }
+        view={
+          <>
+            <button type="button" className="btn" onClick={expandAll}>Expand all</button>
+            <button type="button" className="btn" onClick={collapseAll}>Collapse all</button>
+            <ZoomControls zoom={zoom} />
+          </>
+        }
+        filters={
+          <>
+            <CategoryFilter
+              projects={forCategoryCounts}
+              hiddenCategories={filters.hiddenCategories}
+              onToggle={toggleCategory}
+            />
+            <CapacityFilter
+              minMw={filters.minMw}
+              onChange={(minMw) => setFilters((f) => ({ ...f, minMw }))}
+            />
+            {activeFilters > 0 && (
+              <button type="button" className="btn clear-filters" onClick={() => setFilters(NO_FILTERS)}>
+                Clear filters
+              </button>
+            )}
+          </>
+        }
+        activeFilters={activeFilters}
       />
       <DataWarnings data={data} />
       <div className="workspace">
         <TreeView
+          mapRef={mapRef}
+          zoom={zoom.zoom}
           tree={shownTree}
           fullBranches={fullBranches}
           searching={searching}

@@ -1,0 +1,29 @@
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 40px;
+  padding: 12px var(--gutter);
+  color: #fff;
+  background: var(--water-deep);
+}
+.brand h1 { font-size: 1.3rem; line-height: 1.2; letter-spacing: -0.01em; }
+.brand p, .totals dt, .source { font-size: 0.85rem; color: #c8dfe7; }
+.totals { display: flex; gap: 32px; }
+.totals > div { display: flex; flex-direction: column-reverse; }
+.totals dd {
+  font-size: 1.5rem;
+  font-weight: 650;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+.source { margin-left: auto; text-align: right; }
+
+@media (max-width: 899px) {
+  .summary { gap: 8px 24px; padding-block: 10px; }
+  .brand { width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
+  .brand h1 { font-size: 1.15rem; }
+  .totals { gap: 24px; }
+  .totals dd { font-size: 1.25rem; }
+  .source { width: 100%; margin: 0; text-align: left; }
+}

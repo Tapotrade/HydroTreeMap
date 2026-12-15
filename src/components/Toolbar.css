@@ -1,0 +1,47 @@
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px var(--gutter);
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+.toolbar-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+
+.search { display: flex; align-items: center; gap: 12px; flex: 0 1 460px; min-width: 0; }
+.search input { flex: 1 1 auto; min-width: 0; }
+.match-count { flex: none; font-size: 0.87rem; color: var(--ink-soft); }
+.match-count:empty { display: none; }
+
+.view-controls { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+
+/* Phones only: the filters live behind this button. */
+.filters-toggle { display: none; }
+.filters-count {
+  display: inline-grid;
+  place-content: center;
+  min-width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  padding: 0 5px;
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: #fff;
+  background: var(--water-deep);
+  border-radius: 99px;
+}
+
+.filters { gap: 10px 20px; }
+.filters > .clear-filters { margin-left: auto; }
+
+@media (max-width: 899px) {
+  .toolbar { position: sticky; top: 0; z-index: 4; gap: 8px; }
+  .search { flex: 1 1 0; }
+  .match-count { display: none; } /* the count shows in the "found" lines of the map */
+  .filters-toggle { display: inline-flex; align-items: center; }
+  .view-controls { width: 100%; margin-left: 0; }
+  .view-controls .zoom-controls { margin-left: auto; }
+  .filters { display: none; padding-top: 4px; }
+  .filters[data-open='true'] { display: flex; }
+  .filters > .clear-filters { margin-left: 0; }
+}

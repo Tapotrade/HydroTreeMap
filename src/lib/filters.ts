@@ -7,7 +7,7 @@ import type { Project } from './types.ts'
  * To add one:
  *   1. Add its field to `Filters` and its "off" value to `NO_FILTERS`.
  *   2. Apply it in `applyFilters` (and count it in `activeFilterCount`).
- *   3. Put its control in components/Toolbar.tsx.
+ *   3. Put its control in the `filters` slot of <Toolbar> in components/Explorer.tsx.
  *
  * Note: the JSON has no date field yet, so a date filter needs one first.
  */

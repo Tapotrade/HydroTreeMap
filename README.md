@@ -39,17 +39,64 @@ How the files are combined:
 - **Names must match exactly to merge.** A basin, sub-basin or river with exactly the same name in two files becomes one branch, and its totals cover both files. `Sun Koshi` and `Sunkoshi` stay separate branches. The site never renames anything.
 - **Projects on a border may be counted twice.** Some Koshi projects are also listed under Bagmati or Madhesh (their `flags` say "Multi-province"). If another file lists the same project too, both copies are counted. The site then shows a warning naming each project that has the same name, MW and category as one in another file. Decide in the data which file keeps it.
 - **Bad records are left out and reported.** A record with a missing field or a non-numeric `mw` is not shown and not counted. The yellow warning bar says which file and record.
-- **New categories still show.** A category the site does not know appears in grey, and the legend counts it. To give it a colour, add it in `src/data/categories.ts`.
+- **New categories still show.** A category the site does not know appears in grey, and its tick box counts it. To give it a colour, add it in `src/config/categories.ts`.
+
+## Survey licence dates
+
+A project can carry the details of its DoED survey licence:
+
+```json
+"surveyLicense": {
+  "number": "1428",
+  "issued": "2082-03-16",
+  "validUntil": "2084-03-15",
+  "promoter": "Big Storage Energy Private Limited"
+}
+```
+
+- **Dates are Bikram Sambat (BS)**, copied exactly as DoED wrote them. They are never converted.
+- **No field means "not known", not "no licence".** In Koshi, 50 of the 80 Survey License projects have one. They came from the DoED lists of licences issued in 2080–2083 BS (`source/2080.html` to `source/2083.html`), and were added only where the project name, MW and district all match exactly. The other 30 were not found in those lists. Some may be licensed before 2080, and those under 1 MW may not appear on DoED's lists at all.
+- **`npm test` checks every licence** against the lists in `source/`: number, dates, promoter, project name and MW must all agree. It is skipped if `source/` is missing.
+
+## Companies
+
+A project can name the company behind it:
+
+```json
+"company": {
+  "name": "Chirkhwa Hydropower Limited",
+  "role": "Developer",
+  "source": "https://www.sharesansar.com/..."
+}
+```
+
+- **`role` is "Applicant"** for the two Application categories and "Developer" for the rest.
+- **The name is copied as the source prints it**, and `source` is a link to where it was found. Most come from IPPAN's member list ([April 2026 PDF](https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf)), the rest from news and official pages.
+- **A company is added only where the project name, MW and district agree with the source.** No field means "not found yet", not "no company".
+- **Done so far: all of Koshi**, 107 of 329 projects. Most of the rest are survey licences and applications, which are rarely online. Projects with a survey licence already show its promoter.
+- Searching for a company name finds its projects.
 
 ## Where things are
 
+```
+data/                    province JSON files, one per province
+src/
+  main.tsx, App.tsx      start-up and data loading screen
+  config/categories.ts   category colours and order: the one file to edit for colours
+  lib/                   pure logic, no React: loading, checking, tree, totals, filters, search
+  hooks/useMapZoom.ts    zoom level for the map
+  components/            one file per piece of the page, each with its own .css
+  styles/base.css        colours, spacing and the shared buttons and inputs
+tests/                   npm test: checks every total against the raw JSON
+```
+
 | File | What it does |
 | --- | --- |
-| `src/data/loadProvinces.ts` | Finds and loads every `data/*-projects.json` file |
-| `src/data/parseProvince.ts` | Checks records and reports problems. It never changes values. |
-| `src/data/buildTree.ts` | Builds the tree and works out every count and MW total |
-| `src/data/filters.ts` | The category tick boxes and the capacity filter. New filters (date, basin, …) go here too. |
-| `src/data/search.ts` | Searches project name, river name and river as given |
-| `src/data/categories.ts` | Category colours and the legend order |
+| `src/lib/loadProvinces.ts` | Finds and loads every `data/*-projects.json` file |
+| `src/lib/parseProvince.ts` | Checks records and reports problems. It never changes values. |
+| `src/lib/buildTree.ts` | Builds the tree and works out every count and MW total |
+| `src/lib/filters.ts` | The category tick boxes and the capacity filter. New filters (date, basin, …) go here too. |
+| `src/lib/search.ts` | Searches project name, river name and river as given |
+| `src/components/Explorer.tsx` | Connects data, filters, search and the map, and lays out the page |
 
 The category colours were chosen to stay distinguishable for people with common forms of colour blindness. Re-check the whole set if you change one.

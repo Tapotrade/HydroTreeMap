@@ -1,5 +1,5 @@
 import type { CSSProperties } from 'react'
-import type { Project } from './types.ts'
+import type { Project } from '../lib/types.ts'
 
 interface CategoryColour {
   fill: string

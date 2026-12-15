@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { allBranches, buildTree, isUnverified } from '../src/data/buildTree.ts'
-import { applyFilters, NO_FILTERS } from '../src/data/filters.ts'
-import { findCrossFileRepeats, parseProvince } from '../src/data/parseProvince.ts'
-import { searchProjects } from '../src/data/search.ts'
-import type { ProjectRecord } from '../src/data/types.ts'
+import { allBranches, buildTree, isUnverified } from '../src/lib/buildTree.ts'
+import { applyFilters, NO_FILTERS } from '../src/lib/filters.ts'
+import { findCrossFileRepeats, parseProvince } from '../src/lib/parseProvince.ts'
+import { searchProjects } from '../src/lib/search.ts'
+import type { ProjectRecord } from '../src/lib/types.ts'
 
 const DATA = new URL('../data/', import.meta.url)
 const files = readdirSync(DATA).filter((name) => name.endsWith('-projects.json'))
@@ -65,6 +65,21 @@ test('search ignores case and matches project or river', () => {
   const found = searchProjects(projects, '  APSUWA ')
   assert.ok(found.length > 0 && found.length < projects.length)
   assert.equal(searchProjects(projects, 'zzzz').length, 0)
+})
+
+test('companies: role follows the category, and search finds them', () => {
+  const withCompany = files.flatMap((file) => read(file).projects).filter((r) => r.company)
+  for (const r of withCompany) {
+    const expected = r.category.startsWith('Application') ? 'Applicant' : 'Developer'
+    assert.equal(r.company!.role, expected, `${r.project}: role`)
+  }
+  const { projects } = parseProvince('x-projects.json', { projects: sample })
+  const named = projects.find((p) => p.company)
+  if (named) assert.ok(searchProjects(projects, named.company!.name).includes(named))
+  const bad = { ...sample[0], company: { name: 'X', role: 'Developer', source: 'IPPAN' } }
+  assert.deepEqual(parseProvince('x-projects.json', { projects: [bad] }).problems, [
+    'Record 1 has a "company.source" that is not a web link',
+  ])
 })
 
 test('filters: unticked categories and "more than" capacity', () => {

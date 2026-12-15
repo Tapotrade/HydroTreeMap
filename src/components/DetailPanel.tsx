@@ -1,8 +1,9 @@
 import { type ReactNode, useEffect, useRef } from 'react'
-import { isUnverified } from '../data/buildTree.ts'
-import { categoryStyle } from '../data/categories.ts'
-import type { Project } from '../data/types.ts'
-import { formatMw } from '../format.ts'
+import { isUnverified } from '../lib/buildTree.ts'
+import { categoryStyle } from '../config/categories.ts'
+import type { Project } from '../lib/types.ts'
+import { formatMw } from '../lib/format.ts'
+import './DetailPanel.css'
 
 interface Props {
   project: Project
@@ -40,29 +41,73 @@ export function DetailPanel({ project, onClose }: Props) {
       aria-label="Project details"
       style={categoryStyle(project.category)}
     >
-      <button type="button" className="close" onClick={onClose}>Close</button>
-      <h2>{project.project}</h2>
-      <p className="panel-lead">
-        <span className="mw"><strong>{formatMw(project.mw)}</strong> MW</span>
-        <span>{project.category}</span>
-      </p>
-      {project.flags && <p className="flag">{project.flags}</p>}
-      <dl>
-        <Field label="Basin">{project.basin}</Field>
-        <Field label="Sub-basin">
-          {project.subBasin}
-          {isUnverified(project.subBasin) && <span className="badge">unverified</span>}
-        </Field>
-        <Field label="River">{project.river}</Field>
-        <Field label="River as given">{project.riverAsGiven}</Field>
-        <Field label="Districts">{project.districts.join(', ')}</Field>
-        <Field label="Local level">{project.localLevel}</Field>
-        <Field label="Province">{project.province}</Field>
-        <Field label="Flags">{project.flags || 'None'}</Field>
-        <Field label="Record">{project.id} in {project.file}</Field>
-      </dl>
+      <div className="panel-header">
+        <h2>{project.project}</h2>
+        <button type="button" className="btn" onClick={onClose}>Close</button>
+      </div>
+      <div className="panel-body">
+        <p className="panel-lead">
+          <span className="mw"><strong>{formatMw(project.mw)}</strong> MW</span>
+          <span>{project.category}</span>
+        </p>
+        {project.flags && <p className="flag">{project.flags}</p>}
+        {project.company && (
+          <section className="panel-section" aria-labelledby="company-heading">
+            <h3 id="company-heading">Company</h3>
+            <dl>
+              <Field label={project.company.role}>{project.company.name}</Field>
+              <Field label="Source">
+                <a href={project.company.source} target="_blank" rel="noreferrer">
+                  {sourceLabel(project.company.source)}
+                </a>
+              </Field>
+            </dl>
+          </section>
+        )}
+        {project.surveyLicense ? (
+          <section className="panel-section" aria-labelledby="licence-heading">
+            <h3 id="licence-heading">Survey licence (DoED)</h3>
+            <dl>
+              <Field label="Issued (BS)">{project.surveyLicense.issued}</Field>
+              <Field label="Valid until (BS)">{project.surveyLicense.validUntil}</Field>
+              <Field label="Licence number">{project.surveyLicense.number}</Field>
+              <Field label="Promoter">{project.surveyLicense.promoter}</Field>
+            </dl>
+          </section>
+        ) : (
+          project.category === 'Survey License' && (
+            <p className="panel-note">
+              No survey licence details: this project was not found in the DoED lists for 2080–2083 BS.
+            </p>
+          )
+        )}
+        <h3 className="panel-subheading">Project</h3>
+        <dl>
+          <Field label="Basin">{project.basin}</Field>
+          <Field label="Sub-basin">
+            {project.subBasin}
+            {isUnverified(project.subBasin) && <span className="badge">unverified</span>}
+          </Field>
+          <Field label="River">{project.river}</Field>
+          <Field label="River as given">{project.riverAsGiven}</Field>
+          <Field label="Districts">{project.districts.join(', ')}</Field>
+          <Field label="Local level">{project.localLevel}</Field>
+          <Field label="Province">{project.province}</Field>
+          <Field label="Flags">{project.flags || 'None'}</Field>
+          <Field label="Record">{project.id} in {project.file}</Field>
+        </dl>
+      </div>
     </aside>
   )
+}
+
+/** Shows the site's name rather than a long URL. */
+function sourceLabel(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '')
+  } catch {
+    return url
+  }
 }
 
 function Field({ label, children }: { label: string; children: ReactNode }) {

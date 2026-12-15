@@ -1,49 +1,39 @@
-import { MIN_MW_OPTIONS } from '../data/filters.ts'
-import { formatProjects } from '../format.ts'
+import { type ReactNode, useState } from 'react'
+import './Toolbar.css'
 
 interface Props {
-  query: string
-  onSearch: (text: string) => void
-  /** null when no search is active. */
-  matchCount: number | null
-  minMw: number
-  onMinMw: (mw: number) => void
-  /** Number of filters switched on, so "Clear filters" shows only when useful. */
+  /** Left of the first row. */
+  search: ReactNode
+  /** Right of the first row: expand, collapse and zoom. */
+  view: ReactNode
+  /** Second row on wide screens; behind the "Filters" button on phones. */
+  filters: ReactNode
+  /** Number of filters switched on, shown on the phone's "Filters" button. */
   activeFilters: number
-  onClearFilters: () => void
-  onExpandAll: () => void
-  onCollapseAll: () => void
 }
 
-export function Toolbar(props: Props) {
+/** Lays out every control above the map, so they sit in one place. */
+export function Toolbar({ search, view, filters, activeFilters }: Props) {
+  const [filtersOpen, setFiltersOpen] = useState(false)
   return (
     <div className="toolbar">
-      <input
-        type="search"
-        aria-label="Search by project or river name"
-        placeholder="Search project or river"
-        value={props.query}
-        onChange={(event) => props.onSearch(event.target.value)}
-      />
-      {/* Filter controls. The category tick boxes are in the summary bar's legend. */}
-      <label className="capacity">
-        <span>Capacity</span>
-        <select value={props.minMw} onChange={(event) => props.onMinMw(Number(event.target.value))}>
-          {MIN_MW_OPTIONS.map((mw) => (
-            <option key={mw} value={mw}>{mw === 0 ? 'Any' : `More than ${mw} MW`}</option>
-          ))}
-        </select>
-      </label>
-      {props.activeFilters > 0 && (
-        <button type="button" onClick={props.onClearFilters}>Clear filters</button>
-      )}
-      <div className="toolbar-buttons">
-        <button type="button" onClick={props.onExpandAll}>Expand all</button>
-        <button type="button" onClick={props.onCollapseAll}>Collapse all</button>
+      <div className="toolbar-row">
+        {search}
+        <button
+          type="button"
+          className="btn filters-toggle"
+          aria-expanded={filtersOpen}
+          aria-controls="filters"
+          onClick={() => setFiltersOpen((open) => !open)}
+        >
+          Filters
+          {activeFilters > 0 && <span className="filters-count">{activeFilters}</span>}
+        </button>
+        <div className="view-controls">{view}</div>
       </div>
-      <p className="match-count" role="status">
-        {props.matchCount !== null && `${formatProjects(props.matchCount)} found`}
-      </p>
+      <div id="filters" className="toolbar-row filters" data-open={filtersOpen}>
+        {filters}
+      </div>
     </div>
   )
 }

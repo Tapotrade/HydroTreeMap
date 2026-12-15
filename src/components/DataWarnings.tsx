@@ -1,7 +1,8 @@
 import { useMemo } from 'react'
-import type { LoadResult } from '../data/loadProvinces.ts'
-import { findCrossFileRepeats } from '../data/parseProvince.ts'
-import { formatProjects } from '../format.ts'
+import type { LoadResult } from '../lib/loadProvinces.ts'
+import { findCrossFileRepeats } from '../lib/parseProvince.ts'
+import { formatProjects } from '../lib/format.ts'
+import './DataWarnings.css'
 
 /** Says on screen when the totals are incomplete or may count something twice. */
 export function DataWarnings({ data }: { data: LoadResult }) {

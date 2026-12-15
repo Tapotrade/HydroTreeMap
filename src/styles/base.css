@@ -1,0 +1,96 @@
+/* Design tokens, reset and the controls every component shares.
+   Component styles live next to each component (components/*.css). */
+
+:root {
+  color-scheme: light;
+  --ground: #e9f0f1;
+  --card: #ffffff;
+  --ink: #0c1f28;
+  --ink-soft: #4a5e68;
+  --ink-faint: #a3b3b9;
+  --line: #c3d2d6;
+  --water: #1f7a99;
+  --water-deep: #0f4a60;
+  --connector: #6fa9bd;
+  --note-bg: #fdf3d3;
+  --note-ink: #5c4300;
+  --note-line: #d9bd63;
+
+  /* Page rhythm: every bar and panel uses the same side gutter and control size. */
+  --gutter: 24px;
+  --control-h: 40px;
+  --control-border: #7d939c;
+  --radius: 8px;
+
+  font-family: 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--ink);
+  background: var(--ground);
+}
+
+@media (max-width: 899px) {
+  :root { --gutter: 16px; --control-h: 38px; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, p, ul, dl, dd { margin: 0; padding: 0; }
+ul { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--water); outline-offset: 2px; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.page-message { padding: 48px var(--gutter); text-align: center; }
+
+/* ---------- Shared controls ---------- */
+.btn {
+  height: var(--control-h);
+  padding: 0 14px;
+  white-space: nowrap;
+  background: var(--card);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+}
+.btn:hover { background: var(--ground); }
+
+input[type='search'],
+.field select {
+  height: var(--control-h);
+  padding: 0 12px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+}
+input[type='search']::placeholder { color: var(--ink-soft); opacity: 1; }
+.field { display: flex; align-items: center; gap: 8px; }
+.field-label { font-size: 0.87rem; color: var(--ink-soft); }
+.field select { padding-right: 8px; }
+
+@media (max-width: 899px) {
+  input[type='search'] { font-size: 16px; } /* stops iOS zooming in on focus */
+}
+
+/* ---------- Shared data marks (map and side panel) ---------- */
+.badge, .flag { color: var(--note-ink); background: var(--note-bg); border: 1px solid var(--note-line); }
+.badge {
+  display: inline-block;
+  margin: 3px 0 1px;
+  padding: 0 7px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 99px;
+}
+.flag { display: block; padding: 3px 8px; font-size: 0.82rem; border-radius: 6px; }
+
+/* MW in the category colour: --cat and --cat-ink come from config/categories.ts. */
+.mw { color: var(--cat-ink); background: var(--cat); font-size: 0.8rem; }
+.mw strong { font-size: 0.98rem; font-variant-numeric: tabular-nums; }

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Explorer } from './components/Explorer.tsx'
-import { loadProvinces, type LoadResult } from './data/loadProvinces.ts'
+import { loadProvinces, type LoadResult } from './lib/loadProvinces.ts'
 
 export function App() {
   const [data, setData] = useState<LoadResult | null>(null)

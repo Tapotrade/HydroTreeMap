@@ -1,0 +1,26 @@
+.zoom-controls {
+  display: flex;
+  flex: none;
+  height: var(--control-h);
+  background: var(--card);
+  border: 1px solid var(--control-border);
+  border-radius: var(--radius);
+}
+.zoom-controls button {
+  min-width: var(--control-h);
+  padding: 0 8px;
+  font-size: 1.15rem;
+  line-height: 1;
+  background: none;
+  border: 0;
+}
+.zoom-controls button + button { border-left: 1px solid var(--line); }
+.zoom-controls button:nth-child(2) {
+  min-width: 58px;
+  font-size: 0.87rem;
+  font-variant-numeric: tabular-nums;
+}
+.zoom-controls button:hover:not(:disabled) { background: var(--ground); }
+.zoom-controls button:disabled { color: var(--ink-faint); cursor: default; }
+.zoom-controls button:first-child { border-radius: calc(var(--radius) - 1px) 0 0 calc(var(--radius) - 1px); }
+.zoom-controls button:last-child { border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0; }

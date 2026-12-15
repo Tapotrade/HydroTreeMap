@@ -1,0 +1,8 @@
+/* Page layout. Wide screens: header and toolbar on top, the map fills the rest
+   and scrolls on its own, with the side panel to its right.
+   Phones: the page scrolls and the side panel covers the screen. */
+
+@media (min-width: 900px) {
+  .app { display: flex; flex-direction: column; height: 100dvh; }
+  .workspace { flex: 1; display: flex; min-height: 0; }
+}
