@@ -1,0 +1,5327 @@
+{
+ "province": "Koshi",
+ "source": "DoED via province CSVs",
+ "projects": [
+  {
+   "id": 1,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Akhuwa Khola",
+   "riverAsGiven": "Akhuwa",
+   "project": "Akhuwa Khola Hydropower Project",
+   "mw": 4.05,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 2,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Apsuwa Khola",
+   "riverAsGiven": "Apsuwa",
+   "project": "Lower Apsuwa HEP",
+   "mw": 54,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 3,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Apsuwa Khola",
+   "riverAsGiven": "Apsuwa",
+   "project": "Upper Apsuwa HEP",
+   "mw": 35.15,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 4,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Apsuwa Khola",
+   "riverAsGiven": "Apsuwa",
+   "project": "Apsuwa I HEP",
+   "mw": 23,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 5,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Upper Arun HEP",
+   "mw": 1063.36,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 6,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Arun 3",
+   "mw": 900,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 7,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Lower Arun Hydropower Project",
+   "mw": 679,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Khandbari (SANKHUWASABHA); Salpasilichho (BHOJPUR); Shadananda (BHOJPUR); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 8,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Arun 4 PRoR HEP",
+   "mw": 490.2,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 9,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Kimathanka Arun HEP",
+   "mw": 454,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 10,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Arun (main stem)",
+   "riverAsGiven": "Arun",
+   "project": "Arun A Hydropower Project",
+   "mw": 96.4,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA); Khandbari (SANKHUWASABHA); Arun (BHOJPUR); Shadananda (BHOJPUR); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 11,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Bakan Khola",
+   "riverAsGiven": "Bakan",
+   "project": "Bakan Khola HEP",
+   "mw": 44,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 12,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Bakan Khola",
+   "riverAsGiven": "Bakan River & Piling River",
+   "project": "Bakan Piling Khola Hydropower Project",
+   "mw": 9.4,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 13,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Barun Khola",
+   "riverAsGiven": "Barun",
+   "project": "Lower Barun Khola HPP",
+   "mw": 132,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 14,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Barun Khola",
+   "riverAsGiven": "Barun",
+   "project": "Upper Barunkhola HEP",
+   "mw": 109.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 15,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chepuwa Khola",
+   "riverAsGiven": "Chepuwa Khola, Chep Kholsi",
+   "project": "Chepuwa Khola Hydropower Project",
+   "mw": 4.6,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 16,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chhujung Khola",
+   "riverAsGiven": "Chhujung",
+   "project": "Chujung Khola HEP",
+   "mw": 63,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 17,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chhujung Khola",
+   "riverAsGiven": "Chhujung",
+   "project": "Mathillo Chhujung Khola Hydropower Project",
+   "mw": 50.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 18,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chhujung Khola",
+   "riverAsGiven": "Chhujung",
+   "project": "Lower Chhujung Hydroelectric Project",
+   "mw": 4.38,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 19,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chirkhuwa Khola",
+   "riverAsGiven": "Chirkhuwa",
+   "project": "Upper Chirkhuwa Khola",
+   "mw": 4.7,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 20,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Chirkhuwa Khola",
+   "riverAsGiven": "Chirkhuwa",
+   "project": "Lower Chirkhuwa",
+   "mw": 4.06,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 21,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Giddhe Khola",
+   "riverAsGiven": "Giddhe Khola",
+   "project": "Giddhe Khola Small Hydropower Project",
+   "mw": 0.83,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 22,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Giddhe Khola",
+   "riverAsGiven": "Giddhe Khola",
+   "project": "Lower Giddhe Khola Small Hydropower Project",
+   "mw": 0.836,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 23,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Giddhe Khola",
+   "riverAsGiven": "Giddhe Khola",
+   "project": "Giddhe Khola Small Hydropower Project",
+   "mw": 0.83,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 24,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Upper Hewa HPP",
+   "mw": 8.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 25,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Super Hewa HPP",
+   "mw": 6,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 26,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Hewa khola",
+   "mw": 4.455,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 27,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Lower Hewa Khola-A HPP",
+   "mw": 7.3,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 28,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Down Hewa Hydropower Project",
+   "mw": 4.858,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 29,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Sankhuwasabha)",
+   "project": "Pyangkot Hewa Hydropower Project",
+   "mw": 4,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 30,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Ikhuwa Khola",
+   "riverAsGiven": "Ikhuwa Khola",
+   "project": "Super Ikhuwa Khola Hydropower Project",
+   "mw": 9.732,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 31,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Ikhuwa Khola",
+   "riverAsGiven": "Ikhuwa Khola",
+   "project": "Upper Ikhuwa Khola Hydropower Project",
+   "mw": 9.6,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 32,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Ikhuwa Khola",
+   "riverAsGiven": "Ikhuwa Khola",
+   "project": "Ikhuwa Khola HEP",
+   "mw": 40,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 33,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Induwa Khola",
+   "riverAsGiven": "Induwa",
+   "project": "Induwa Khola PRoR HEP",
+   "mw": 24.921,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 34,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Induwa Khola",
+   "riverAsGiven": "Induwa",
+   "project": "Upper Induwa Khola Hydropower Project",
+   "mw": 4.92,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 35,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Irkhuwa Khola",
+   "riverAsGiven": "Irkhuwa Khola",
+   "project": "Lower Irkhuwa Khola",
+   "mw": 14.15,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 36,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Irkhuwa Khola",
+   "riverAsGiven": "Irkhuwa Khola",
+   "project": "Irkhuwa Khola-B HPP",
+   "mw": 15.524,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 37,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Irkhuwa Khola",
+   "riverAsGiven": "Irkhuwa Khola",
+   "project": "Irkhuwa Khola Ka HEP",
+   "mw": 15,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 38,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Irkhuwa Khola",
+   "riverAsGiven": "Irkhuwa,Phedi",
+   "project": "Upper Irkhuwa HPP",
+   "mw": 14.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 39,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Irkhuwa Khola",
+   "riverAsGiven": "Irkhuwa Khola",
+   "project": "Super Irkhuwa Khola HEP",
+   "mw": 5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 40,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Isuwa Khola",
+   "riverAsGiven": "Isuwa Khola",
+   "project": "Isuwa Khola Hydropower Project",
+   "mw": 97.2,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 41,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Isuwa Khola",
+   "riverAsGiven": "Isuwa Khola",
+   "project": "Isuwa Khola PRoR Cascade HEP",
+   "mw": 40.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 42,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Isuwa Khola",
+   "riverAsGiven": "Isuwa Khola",
+   "project": "Isuwa PRoR Cascade -2 Hydropower Project",
+   "mw": 9.95,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 43,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Isuwa Khola",
+   "riverAsGiven": "Isuwa Khola",
+   "project": "Isuwa PROR Cascade-3 Hydropower Project",
+   "mw": 9.95,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 44,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kasuwa Khola",
+   "riverAsGiven": "Kasuwa Khola",
+   "project": "Kasuwa Khola HPP",
+   "mw": 45,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 45,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kasuwa Khola",
+   "riverAsGiven": "Kasuwa Khola",
+   "project": "Lower Kasuwa Hydroelectric Project",
+   "mw": 4.07,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 46,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kawa Khola",
+   "riverAsGiven": "Kawa Khola",
+   "project": "Kawa Khola Hydropower Project",
+   "mw": 6.57,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Hatuwagadhi (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 47,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kewa Khola",
+   "riverAsGiven": "Kewa Khola",
+   "project": "Kewa Khola Small Hydropower Project",
+   "mw": 0.99,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "DHANKUTA",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Mahalaxmi (DHANKUTA); Dharmadevi (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 48,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kewa Khola",
+   "riverAsGiven": "Kewa Khola",
+   "project": "Kewa Khola Small Hydropower Project",
+   "mw": 0.99,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "DHANKUTA",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Mahalaxmi (DHANKUTA); Dharmadevi (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 49,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Koluwa Khola",
+   "riverAsGiven": "Koluwa Khola",
+   "project": "Koluwa Khola HydroElectric Project",
+   "mw": 4.74,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 50,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Koluwa Khola",
+   "riverAsGiven": "Koluwa Khola",
+   "project": "Koluwa Khola Hydropower Project",
+   "mw": 4.63,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 51,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kusuwa Khola",
+   "riverAsGiven": "Kusuwa Khola",
+   "project": "Kusuwa Khola Small Hydropower Project",
+   "mw": 0.941,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Panchakhapan (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 52,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Kusuwa Khola",
+   "riverAsGiven": "Kusuwa Khola",
+   "project": "Kusuwa Khola Small Hydropower Project",
+   "mw": 0.941,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Panchakhapan (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 53,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Lankhuwa Khola",
+   "riverAsGiven": "Lankhuwa",
+   "project": "Lankhuwa Khola",
+   "mw": 5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 54,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Lankhuwa Khola",
+   "riverAsGiven": "Lankhuwa",
+   "project": "Upper Lankhuwa Khola Hydropower Project",
+   "mw": 6.4,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chichila (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 55,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Leksuwa Khola",
+   "riverAsGiven": "Leksuwa",
+   "project": "Upper Leksuwa Hydropower Project",
+   "mw": 4.95,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 56,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Leksuwa Khola",
+   "riverAsGiven": "Leksuwa",
+   "project": "Leksuwa Hydroelectric Project",
+   "mw": 4.7,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 57,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Maya Khola",
+   "riverAsGiven": "Maya",
+   "project": "Maya Khola Hydropower Project",
+   "mw": 14.9,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 58,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Maya Khola",
+   "riverAsGiven": "Maya Khola",
+   "project": "Mathillo Maya Khola Hydropower Project",
+   "mw": 5,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 59,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Medok Cheje Khola",
+   "riverAsGiven": "Medok Cheje",
+   "project": "Medokchheje Khola Hydropower Project",
+   "mw": 8.39,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 60,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Medok Cheje Khola",
+   "riverAsGiven": "Medok Cheje",
+   "project": "Medokchheje Khola Hydropower Project",
+   "mw": 4.9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 61,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Panch Pokhari Khola",
+   "riverAsGiven": "Panch Pokhari Khola",
+   "project": "Panchpokhari Khola Hydropower Project",
+   "mw": 8.58,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 62,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Phedi Khola",
+   "riverAsGiven": "Phedi khola (Thumlung)",
+   "project": "Phedi Khola (Thumlung) Small HPP",
+   "mw": 4.3,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 63,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Taksar Pikhuwa",
+   "mw": 8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Ramprasad Rai (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 64,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Pikhuwa Khola",
+   "mw": 5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 65,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "pikhuwa",
+   "project": "Upper Pikhuwa Khola HEP",
+   "mw": 4.9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 66,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Pikhuwa Pashupati HEP",
+   "mw": 4.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 67,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Super Taksar Pikhuwa Hydropower Project",
+   "mw": 9.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 68,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Super Pikhuwa Hydropower Project",
+   "mw": 9.3,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Hatuwagadhi (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 69,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Pikhuwa Khola",
+   "riverAsGiven": "Pikhuwa",
+   "project": "Pikhuwa Khola (Khawa) HPP",
+   "mw": 6.74,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 70,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Down Piluwa",
+   "mw": 10.3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 71,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Upper Piluwa 3 HPP",
+   "mw": 4.95,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 72,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Upper Piluwa Khola-2 SHP",
+   "mw": 4.72,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 73,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Piluwa Khola",
+   "mw": 3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 74,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Lower Piluwa",
+   "mw": 0.99,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 75,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa",
+   "project": "Upper Piluwa-1 HEP",
+   "mw": 7.7,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 76,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa, Tupuwa & Chhange Khola",
+   "project": "Upper Piluwa Hills Small HP Project",
+   "mw": 4.99,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 77,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Piluwa Khola",
+   "riverAsGiven": "Piluwa Khola",
+   "project": "Tallo Piluwa A Hydropower Project",
+   "mw": 4.65,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 78,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Sabha Khola",
+   "mw": 3.3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Panchakhapan (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 79,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Sabha Khola-B HPP",
+   "mw": 32.25,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 80,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Sabha Khola A",
+   "mw": 10.4,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Khandbari (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 81,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha",
+   "project": "Sabha Khola C HEP (Cascade)",
+   "mw": 9.9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 82,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Super Sabha Khola A HPP",
+   "mw": 9.55,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 83,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Super Sabha Khola Small Hydropower Project",
+   "mw": 4.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 84,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Sabha A Hydropower Project",
+   "mw": 9,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Panchakhapan (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 85,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sabha Khola",
+   "riverAsGiven": "Sabha Khola",
+   "project": "Sabha Khola - II Hydroelectric Project",
+   "mw": 9.9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Khandbari (SANKHUWASABHA); Shadananda (BHOJPUR); Panchakhapan (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 86,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Saldim Khola",
+   "riverAsGiven": "Saldim",
+   "project": "Saldim Khola HEP",
+   "mw": 45,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 87,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa",
+   "project": "Sankhuwa Khola HEP",
+   "mw": 41.061,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Khandbari (SANKHUWASABHA); Salpasilichho (BHOJPUR); Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 88,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa",
+   "project": "Upper Sankhuwa Khola HEP",
+   "mw": 40,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 89,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa Khola and Koluwa Khol",
+   "project": "Sankhuwa Khola - 1 Hydropower Project",
+   "mw": 40.8,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 90,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa",
+   "project": "Super Sankhuwa Khola Hydropower Project",
+   "mw": 9.62,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 91,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa Khola",
+   "project": "Super Sankhuwa Hydroelectric Project",
+   "mw": 9.4,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 92,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sankhuwa Khola",
+   "riverAsGiven": "Sankhuwa Khola and sanlaha kho",
+   "project": "Sankhuwa - Sanlaha Khola Hydroelectric Project",
+   "mw": 8.98,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 93,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sanu Khola",
+   "riverAsGiven": "Sanu Khola",
+   "project": "Sanu Khola Hydropower Project",
+   "mw": 2.57,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Salpasilichho (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 94,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Shyam Khola",
+   "riverAsGiven": "Shyam Khola",
+   "project": "Shyam Khola HEP",
+   "mw": 7.25,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 95,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sisuwa Khola",
+   "riverAsGiven": "Sisuwa, Hinuwa",
+   "project": "Sisuwa Khola HEP",
+   "mw": 13.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 96,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sisuwa Khola",
+   "riverAsGiven": "Sisuwa",
+   "project": "Sisuwa Khola - A Hyddroelectric Project",
+   "mw": 9.8,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 97,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Sisuwa Khola",
+   "riverAsGiven": "Sisuwa",
+   "project": "Upper Sisuwa Khola Hydro electric Project",
+   "mw": 4.77,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Silichong (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 98,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Tejo Khola",
+   "riverAsGiven": "Tejo, Thogam",
+   "project": "Tejo Thogam Khola HPP",
+   "mw": 29,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Bhotkhola (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 99,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Yaksuwa Khola",
+   "riverAsGiven": "Yaksuwa",
+   "project": "Yaksuwa Khola Small Hydropower Project",
+   "mw": 0.837,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 100,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Yaksuwa Khola",
+   "riverAsGiven": "Yaksuwa",
+   "project": "Yaksuwa Khola Small Hydropower Project",
+   "mw": 0.837,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 101,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Yankhuwa Khola",
+   "riverAsGiven": "Yankhuwa Khola, Nakhuwa Khola",
+   "project": "Yankhuwa - Nakhuwa Khola Hydropower Project",
+   "mw": 4.92,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "BHOJPUR"
+   ],
+   "localLevel": "Arun (BHOJPUR); Shadananda (BHOJPUR)",
+   "flags": ""
+  },
+  {
+   "id": 102,
+   "basin": "Koshi",
+   "subBasin": "Arun",
+   "river": "Yoksuwa Khola",
+   "riverAsGiven": "Yoksuwa",
+   "project": "Super Yoksuwa Khola Hydroelectric Project",
+   "mw": 2,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Sabhapokhari (SANKHUWASABHA)",
+   "flags": ""
+  },
+  {
+   "id": 103,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Amji Khola",
+   "riverAsGiven": "Amji Khola",
+   "project": "Amji Khola Hydropower Project",
+   "mw": 5.75,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 104,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa Khola",
+   "project": "Ghunsa Khola HEP",
+   "mw": 77.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 105,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa khola",
+   "project": "Ghunsa Khola HEP",
+   "mw": 155.82,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 106,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa Khola",
+   "project": "Ghunsa A Small Hydropower Project",
+   "mw": 0.993,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 107,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa Khola",
+   "project": "Middle Ghunsa HEP",
+   "mw": 30.24,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 108,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa Khola",
+   "project": "Ghunsa Khola Hydropower Project",
+   "mw": 155.82,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 109,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ghunsa Khola",
+   "riverAsGiven": "Ghunsa Khola",
+   "project": "Ghunsa A Small Hydropower Project",
+   "mw": 0.993,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 110,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Panchthar)",
+   "project": "Lower Hewa",
+   "mw": 22.1,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Hilihang (PANCHTHAR); Phidim (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 111,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Panchthar)",
+   "project": "Hewa Khola A",
+   "mw": 14.9,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Falelung (PANCHTHAR); Hilihang (PANCHTHAR); Phidim (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 112,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Panchthar)",
+   "project": "Hewa A Small HEP",
+   "mw": 9.9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Falelung (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 113,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Panchthar)",
+   "project": "Hewa Khola RoR Hydropower Project",
+   "mw": 7.3,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Falelung (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 114,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Hewa Khola",
+   "riverAsGiven": "Hewa (Panchthar)",
+   "project": "Uppermost Hewa Khola Hydropower Project",
+   "mw": 4.9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Falelung (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 115,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ingwa Khola",
+   "riverAsGiven": "Ingwa Khola",
+   "project": "Upper Ingwa Khola",
+   "mw": 9.7,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 116,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Ingwa Khola",
+   "riverAsGiven": "Ingwa Khola",
+   "project": "Lower Ingwa Khola Hydropower Project",
+   "mw": 8,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 117,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Iwa Khola",
+   "riverAsGiven": "Iwa Khola",
+   "project": "Iwa Khola",
+   "mw": 9.9,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 118,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Iwa Khola",
+   "riverAsGiven": "Iwa Khola",
+   "project": "Super Iwa Khola HEP",
+   "mw": 4.795,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 119,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Iwa Khola",
+   "riverAsGiven": "Iwa Khola",
+   "project": "Super Most Iwa HEP",
+   "mw": 4.6,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 120,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Iwa Khola",
+   "riverAsGiven": "Iwa Khola",
+   "project": "Upper Most Iwa Khola HEP",
+   "mw": 4.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 121,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Iwa Khola",
+   "riverAsGiven": "Iwa Khola",
+   "project": "Madhya Iwa Khola Hydropower Project",
+   "mw": 15,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 122,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Kabeli B - 1",
+   "mw": 25,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Pathibhara Yangwarak (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 123,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Kabeli-3 Cascade HEP",
+   "mw": 21.93,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 124,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Super Kabeli Khola A HEP",
+   "mw": 13.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 125,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Super Kabeli Khola HEP",
+   "mw": 12,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 126,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Kabeli B1 Cascade HPP",
+   "mw": 9.94,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Pathibhara Yangwarak (TAPLEJUNG); Hilihang (PANCHTHAR); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 127,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Kabeli-A",
+   "mw": 37.6,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG",
+    "TERHATHUM"
+   ],
+   "localLevel": "Aathrai Tribeni (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG); Hilihang (PANCHTHAR); Aathrai (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 128,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Mathillo Kabeli HEP",
+   "mw": 28.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 129,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Upper Kabeli-2 HEP",
+   "mw": 15,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG); Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 130,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Kabeli-3 Hydropower Project",
+   "mw": 9.85,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 131,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Upper Kabeli A Hydropower Project",
+   "mw": 20,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 132,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Kabeli Khola",
+   "riverAsGiven": "Kabeli Khola",
+   "project": "Upper Kabeli B Hydropower Project",
+   "mw": 5.73,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 133,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Khoranga Khola",
+   "riverAsGiven": "Khoranga Khola",
+   "project": "Upper Khorunga HPP",
+   "mw": 7.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Phedap (TERHATHUM); Menchayam (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 134,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Khoranga Khola",
+   "riverAsGiven": "Khoranga Khola",
+   "project": "Khorunga Khola",
+   "mw": 4.8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Phedap (TERHATHUM); Myanglung (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 135,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Khoranga Khola",
+   "riverAsGiven": "Khoranga Khola",
+   "project": "Lower Khorunga",
+   "mw": 5.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Phedap (TERHATHUM); Myanglung (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 136,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Khoranga Khola",
+   "riverAsGiven": "Khoranga, Tangmaya",
+   "project": "Khorunga-Tangmaya Khola Hydropower Project",
+   "mw": 2,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Phedap (TERHATHUM); Menchayam (TERHATHUM); Myanglung (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 137,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Koya Khola",
+   "riverAsGiven": "Koya Khola",
+   "project": "Koya Khola PRoR Hydropower Project",
+   "mw": 4.96,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Aathrai (TERHATHUM); Phedap (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 138,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Lambu Khola",
+   "riverAsGiven": "Lambu",
+   "project": "Lambu Khola Hydropower Project",
+   "mw": 9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TERHATHUM"
+   ],
+   "localLevel": "Chhathar (TERHATHUM); Laligurans (TERHATHUM); Myanglung (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 139,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Lowa Khola",
+   "riverAsGiven": "Lowa",
+   "project": "Lowa Khola Hydropower Project",
+   "mw": 7.39,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 140,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Maiwa Khola",
+   "riverAsGiven": "Maiwa",
+   "project": "Upper Maiwa HPP",
+   "mw": 17.85,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 141,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Maiwa Khola",
+   "riverAsGiven": "Maiwa khola",
+   "project": "Maiwa Khola Hydropower Project",
+   "mw": 12.504,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG); Phungling (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 142,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Maiwa Khola",
+   "riverAsGiven": "Maiwa",
+   "project": "Maiwa - Bhute Khola Hydropower Project",
+   "mw": 6.13,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 143,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Mewa Khola Hydropower project",
+   "mw": 50,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 144,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Middle Mewa HPP",
+   "mw": 73.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 145,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Upper Mewa Khola -A HEP",
+   "mw": 31.92,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 146,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Mewa khola HEP",
+   "mw": 23,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 147,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Upper Mewa Hydropower Project",
+   "mw": 8.175,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Yangwarak (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 148,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola & Phedi Khola",
+   "project": "Super Mewa Khola Hydropower Project",
+   "mw": 8,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 149,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Mewa Khola",
+   "riverAsGiven": "Mewa Khola",
+   "project": "Lower Mewa Khola Hydropower Project",
+   "mw": 6.63,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 150,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Muwa Khola",
+   "riverAsGiven": "Muwa Khola",
+   "project": "Muwa Khola Hydropower Project",
+   "mw": 4.89,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Falelung (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 151,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Nawa Khola",
+   "riverAsGiven": "Nawa Khola",
+   "project": "Nawa Khola Hydropower Project",
+   "mw": 4.064,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Miklajung (PANCHTHAR); Tumbewa (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 152,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Nawa Khola",
+   "riverAsGiven": "Nawa Khola",
+   "project": "Lowermost Nawa Khola Hydropower Project",
+   "mw": 3.13,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Miklajung (PANCHTHAR); Tumbewa (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 153,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Nenwa Khola",
+   "riverAsGiven": "Nenwa",
+   "project": "Nenwa Khola Hydropower Project",
+   "mw": 2.48,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Maiwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 154,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Nuwa Khola",
+   "riverAsGiven": "Nuwa, sipchuwa",
+   "project": "Nuwa Tatha Sipchuwa Khola Hydropower Project",
+   "mw": 4.54,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 155,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Palun Khola",
+   "riverAsGiven": "Palun Khola",
+   "project": "Palun khola 1 HEP",
+   "mw": 30,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 156,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Palun Khola",
+   "riverAsGiven": "Palun Khola",
+   "project": "Palun Khola Small HEP",
+   "mw": 21,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 157,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Palun Khola",
+   "riverAsGiven": "Palun Khola",
+   "project": "Super Palung HEP",
+   "mw": 5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 158,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Palun Khola",
+   "riverAsGiven": "Palun Khola",
+   "project": "Pachpokhari Palung Hydropower Project",
+   "mw": 9.85,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG); Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 159,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Phawa Khola",
+   "riverAsGiven": "Phawa Khola",
+   "project": "Upper Phawa HPP",
+   "mw": 5.8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 160,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Phawa Khola",
+   "riverAsGiven": "Phawa Khola",
+   "project": "Phawa khola Hydropower Project",
+   "mw": 5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Pathibhara Yangwarak (TAPLEJUNG); Hilihang (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 161,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Phawa Khola",
+   "riverAsGiven": "Phawa Khola",
+   "project": "Phungling Phawa Hydropower Project",
+   "mw": 4.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG); Phungling (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 162,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Pheme Khola",
+   "riverAsGiven": "Pheme",
+   "project": "Feme khola",
+   "mw": 0.995,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR"
+   ],
+   "localLevel": "Phidim (PANCHTHAR)",
+   "flags": ""
+  },
+  {
+   "id": 163,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Saju Khola",
+   "riverAsGiven": "Saju Khola",
+   "project": "Saju Khola Hydroelectric Project",
+   "mw": 7.41,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 164,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Simbuwa Khola",
+   "riverAsGiven": "Simbuwa Khola",
+   "project": "Simbuwa Khola HEP",
+   "mw": 70.3,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 165,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Simbuwa Khola",
+   "riverAsGiven": "Simbuwa Khola",
+   "project": "Mathillo Simbuwa Khola HEP",
+   "mw": 40.03,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG); Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 166,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Simbuwa Khola",
+   "riverAsGiven": "Simbuwa Khola",
+   "project": "Super Simbuwa Khola Hydropower Project",
+   "mw": 38.2,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG); Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 167,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Siwa Khola",
+   "riverAsGiven": "Siwa Khola",
+   "project": "Siwakhola HEP",
+   "mw": 9.3,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 168,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Siwa Khola",
+   "riverAsGiven": "Siwa Khola",
+   "project": "Super Siwa Khola Hydropower Project",
+   "mw": 9.6,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 169,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Siwa Khola",
+   "riverAsGiven": "Siwa Khola",
+   "project": "Mathillo Siwa Khola Hydropower Project",
+   "mw": 8.74,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 170,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Siwa Khola",
+   "riverAsGiven": "Siwa Khola",
+   "project": "Super Siwa Khola - A Hydropower Project",
+   "mw": 4.94,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 171,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Siwa Khola",
+   "riverAsGiven": "Siwa Khola",
+   "project": "Siwa Khola Hydropower Project",
+   "mw": 4.6,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 172,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Sona Khola",
+   "riverAsGiven": "Sona Khola, Khahare Khola",
+   "project": "Sona Khola HEP",
+   "mw": 9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 173,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Sona Khola",
+   "riverAsGiven": "Sona Khola & tributary",
+   "project": "Super Sona Hydropower Project",
+   "mw": 4.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 174,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Middle Tamor",
+   "mw": 73,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Mikwakhola (TAPLEJUNG); Phaktanglung (TAPLEJUNG); Phungling (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 175,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Upper Tamor",
+   "mw": 285,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sirijangha (TAPLEJUNG); Phaktanglung (TAPLEJUNG); Phungling (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 176,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Super Tamor HEP",
+   "mw": 166,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 177,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor & Mewa",
+   "project": "Tamor Mewa",
+   "mw": 128,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Aathrai Tribeni (TAPLEJUNG); Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG); Phungling (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 178,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Upper Tamor A HEP",
+   "mw": 60,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 179,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Tamor Khola",
+   "mw": 43,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 180,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Tamor Khola-5 HEP",
+   "mw": 37.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Phaktanglung (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 181,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Tamor Storage",
+   "mw": 200,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TERHATHUM"
+   ],
+   "localLevel": "Falgunanda (PANCHTHAR); Hilihang (PANCHTHAR); Kummayak (PANCHTHAR); Phidim (PANCHTHAR); Aathrai (TERHATHUM); Chhathar (TERHATHUM); Phedap (TERHATHUM); Menchayam (TERHATHUM); Myanglung (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 182,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Tamor Mulghat PRoR Hydropower Project",
+   "mw": 145,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "DHANKUTA",
+    "PANCHTHAR",
+    "TERHATHUM"
+   ],
+   "localLevel": "Miklajung (PANCHTHAR); Tumbewa (PANCHTHAR); Chaubise (DHANKUTA); Chhathar Jorpati (DHANKUTA); Dhankuta (DHANKUTA); Sangurigadhi (DHANKUTA); Chhathar (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 183,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor, Nawa",
+   "project": "Tamor - Nawa Pumped Storage Hydropower Project",
+   "mw": 99.5,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "DHANKUTA",
+    "PANCHTHAR",
+    "TERHATHUM"
+   ],
+   "localLevel": "Miklajung (PANCHTHAR); Tumbewa (PANCHTHAR); Chaubise (DHANKUTA); Chhathar (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 184,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tamor (main stem)",
+   "riverAsGiven": "Tamor",
+   "project": "Tamor Mewa - 2 Hydropower Project",
+   "mw": 18.5,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "PANCHTHAR",
+    "TAPLEJUNG",
+    "TERHATHUM"
+   ],
+   "localLevel": "Aathrai Tribeni (TAPLEJUNG); Phungling (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG); Hilihang (PANCHTHAR); Aathrai (TERHATHUM)",
+   "flags": ""
+  },
+  {
+   "id": 185,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tawa Khola",
+   "riverAsGiven": "Tawa Khola",
+   "project": "Lower Tawakhola HEP",
+   "mw": 7.1,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 186,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tawa Khola",
+   "riverAsGiven": "Tawa Khola, siwa khola & Yamph",
+   "project": "Upper Tawa Khola Hydroelectric Project",
+   "mw": 6.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 187,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tawa Khola",
+   "riverAsGiven": "Tawa Khola",
+   "project": "Super Tawa Khola Hydropower Project",
+   "mw": 4.9,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 188,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Tawa Khola",
+   "riverAsGiven": "Tawa Khola, Kunlin Khola",
+   "project": "Tawa Khola - 1 Hydropower Project",
+   "mw": 4.65,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Sidingba (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 189,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Yangdeli Khola",
+   "riverAsGiven": "Yangdeli",
+   "project": "Yangdeli Khola Hydropower Project",
+   "mw": 4.95,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Maiwakhola (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 190,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Yanwa Khola",
+   "riverAsGiven": "Yanwa Khola",
+   "project": "Yangwa Khola Hydropower Project",
+   "mw": 2.66,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 191,
+   "basin": "Koshi",
+   "subBasin": "Tamor",
+   "river": "Yanwa Khola",
+   "riverAsGiven": "Yanwa Khola",
+   "project": "Yanwa Khola Hydroelectric Project",
+   "mw": 4.98,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "TAPLEJUNG"
+   ],
+   "localLevel": "Meringden (TAPLEJUNG)",
+   "flags": ""
+  },
+  {
+   "id": 192,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Adheri Khola",
+   "riverAsGiven": "Adheri Khola",
+   "project": "Adheri Khola Hydropower Project",
+   "mw": 0.832,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 193,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Adheri Khola",
+   "riverAsGiven": "Adheri Khola",
+   "project": "Adheri Khola Hydropower Project",
+   "mw": 0.832,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 194,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Bom Khola",
+   "riverAsGiven": "Bom Khola",
+   "project": "Lower Bom Khola HPP",
+   "mw": 0.184,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 195,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Budum Khola",
+   "riverAsGiven": "budum",
+   "project": "Budum HEP",
+   "mw": 14.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 196,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Budum Khola",
+   "riverAsGiven": "budum",
+   "project": "Upper Budum Khola Hydropower Project",
+   "mw": 4.6,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 197,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Buku Khola",
+   "riverAsGiven": "Buku",
+   "project": "Buku Khola",
+   "mw": 6,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU); Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 198,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Buku Khola",
+   "riverAsGiven": "Buku",
+   "project": "Buku-Kapati Hydropower Project",
+   "mw": 5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU); Khijidemba (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 199,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Buku Khola",
+   "riverAsGiven": "Buku",
+   "project": "Upper Buku Khola Small Hydropower Project",
+   "mw": 0.985,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 200,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Buku Khola",
+   "riverAsGiven": "Buku",
+   "project": "Upper Buku Khola Small Hydropower Project",
+   "mw": 0.985,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 201,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Diku Khola",
+   "riverAsGiven": "Diku khola",
+   "project": "Nunthala Deku Hydropower Project",
+   "mw": 4.1,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 202,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dobhan Khola",
+   "riverAsGiven": "Dobhan Khola",
+   "project": "Dobhan Khola Hydroelectric Project",
+   "mw": 4.2,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 203,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi-2 (Jaleswar) HPP",
+   "mw": 70,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 204,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi - 4 Hydropower Project",
+   "mw": 47,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 205,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi Storage HEP",
+   "mw": 600,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG",
+    "OKHALDHUNGA",
+    "SOLUKHUMBU",
+    "UDAYAPUR"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sunkoshi (UDAYAPUR); Nechasalyan (SOLUKHUMBU); Diprung (KHOTANG); Halesi Tuwachung (KHOTANG); Chisankhugadhi (OKHALDHUNGA); Rawa Besi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 206,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Surke Dudhkoshi HEP",
+   "mw": 188,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Khumbupasanglahmu (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 207,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi-6 HEP",
+   "mw": 171,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 208,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi V HEP",
+   "mw": 110,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 209,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi Storage (with Dam - Toe Powerhouse) Hydropower Pro",
+   "mw": 70,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG",
+    "OKHALDHUNGA",
+    "SOLUKHUMBU",
+    "UDAYAPUR"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sunkoshi (UDAYAPUR); Nechasalyan (SOLUKHUMBU); Diprung (KHOTANG); Halesi Tuwachung (KHOTANG); Chisankhugadhi (OKHALDHUNGA); Rawa Besi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 210,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudh Koshi (main stem)",
+   "riverAsGiven": "Dudhkoshi",
+   "project": "Dudhkoshi - 9 Hydropower Project",
+   "mw": 166,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 211,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudhkunda Khola",
+   "riverAsGiven": "Dudhkunda (Solu)",
+   "project": "Lower Dudhkunda Hydropower Project",
+   "mw": 9.48,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 212,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudhkunda Khola",
+   "riverAsGiven": "Dudhkunda (Solu)",
+   "project": "Mathillo DudhKunda Hydropower Project",
+   "mw": 9.4,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 213,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudhkunda Khola",
+   "riverAsGiven": "Dudhkunda (Solu)",
+   "project": "Dudhkunda Hydropower Project",
+   "mw": 4.97,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 214,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Dudhkunda Khola",
+   "riverAsGiven": "Dudhkunda (Solu)",
+   "project": "Dudhkunda Hydropower Project",
+   "mw": 1.925,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 215,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Hongu Khola I HEP",
+   "mw": 30,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 216,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Hongu Khola HEP",
+   "mw": 28.9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 217,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Middle Hongu Khola B HEP",
+   "mw": 22.9,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 218,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Madhya Hongu Khola -A HPP",
+   "mw": 22,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 219,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Lower Hongu Hydropower Project",
+   "mw": 30.2,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 220,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Hongu Khola",
+   "riverAsGiven": "Hongu Khola",
+   "project": "Hongu Dovan Hydropower Project",
+   "mw": 5.43,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 221,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Inkhu Khola",
+   "riverAsGiven": "Inkhu",
+   "project": "Middle Inkhu Hydroelectric Project",
+   "mw": 27.9,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 222,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Inkhu Khola",
+   "riverAsGiven": "Inkhu",
+   "project": "Super Inkhu Khola HEP",
+   "mw": 24.41,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Khumbupasanglahmu (SOLUKHUMBU); Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 223,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Inkhu Khola",
+   "riverAsGiven": "Inkhu",
+   "project": "Upper Inkhu Khola HEP",
+   "mw": 24.22,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU); Mahakulung (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 224,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Inkhu Khola",
+   "riverAsGiven": "Inkhu",
+   "project": "Lower Inkhu HEP",
+   "mw": 9.8,
+   "category": "Application (Construction)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 225,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Inkhu Khola",
+   "riverAsGiven": "Inkhu",
+   "project": "Inkhu Khola Hydropower Project",
+   "mw": 4.9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU); Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 226,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Junbeshi Khola",
+   "riverAsGiven": "Junbeshi",
+   "project": "Upper Junbesi Khola HEP",
+   "mw": 5.875,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 227,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Junbeshi Khola",
+   "riverAsGiven": "Junbeshi",
+   "project": "Junbeshi",
+   "mw": 5.2,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 228,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Junbeshi Khola",
+   "riverAsGiven": "Junbeshi",
+   "project": "Junbesi Khola Cascade Hydropower Project",
+   "mw": 0.99,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 229,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Junbeshi Khola",
+   "riverAsGiven": "Junbeshi",
+   "project": "Junbesi Khola Cascade Hydropower Project",
+   "mw": 0.99,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 230,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kaku Khola",
+   "riverAsGiven": "Kaku Khola",
+   "project": "Kaku Khola - 0 Hydropower Project",
+   "mw": 0.99,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 231,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kaku Khola",
+   "riverAsGiven": "Kaku Khola",
+   "project": "Kaku Khola Hydropower Project",
+   "mw": 4.9,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 232,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kaku Khola",
+   "riverAsGiven": "Kaku Khola",
+   "project": "Kaku Khola - 0 Hydropower Project",
+   "mw": 0.99,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 233,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kankhu Khola",
+   "riverAsGiven": "Kankhu Khola",
+   "project": "Khankhu Khola Hydropower Project",
+   "mw": 10.35,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Mahakulung (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 234,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kinja Khola",
+   "riverAsGiven": "Kinja Khola",
+   "project": "Kinja Khola Hydropower Project",
+   "mw": 4.6,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 235,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Kinja Khola",
+   "riverAsGiven": "Kinja Khola",
+   "project": "Kinja 1 Hydroelectric Project",
+   "mw": 3.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 236,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Luja Khola",
+   "riverAsGiven": "Luja Khola",
+   "project": "Luja Khola HEP",
+   "mw": 24.8,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 237,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Luja Khola",
+   "riverAsGiven": "Luja Khola",
+   "project": "Luja Khola Cascade Hydropower Project",
+   "mw": 9.8,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 238,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Luja Khola",
+   "riverAsGiven": "Luja Khola",
+   "project": "Upper Luja Khola Hydropower Project",
+   "mw": 9.8,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 239,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Marbu Khola",
+   "riverAsGiven": "Marbu Khola",
+   "project": "Super Marbu Khola Hydropower Project",
+   "mw": 2.5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 240,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Marbu Khola",
+   "riverAsGiven": "Marbu Khola",
+   "project": "Upper Marbu Mini Hydropower Project",
+   "mw": 1.48,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 241,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Marbu Khola",
+   "riverAsGiven": "Marbu Khola",
+   "project": "Small Marbu Khola Hydropower Project",
+   "mw": 1.25,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 242,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Marbu Khola",
+   "riverAsGiven": "Marbu Khola",
+   "project": "Small Marbu Khola Hydropower Project",
+   "mw": 0.98,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 243,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Monjo Khola",
+   "riverAsGiven": "Monjo",
+   "project": "Monjo Khola Mini HEP",
+   "mw": 0.593,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 244,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Monjo Khola",
+   "riverAsGiven": "Monjo",
+   "project": "Monjo Khola Mini HEP",
+   "mw": 0.593,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 245,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Namche Khola",
+   "riverAsGiven": "Namche Khola",
+   "project": "Namche Khola Mini HPP",
+   "mw": 0.183,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 246,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Rauje Khola",
+   "riverAsGiven": "Rauje Khola",
+   "project": "Rauje Khola HPP",
+   "mw": 18.6,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 247,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Rauje Khola",
+   "riverAsGiven": "Rauje Khola",
+   "project": "Rauje Khola Hydropower Project",
+   "mw": 4.23,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 248,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Rok Khola",
+   "riverAsGiven": "Rok Khola",
+   "project": "Rok Khola Hydropower Project",
+   "mw": 3.145,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Sotang (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 249,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Sisa Khola",
+   "riverAsGiven": "Sisa Khola",
+   "project": "Sisa Khola Hydropower Project",
+   "mw": 5,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 250,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Solu Khola (Dudha Koshi)",
+   "mw": 86,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Nechasalyan (SOLUKHUMBU); Ainselukhark (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 251,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Lower Solu Hydropower Project",
+   "mw": 82,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 252,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Solu Hydropower Project",
+   "mw": 23.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 253,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Upper Solu Khola HPP",
+   "mw": 19.8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 254,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Dudhkunda Khola HEP",
+   "mw": 12,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 255,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Mid Solu Khola HEP",
+   "mw": 9.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 256,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Salleri Chialsa",
+   "mw": 0.6,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 257,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Solu Khola",
+   "riverAsGiven": "Solu Khola",
+   "project": "Salleri Chialsa Hydropower Project",
+   "mw": 4,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Solududhakunda (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 258,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Surke Khola",
+   "riverAsGiven": "Surke Khola & Bom",
+   "project": "Surke Khola Hydropower Project",
+   "mw": 4.8,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 259,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Thame Khola",
+   "riverAsGiven": "Thame Khola",
+   "project": "Thame Small HPP",
+   "mw": 0.63,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Khumbupasanglahmu (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 260,
+   "basin": "Koshi",
+   "subBasin": "Dudh Koshi",
+   "river": "Thane Khola",
+   "riverAsGiven": "Thane khola",
+   "project": "Thane Khola Hydropower Project",
+   "mw": 0.826,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Dudhkoshi (SOLUKHUMBU)",
+   "flags": ""
+  },
+  {
+   "id": 261,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Elun Khola",
+   "riverAsGiven": "Elun Khola",
+   "project": "Elun Khola",
+   "mw": 0.987,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 262,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Molun",
+   "project": "Molun Khola SHP",
+   "mw": 7,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 263,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Malun",
+   "project": "Aayu Malun Khola HEP",
+   "mw": 21,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 264,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Molung",
+   "project": "Middle Molung Khola Small HEP",
+   "mw": 6,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Molung (OKHALDHUNGA); Siddhicharan (OKHALDHUNGA); Sunkoshi (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 265,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Malung Khola",
+   "project": "Super Molung Khola Hydropower Project",
+   "mw": 8.6,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 266,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Malun",
+   "project": "Paara Molung PRoR Hydropower Project",
+   "mw": 8.53,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Manebhanjyang (OKHALDHUNGA); Siddhicharan (OKHALDHUNGA); Sunkoshi (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 267,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Molung",
+   "project": "Paara Molung Cascade Hydropower Project",
+   "mw": 4.77,
+   "category": "Application (Survey)",
+   "province": "Koshi; Madhesh",
+   "districts": [
+    "OKHALDHUNGA",
+    "SIRAHA"
+   ],
+   "localLevel": "Manebhanjyang (OKHALDHUNGA); Sunkoshi (OKHALDHUNGA); Dhangadhimai (SIRAHA); Sukhipur (SIRAHA)",
+   "flags": "Multi-province: Koshi; Madhesh"
+  },
+  {
+   "id": 268,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Molung Khola",
+   "riverAsGiven": "Molung",
+   "project": "Molung Cascade Hydropower Project",
+   "mw": 2.4,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG",
+    "OKHALDHUNGA",
+    "SANKHUWASABHA"
+   ],
+   "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA); Kepilasagadhi (KHOTANG); Sunkoshi (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 269,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Pokali Khola",
+   "riverAsGiven": "Pokali",
+   "project": "Pokali Khola Hydroelectric Project",
+   "mw": 4.55,
+   "category": "Application (Survey)",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Likhu (OKHALDHUNGA); Likhu Tamakoshi (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 270,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Sapsu Khola",
+   "riverAsGiven": "Sapsu Khola",
+   "project": "Sapsu - 1 Hydropower Project",
+   "mw": 2,
+   "category": "Survey License",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 271,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Sepli Khola",
+   "riverAsGiven": "Sepli Khola",
+   "project": "Sepli Khola HEP",
+   "mw": 5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 272,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Sepli Khola",
+   "riverAsGiven": "Sepli Khola",
+   "project": "Tallo Sepli Khola Hydropower Project",
+   "mw": 5,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "OKHALDHUNGA"
+   ],
+   "localLevel": "Molung (OKHALDHUNGA)",
+   "flags": ""
+  },
+  {
+   "id": 273,
+   "basin": "Koshi",
+   "subBasin": "Sun Koshi",
+   "river": "Sun Koshi (main stem)",
+   "riverAsGiven": "Sunkoshi",
+   "project": "Sunkoshi - 1 Storage Hydropower Project",
+   "mw": 1357,
+   "category": "Application (Survey)",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "KHOTANG",
+    "OKHALDHUNGA",
+    "RAMECHHAP",
+    "SINDHULI",
+    "UDAYAPUR"
+   ],
+   "localLevel": "Katari (UDAYAPUR); Sunkoshi (UDAYAPUR); Halesi Tuwachung (KHOTANG); Chisankhugadhi (OKHALDHUNGA); Sunkoshi (OKHALDHUNGA); Phikkal (SINDHULI); Tinpatan (SINDHULI); Ramechhap (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 274,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu -1",
+   "mw": 77,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "RAMECHHAP",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 275,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu -2",
+   "mw": 55,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "RAMECHHAP",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 276,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu-4",
+   "mw": 52.4,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP); Likhu Tamakoshi (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 277,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu Khola 'A'",
+   "mw": 51,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP",
+    "SOLUKHUMBU"
+   ],
+   "localLevel": "Likhupike (SOLUKHUMBU); Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 278,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Lower Likhu",
+   "mw": 28.1,
+   "category": "Operation",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Likhu (OKHALDHUNGA); Likhu Tamakoshi (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 279,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu Khola HPP",
+   "mw": 30,
+   "category": "Construction",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 280,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Middle Likhu Small HEP",
+   "mw": 8.6,
+   "category": "Construction",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 281,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Tallo Likhu Cascade Hydropower Project",
+   "mw": 6,
+   "category": "Construction",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Likhu (OKHALDHUNGA); Likhu Tamakoshi (RAMECHHAP); Ramechhap (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 282,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu Khola HEP",
+   "mw": 36,
+   "category": "Survey License",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Champadevi (OKHALDHUNGA); Likhu (OKHALDHUNGA); Ramechhap (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 283,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Likhu - 4 \"A\" Cascade Hydropower Project",
+   "mw": 12.5,
+   "category": "Survey License",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Likhu (OKHALDHUNGA); Likhu Tamakoshi (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 284,
+   "basin": "Koshi",
+   "subBasin": "Likhu",
+   "river": "Likhu (main stem)",
+   "riverAsGiven": "Likhu Khola",
+   "project": "Ramailo Likhu Jalavidyut Aayojana",
+   "mw": 7.7,
+   "category": "Survey License",
+   "province": "Koshi; Bagmati",
+   "districts": [
+    "OKHALDHUNGA",
+    "RAMECHHAP"
+   ],
+   "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
+   "flags": "Multi-province: Koshi; Bagmati"
+  },
+  {
+   "id": 285,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Buwa Khola",
+   "riverAsGiven": "Buwa Khola",
+   "project": "Buwa Khola Hydroelectric Project",
+   "mw": 4.8,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Barahapokhari (KHOTANG); Jantedhunga (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 286,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Lidin Khola",
+   "riverAsGiven": "Lidin Khola",
+   "project": "Lidin Khola Hydropower Project",
+   "mw": 8.28,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 287,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Miya Khola",
+   "riverAsGiven": "Miya",
+   "project": "Miya Khola",
+   "mw": 0.996,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Rupakot Majhuwagadhi (KHOTANG); Sakela (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 288,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa Khola",
+   "project": "Rawa Khola",
+   "mw": 3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 289,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa Khola",
+   "project": "Rawa Khola HPP",
+   "mw": 6.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Ainselukhark (KHOTANG); Rawa Besi (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 290,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa",
+   "project": "Rawa Khola HEP",
+   "mw": 5.4,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 291,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa",
+   "project": "Lower Mid Rawa Khola HEP",
+   "mw": 4,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 292,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa Khola, Sung Khola",
+   "project": "Mid Rawa Khola HEP",
+   "mw": 2.5,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 293,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Rawa Khola",
+   "riverAsGiven": "Rawa Khola",
+   "project": "Super Rawa Khola Hydropower Project",
+   "mw": 3.45,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 294,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Sapsup Khola",
+   "riverAsGiven": "Sapsup Khola",
+   "project": "Sapsup Khola Small Hydro Electric Project",
+   "mw": 7.151,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Diprung (KHOTANG); Halesi Tuwachung (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 295,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Sapsup Khola",
+   "riverAsGiven": "Sapsup Khola",
+   "project": "Lower Sapsup Khola Hydroelectric Project",
+   "mw": 8.6,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Diprung (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 296,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Sapsup Khola",
+   "riverAsGiven": "Sapsup Khola",
+   "project": "Middle Sapsup Khola Hydropower Project",
+   "mw": 4.12,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Diprung (KHOTANG); Rupakot Majhuwagadhi (KHOTANG); Sakela (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 297,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Sawa Khola",
+   "riverAsGiven": "Sawa Khola",
+   "project": "Sawa Khola Hydropower Project",
+   "mw": 3.3,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Barahapokhari (KHOTANG); Khotehang (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 298,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Tap Khola",
+   "riverAsGiven": "Tap Khola & Bhagu Khola",
+   "project": "Middle Tap Hydropower Project",
+   "mw": 9.54,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 299,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Tap Khola",
+   "riverAsGiven": "Tap",
+   "project": "Tap Khola Hydropower Project",
+   "mw": 8.724,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 300,
+   "basin": "Koshi",
+   "subBasin": "Khotang rivers (drainage unverified)",
+   "river": "Tap Khola",
+   "riverAsGiven": "Tap Khola",
+   "project": "Mathillo Tap Khola Hydroelectric Project",
+   "mw": 5.8,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "KHOTANG"
+   ],
+   "localLevel": "Kepilasagadhi (KHOTANG)",
+   "flags": ""
+  },
+  {
+   "id": 301,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Deumai Khola",
+   "riverAsGiven": "Deumai",
+   "project": "Upper Deumai Khola Small HEP",
+   "mw": 8.3,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Deumai (ILAM); Fakphokthum (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 302,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Deumai Khola",
+   "riverAsGiven": "deumai",
+   "project": "Deumai Khola Storage Hydropower Project",
+   "mw": 57.56,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Mangsebung (ILAM); Deumai (ILAM); Mai (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 303,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Jogmai Khola",
+   "riverAsGiven": "Jogmai Khola",
+   "project": "Jogmai Khola",
+   "mw": 7.6,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Suryodaya (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 304,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Jogmai Khola",
+   "riverAsGiven": "Jogmai Khola",
+   "project": "Lower Jogmai Khola HPP",
+   "mw": 6.2,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 305,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Jogmai Khola",
+   "riverAsGiven": "Jogmai Khola",
+   "project": "Jogmai Cascade",
+   "mw": 5.2,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Suryodaya (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 306,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Jogmai Khola",
+   "riverAsGiven": "Jogmai Khola & Mayum Khola",
+   "project": "Jogmai - Mayum Hydropower Project",
+   "mw": 4.98,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Suryodaya (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 307,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Mai",
+   "mw": 22,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Deumai (ILAM); Illam (ILAM); Mai (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 308,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Upper Mai Hydropower Project (Panchakanya Mai Hydropwer limi",
+   "mw": 12,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Sandakpur (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 309,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Super Mai-A HPP",
+   "mw": 9.6,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Sandakpur (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 310,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Mai Beni HPP",
+   "mw": 9.51,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 311,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Mai Cascade HPP",
+   "mw": 8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Illam (ILAM); Mai (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 312,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Super Mai Hydropower Project",
+   "mw": 7.8,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 313,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Mai Cascade",
+   "mw": 7,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Mai (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 314,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Upper Mai -C",
+   "mw": 6.1,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Sandakpur (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 315,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Mai Khola",
+   "mw": 4.5,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 316,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Mai Khola",
+   "riverAsGiven": "Mai Khola",
+   "project": "Super Mai Khola Cascade HPP",
+   "mw": 3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 317,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Phak Phok Khola",
+   "riverAsGiven": "Phak Phok Khola",
+   "project": "Phakphok Khola Hydropower Project",
+   "mw": 4.7,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Mangsebung (ILAM); Deumai (ILAM); Fakphokthum (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 318,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Puwa Khola",
+   "riverAsGiven": "Puwa",
+   "project": "Puwa",
+   "mw": 6.2,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 319,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Puwa Khola",
+   "riverAsGiven": "Puwa",
+   "project": "Puwa II hydropower Project",
+   "mw": 4.96,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 320,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Puwa Khola",
+   "riverAsGiven": "Puwa",
+   "project": "Puwa Khola-1",
+   "mw": 4,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Deumai (ILAM); Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 321,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Puwa Khola",
+   "riverAsGiven": "Puwa",
+   "project": "Upper Puwa-1",
+   "mw": 3,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Illam (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 322,
+   "basin": "Other rivers",
+   "subBasin": "Kankai (Mai Khola)",
+   "river": "Siddhi Khola",
+   "riverAsGiven": "Siddhi Khola",
+   "project": "Siddhi Khola",
+   "mw": 10,
+   "category": "Operation",
+   "province": "Koshi",
+   "districts": [
+    "ILAM"
+   ],
+   "localLevel": "Rong (ILAM); Suryodaya (ILAM)",
+   "flags": ""
+  },
+  {
+   "id": 323,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Upper Khadam SHP",
+   "mw": 0.99,
+   "category": "Construction",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": ""
+  },
+  {
+   "id": 324,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Ultimate Khadam Khola Small Hydropower Project",
+   "mw": 0.996,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 325,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Super Khadam Khola Small Hydropower Project",
+   "mw": 0.95,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 326,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Lower Khadam Khola Small Hydropower Project",
+   "mw": 0.937,
+   "category": "Survey License",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 327,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Ultimate Khadam Khola Small Hydropower Project",
+   "mw": 0.996,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 328,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Super Khadam Khola Small Hydropower Project",
+   "mw": 0.95,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  },
+  {
+   "id": 329,
+   "basin": "Other rivers",
+   "subBasin": "Khadam Khola (Morang)",
+   "river": "Khadam Khola",
+   "riverAsGiven": "Khadam",
+   "project": "Lower Khadam Khola Small Hydropower Project",
+   "mw": 0.937,
+   "category": "Application (Survey)",
+   "province": "Koshi",
+   "districts": [
+    "MORANG"
+   ],
+   "localLevel": "Kerabari (MORANG)",
+   "flags": "Same name+MW in: Application (Survey) / Survey License"
+  }
+ ]
+}

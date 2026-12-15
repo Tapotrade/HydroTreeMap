@@ -1,0 +1,83 @@
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync } from 'node:fs'
+import { test } from 'node:test'
+import { allBranches, buildTree, isUnverified } from '../src/data/buildTree.ts'
+import { applyFilters, NO_FILTERS } from '../src/data/filters.ts'
+import { findCrossFileRepeats, parseProvince } from '../src/data/parseProvince.ts'
+import { searchProjects } from '../src/data/search.ts'
+import type { ProjectRecord } from '../src/data/types.ts'
+
+const DATA = new URL('../data/', import.meta.url)
+const files = readdirSync(DATA).filter((name) => name.endsWith('-projects.json'))
+const read = (file: string): { projects: ProjectRecord[] } =>
+  JSON.parse(readFileSync(new URL(file, DATA), 'utf8'))
+/** Adds MW as whole kW, so the expected sums carry no floating-point error. */
+const kw = (records: { mw: number }[]) => records.reduce((sum, r) => sum + Math.round(r.mw * 1000), 0)
+
+for (const file of files) {
+  const raw = read(file).projects
+  const parsed = parseProvince(file, read(file))
+
+  test(`${file}: every record is used, unchanged`, () => {
+    assert.deepEqual(parsed.problems, [])
+    assert.deepEqual(parsed.projects.map(({ key: _k, file: _f, ...record }) => record), raw)
+  })
+
+  test(`${file}: every branch total matches the raw records`, () => {
+    const tree = buildTree(parsed.projects)
+    assert.equal(tree.reduce((sum, b) => sum + b.count, 0), raw.length)
+    for (const branch of allBranches(tree)) {
+      const [basin, subBasin, river] = JSON.parse(branch.key)
+      const members = raw.filter(
+        (r) =>
+          r.basin === basin &&
+          (subBasin === undefined || r.subBasin === subBasin) &&
+          (river === undefined || r.river === river),
+      )
+      assert.equal(branch.count, members.length, branch.key)
+      assert.equal(Math.round(branch.mw * 1000), kw(members), branch.key)
+    }
+  })
+}
+
+const sample = read(files[0]).projects
+
+test('two province files share basins without clashing ids, and repeats are reported', () => {
+  const a = parseProvince('a-projects.json', { projects: sample.slice(0, 3) })
+  const b = parseProvince('b-projects.json', {
+    projects: [sample[0], { ...sample[1], id: 2, project: 'Somewhere else' }],
+  })
+  const all = [...a.projects, ...b.projects]
+  assert.equal(new Set(all.map((p) => p.key)).size, 5)
+  assert.equal(buildTree(all)[0].count, 5)
+  assert.deepEqual(findCrossFileRepeats(all).map((p) => p.key), [`b-projects.json:${sample[0].id}`])
+})
+
+test('unusable records are reported, not repaired', () => {
+  const bad = { ...sample[1], mw: '54' }
+  const result = parseProvince('x-projects.json', { projects: [sample[0], bad] })
+  assert.equal(result.projects.length, 1)
+  assert.deepEqual(result.problems, ['Record 2 has no numeric "mw"'])
+})
+
+test('search ignores case and matches project or river', () => {
+  const { projects } = parseProvince('x-projects.json', { projects: sample })
+  const found = searchProjects(projects, '  APSUWA ')
+  assert.ok(found.length > 0 && found.length < projects.length)
+  assert.equal(searchProjects(projects, 'zzzz').length, 0)
+})
+
+test('filters: unticked categories and "more than" capacity', () => {
+  const { projects } = parseProvince('x-projects.json', { projects: sample })
+  assert.deepEqual(applyFilters(projects, NO_FILTERS), projects)
+  const noOperation = applyFilters(projects, { hiddenCategories: ['Operation'], minMw: 0 })
+  assert.equal(noOperation.length, sample.filter((r) => r.category !== 'Operation').length)
+  const over5 = applyFilters(projects, { hiddenCategories: [], minMw: 5 })
+  assert.equal(over5.length, sample.filter((r) => r.mw > 5).length)
+  assert.ok(over5.every((p) => p.mw !== 5), 'exactly 5 MW is not "more than 5 MW"')
+})
+
+test('only names that say so are unverified', () => {
+  assert.ok(isUnverified('Khotang rivers (drainage unverified)'))
+  assert.ok(!isUnverified('Arun'))
+})
