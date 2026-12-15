@@ -1,6 +1,7 @@
 {
  "province": "Koshi",
  "source": "DoED via province CSVs",
+ "surveyLicenseSource": "DoED survey licence lists issued 2080-2083 BS (2080.html, 2081.html, 2082.html, 2083.html). Added only where project name, MW and district all match.",
  "projects": [
   {
    "id": 1,
@@ -32,7 +33,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mizu Energy Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 3,
@@ -48,7 +54,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Ram Janaki Hydropower Pvt. Ltd.",
+    "role": "Applicant",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 4,
@@ -64,7 +75,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Ram Janaki Hydropower Pvt. Ltd.",
+    "role": "Applicant",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 5,
@@ -80,7 +96,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Upper Arun Hydro-Electric Limited",
+    "role": "Developer",
+    "source": "https://ekantipur.com/business/2025/11/25/en/upper-arun-project-to-be-built-with-70-percent-debt-30-percent-equity-21-58.html"
+   }
   },
   {
    "id": 6,
@@ -96,7 +117,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "SJVN Arun-3 Power Development Company Pvt. Ltd",
+    "role": "Developer",
+    "source": "https://sjvn.nic.in/en/arun-iii-hep"
+   }
   },
   {
    "id": 7,
@@ -145,7 +171,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Vidhyut Utpadan Company Limited",
+    "role": "Applicant",
+    "source": "https://vucl.org/projects/kimathanka-arun-hep"
+   }
   },
   {
    "id": 10,
@@ -178,7 +209,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Summit Energy Solution Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 12,
@@ -194,7 +230,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1378",
+    "issued": "2081-12-20",
+    "validUntil": "2083-12-19",
+    "promoter": "Summit Energy Solution Pvt. Ltd"
+   }
   },
   {
    "id": 13,
@@ -210,7 +252,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Ampik Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 14,
@@ -258,7 +305,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sangrila Urja Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 17,
@@ -274,7 +326,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1549",
+    "issued": "2083-03-25",
+    "validUntil": "2084-03-24",
+    "promoter": "White Flower Energy Company Private Limited"
+   }
   },
   {
    "id": 18,
@@ -306,7 +364,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Chirkhwa Hydropower Limited",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/index.php/newsdetail/chirkhwa-hydropower-issuing-ipo-shares-to-locals-of-bhojpur-district-and-nepalese-employed-abroad-from-shrawan-28-2023-08-06"
+   }
   },
   {
    "id": 20,
@@ -322,7 +385,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "L.C. Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 21,
@@ -386,7 +454,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Upper Hewakhola Hydropower Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 25,
@@ -402,7 +475,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Super Hewa Power Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 26,
@@ -450,7 +528,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1453",
+    "issued": "2082-04-30",
+    "validUntil": "2084-04-29",
+    "promoter": "Smart Abhiyan Group Private Limited"
+   }
   },
   {
    "id": 29,
@@ -482,7 +566,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1299",
+    "issued": "2081-09-03",
+    "validUntil": "2083-09-02",
+    "promoter": "Mridul Hydropower Private Limited"
+   }
   },
   {
    "id": 31,
@@ -498,7 +588,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1241",
+    "issued": "2080-03-12",
+    "validUntil": "2083-03-11",
+    "promoter": "Sashi Power Investment Pvt. Ltd."
+   }
   },
   {
    "id": 32,
@@ -530,7 +626,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Vision Tesla Power Company",
+    "role": "Developer",
+    "source": "https://myrepublica.nagariknetwork.com/news/2492-mw-induwa-khola-power-project-to-be-built-in-sankhuwasabha-82-96.html"
+   }
   },
   {
    "id": 34,
@@ -546,7 +647,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1466",
+    "issued": "2082-06-10",
+    "validUntil": "2084-06-09",
+    "promoter": "Mandal Urja Private Limited"
+   }
   },
   {
    "id": 35,
@@ -562,7 +669,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Lower Erkhuwa Hydropower Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 36,
@@ -578,7 +690,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Barah Multipower Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 37,
@@ -610,7 +727,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Salpasilichho (BHOJPUR); Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Aarati Power Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 39,
@@ -642,7 +764,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "KBNR Isuwa Power Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 41,
@@ -690,7 +817,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chichila (SANKHUWASABHA); Makalu (SANKHUWASABHA); Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Magic Arun Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 44,
@@ -706,7 +838,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Kasuwa Khola Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 45,
@@ -852,7 +989,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Sabhapokhari (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sabha Pokhari Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 54,
@@ -916,7 +1058,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Maya Khola Hydropower Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 58,
@@ -980,7 +1127,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1256",
+    "issued": "2080-09-01",
+    "validUntil": "2083-08-30",
+    "promoter": "Saphal Hydropower Private Limited"
+   }
   },
   {
    "id": 62,
@@ -1012,7 +1165,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Ramprasad Rai (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Taksar Pikhuwa Khola Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 64,
@@ -1028,7 +1186,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Eastern Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 65,
@@ -1044,7 +1207,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sumnima Hydropower Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 66,
@@ -1060,7 +1228,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sumnima Hydropower Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 67,
@@ -1076,7 +1249,13 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1259",
+    "issued": "2080-10-29",
+    "validUntil": "2083-10-28",
+    "promoter": "Taksar Cascade Power Private Limited"
+   }
   },
   {
    "id": 68,
@@ -1092,7 +1271,13 @@
     "BHOJPUR"
    ],
    "localLevel": "Hatuwagadhi (BHOJPUR); Pauwadungma (BHOJPUR); Ramprasad Rai (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1431",
+    "issued": "2082-03-18",
+    "validUntil": "2084-03-17",
+    "promoter": "Taksar Cascade Power Private Limited"
+   }
   },
   {
    "id": 69,
@@ -1108,7 +1293,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Bhojpur (BHOJPUR); Tyamkemaiyung (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Aspire Power Company Pvt. Ltd.",
+    "role": "Applicant",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 70,
@@ -1124,7 +1314,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "River Falls Power Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 71,
@@ -1140,7 +1335,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mabilung Energy Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 72,
@@ -1172,7 +1372,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA); Madi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Arun Valley Hydropower Development Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 74,
@@ -1188,7 +1393,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Shuvam Power Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 75,
@@ -1204,7 +1414,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Madi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Menchhiyam Hydropower Pvt. Ltd",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 76,
@@ -1220,7 +1435,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Milke Jaljale Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 77,
@@ -1236,7 +1456,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Chainpur (SANKHUWASABHA); Dharmadevi (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1493",
+    "issued": "2082-08-26",
+    "validUntil": "2084-08-25",
+    "promoter": "Wonders Power Private Limited"
+   }
   },
   {
    "id": 78,
@@ -1284,7 +1510,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Khandbari (SANKHUWASABHA); Panchakhapan (SANKHUWASABHA); Sabhapokhari (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Dipsabha Hydropower Pvt. Ltd",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 81,
@@ -1332,7 +1563,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Sabhapokhari (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sankhuwasabha Power Development Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 84,
@@ -1381,7 +1617,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA); Makalu (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Ludhiyana Holdings Energy Nepal Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 87,
@@ -1398,7 +1639,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Khandbari (SANKHUWASABHA); Salpasilichho (BHOJPUR); Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Guras Hydro Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 88,
@@ -1414,7 +1660,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Happy Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://myrepublica.nagariknetwork.com/news/happy-energy-to-build-40-mw-upper-sankhuwa-khola-hydropower-project"
+   }
   },
   {
    "id": 89,
@@ -1430,7 +1681,13 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1480",
+    "issued": "2082-07-20",
+    "validUntil": "2084-07-19",
+    "promoter": "Sankhuwa Khola Hydro Private Limited"
+   }
   },
   {
    "id": 90,
@@ -1510,7 +1767,12 @@
     "BHOJPUR"
    ],
    "localLevel": "Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "S.K. Energy Development P. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 95,
@@ -1526,7 +1788,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Silichong (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Matribhumi Hydropower Development Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 96,
@@ -1574,7 +1841,12 @@
     "SANKHUWASABHA"
    ],
    "localLevel": "Bhotkhola (SANKHUWASABHA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Snowfall Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 99,
@@ -1622,7 +1894,13 @@
     "BHOJPUR"
    ],
    "localLevel": "Arun (BHOJPUR); Shadananda (BHOJPUR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1437",
+    "issued": "2082-03-25",
+    "validUntil": "2084-03-24",
+    "promoter": "Gorkha Hills Energy Private Limited"
+   }
   },
   {
    "id": 102,
@@ -1670,7 +1948,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Phaktanglung (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Remit Hydro Ltd.",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/newsdetail/laxmi-sunrise-leads-consortium-to-finance-ghunsa-khola-hydro-electric-project-2025-01-28"
+   }
   },
   {
    "id": 105,
@@ -1782,7 +2065,12 @@
     "PANCHTHAR"
    ],
    "localLevel": "Falelung (PANCHTHAR); Hilihang (PANCHTHAR); Phidim (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Panchthar Power Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 112,
@@ -1798,7 +2086,12 @@
     "PANCHTHAR"
    ],
    "localLevel": "Falelung (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Habitat Power Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 113,
@@ -1814,7 +2107,13 @@
     "PANCHTHAR"
    ],
    "localLevel": "Falelung (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1472",
+    "issued": "2082-06-28",
+    "validUntil": "2084-06-27",
+    "promoter": "Phalelung Hydropower Private Limited"
+   }
   },
   {
    "id": 114,
@@ -1847,7 +2146,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Ingwa Hydropower Limited",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/index.php/newsdetail/ingwa-hydropower-to-issue-ipo-shares-to-locals-of-taplejung-district-and-nepalese-employed-abroad-from-falgun-21-2023-02-26"
+   }
   },
   {
    "id": 116,
@@ -1898,7 +2202,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Kanchanjangha Hydro Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 119,
@@ -1949,7 +2258,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Yangwarak (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Unitech Hydropower Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 122,
@@ -1966,7 +2280,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Pathibhara Yangwarak (TAPLEJUNG); Yangwarak (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Arun Kabeli Power Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 123,
@@ -1982,7 +2301,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Kabeli Hydropower Company",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/index.php/newsdetail/nmb-bank-limited-steps-up-as-lead-financer-of-kabeli-hydropower-company-to-fund-2193mw-project-in-east-nepal-2022-05-25"
+   }
   },
   {
    "id": 124,
@@ -1998,7 +2322,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Snow Rivers Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 125,
@@ -2014,7 +2343,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Hilton Hydro Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 126,
@@ -2049,7 +2383,12 @@
     "TERHATHUM"
    ],
    "localLevel": "Aathrai Tribeni (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG); Hilihang (PANCHTHAR); Aathrai (TERHATHUM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Kabeli Energy Limited",
+    "role": "Developer",
+    "source": "https://www.bpc.com.np/projects/kabeli-a-hydro-electric-project"
+   }
   },
   {
    "id": 128,
@@ -2065,7 +2404,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Peace Energy Company Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 129,
@@ -2146,7 +2490,12 @@
     "TERHATHUM"
    ],
    "localLevel": "Phedap (TERHATHUM); Menchayam (TERHATHUM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Terhathum Power Company Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 134,
@@ -2162,7 +2511,12 @@
     "TERHATHUM"
    ],
    "localLevel": "Phedap (TERHATHUM); Myanglung (TERHATHUM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "IDS Energy Pvt. Ltd",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 135,
@@ -2194,7 +2548,13 @@
     "TERHATHUM"
    ],
    "localLevel": "Phedap (TERHATHUM); Menchayam (TERHATHUM); Myanglung (TERHATHUM)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1346",
+    "issued": "2081-11-22",
+    "validUntil": "2083-11-21",
+    "promoter": "K. T. K. Hydropower Private Limited"
+   }
   },
   {
    "id": 137,
@@ -2242,7 +2602,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1309",
+    "issued": "2081-11-02",
+    "validUntil": "2083-11-01",
+    "promoter": "Hang Hydropower Company Pvt. Ltd"
+   }
   },
   {
    "id": 140,
@@ -2258,7 +2624,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Kang Hydropower Company Ltd.",
+    "role": "Developer",
+    "source": "https://ictframe.com/?p=81930"
+   }
   },
   {
    "id": 141,
@@ -2274,7 +2645,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG); Phungling (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1544",
+    "issued": "2083-02-19",
+    "validUntil": "2085-02-18",
+    "promoter": "Ridge Line Energy Limited"
+   }
   },
   {
    "id": 142,
@@ -2290,7 +2667,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Maiwakhola (TAPLEJUNG); Meringden (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1393",
+    "issued": "2082-01-02",
+    "validUntil": "2084-01-01",
+    "promoter": "Jalpa Devi Energy Private Limited"
+   }
   },
   {
    "id": 143,
@@ -2306,7 +2689,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "United Mewa Khola Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 144,
@@ -2322,7 +2710,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mewa Developers",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/newsdetail/hidcl-acquires-20-equity-in-mewa-developers-735-mw-project-in-taplejung-to-produce-electricity-for-the-national-power-grid-2022-03-25"
+   }
   },
   {
    "id": 145,
@@ -2354,7 +2747,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Union Mewa Hydro Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 147,
@@ -2370,7 +2768,13 @@
     "PANCHTHAR"
    ],
    "localLevel": "Yangwarak (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1473",
+    "issued": "2082-06-28",
+    "validUntil": "2084-06-27",
+    "promoter": "Galaxy Hydropower Private Limited"
+   }
   },
   {
    "id": 148,
@@ -2386,7 +2790,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1449",
+    "issued": "2082-04-14",
+    "validUntil": "2084-04-13",
+    "promoter": "Eco Flow Hydropower Private Limited"
+   }
   },
   {
    "id": 149,
@@ -2402,7 +2812,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "A Cube Energy Pvt. Ltd.",
+    "role": "Applicant",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 150,
@@ -2434,7 +2849,13 @@
     "PANCHTHAR"
    ],
    "localLevel": "Miklajung (PANCHTHAR); Tumbewa (PANCHTHAR)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1468",
+    "issued": "2082-06-20",
+    "validUntil": "2084-06-19",
+    "promoter": "Nextgen Green Energy Private Limited"
+   }
   },
   {
    "id": 152,
@@ -2466,7 +2887,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Maiwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1397",
+    "issued": "2082-01-14",
+    "validUntil": "2084-01-13",
+    "promoter": "Jalpa Devi Energy Private Limited"
+   }
   },
   {
    "id": 154,
@@ -2498,7 +2925,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Trust Energy Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 156,
@@ -2514,7 +2946,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Palun Khola Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://sanimaengineering.com/contract-agreement-with-palun-khola-hydropower-pvt-ltd-for-due-diligence-study"
+   }
   },
   {
    "id": 157,
@@ -2562,7 +2999,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG); Pathibhara Yangwarak (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Unitech Hydropower Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 160,
@@ -2595,7 +3037,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG); Phungling (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1417",
+    "issued": "2082-02-21",
+    "validUntil": "2084-02-20",
+    "promoter": "Amulya Urja Bikas Company Private Limited"
+   }
   },
   {
    "id": 162,
@@ -2643,7 +3091,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Phaktanglung (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Simbuwa Remit Hydro Limited",
+    "role": "Developer",
+    "source": "https://suchanaa.com/directory/simbuwa-remit-hydro-limited"
+   }
   },
   {
    "id": 165,
@@ -2691,7 +3144,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mewa Developers Pvt Ltd",
+    "role": "Developer",
+    "source": "https://www.urjakhabar.com/en/news/2510397973"
+   }
   },
   {
    "id": 168,
@@ -2707,7 +3165,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1300",
+    "issued": "2081-09-03",
+    "validUntil": "2083-09-02",
+    "promoter": "Aabiskar Holdings and Investment Private Limited"
+   }
   },
   {
    "id": 169,
@@ -2723,7 +3187,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1261",
+    "issued": "2080-12-06",
+    "validUntil": "2083-12-05",
+    "promoter": "Siwa Energy Private Limited"
+   }
   },
   {
    "id": 170,
@@ -2771,7 +3241,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Himali Hydro Fund Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 173,
@@ -2787,7 +3262,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1454",
+    "issued": "2082-05-05",
+    "validUntil": "2084-05-04",
+    "promoter": "Sampada Energy Private Limited"
+   }
   },
   {
    "id": 174,
@@ -2803,7 +3284,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Mikwakhola (TAPLEJUNG); Phaktanglung (TAPLEJUNG); Phungling (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sanima Middle Tamor Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://middletamor.com/main/pages/project-introduction"
+   }
   },
   {
    "id": 175,
@@ -2819,7 +3305,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sirijangha (TAPLEJUNG); Phaktanglung (TAPLEJUNG); Phungling (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Tamor Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://en.himalpress.com/tamor-energy-first-to-deploy-tbm-in-hydropower-sector/"
+   }
   },
   {
    "id": 176,
@@ -2851,7 +3342,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Aathrai Tribeni (TAPLEJUNG); Meringden (TAPLEJUNG); Mikwakhola (TAPLEJUNG); Phungling (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Spark Hydroelectric Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 178,
@@ -2883,7 +3379,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Phaktanglung (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Nepal Hydro Venture (P) Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 180,
@@ -2899,7 +3400,12 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Phaktanglung (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Riverside Hydro Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://sanimaengineering.com/project/tamor-khola-5-hydropower-project-37-5-mw"
+   }
   },
   {
    "id": 181,
@@ -3002,7 +3508,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1445",
+    "issued": "2082-04-11",
+    "validUntil": "2084-04-10",
+    "promoter": "Radiant Hydropower Private Limited"
+   }
   },
   {
    "id": 187,
@@ -3018,7 +3530,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG); Sirijangha (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1467",
+    "issued": "2082-06-12",
+    "validUntil": "2084-06-11",
+    "promoter": "Radiant Hydropower Private Limited"
+   }
   },
   {
    "id": 188,
@@ -3034,7 +3552,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Sidingba (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1507",
+    "issued": "2082-11-04",
+    "validUntil": "2084-11-03",
+    "promoter": "Best Hydropower Company Private Limited"
+   }
   },
   {
    "id": 189,
@@ -3066,7 +3590,13 @@
     "TAPLEJUNG"
    ],
    "localLevel": "Meringden (TAPLEJUNG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1398",
+    "issued": "2082-01-21",
+    "validUntil": "2084-01-20",
+    "promoter": "Yangwa Energy Private Limited"
+   }
   },
   {
    "id": 191,
@@ -3180,7 +3710,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Likhupike (SOLUKHUMBU); Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
-   "flags": "Multi-province: Koshi; Bagmati"
+   "flags": "Multi-province: Koshi; Bagmati",
+   "company": {
+    "name": "Appolo Hydropower Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 198,
@@ -3245,7 +3780,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1498",
+    "issued": "2082-10-04",
+    "validUntil": "2084-10-03",
+    "promoter": "Golden Power Private Limited"
+   }
   },
   {
    "id": 202,
@@ -3277,7 +3818,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Dudhkoshi Hydropower Nepal Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 204,
@@ -3293,7 +3839,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1540",
+    "issued": "2083-01-09",
+    "validUntil": "2085-01-08",
+    "promoter": "Tamor Vyoma Hydro Private Limited"
+   }
   },
   {
    "id": 205,
@@ -3312,7 +3864,12 @@
     "UDAYAPUR"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sunkoshi (UDAYAPUR); Nechasalyan (SOLUKHUMBU); Diprung (KHOTANG); Halesi Tuwachung (KHOTANG); Chisankhugadhi (OKHALDHUNGA); Rawa Besi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Dudhkoshi Jalvidyut Company Limited",
+    "role": "Applicant",
+    "source": "https://www.aiib.org/en/projects/details/2026/proposed/nepal-dudhkoshi-storage-hydroelectric-project.html"
+   }
   },
   {
    "id": 206,
@@ -3328,7 +3885,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Dudhkoshi (SOLUKHUMBU); Khumbupasanglahmu (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Summit Power Company Pvt. Ltd.",
+    "role": "Applicant",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 207,
@@ -3379,7 +3941,12 @@
     "UDAYAPUR"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sunkoshi (UDAYAPUR); Nechasalyan (SOLUKHUMBU); Diprung (KHOTANG); Halesi Tuwachung (KHOTANG); Chisankhugadhi (OKHALDHUNGA); Rawa Besi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Dudhkoshi Jalvidyut Company Limited",
+    "role": "Applicant",
+    "source": "https://www.aiib.org/en/projects/details/2026/proposed/nepal-dudhkoshi-storage-hydroelectric-project.html"
+   }
   },
   {
    "id": 210,
@@ -3427,7 +3994,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1269",
+    "issued": "2081-02-21",
+    "validUntil": "2084-02-20",
+    "promoter": "Lumina Energy Private Limited"
+   }
   },
   {
    "id": 213,
@@ -3539,7 +4112,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1543",
+    "issued": "2083-02-13",
+    "validUntil": "2085-02-12",
+    "promoter": "Mountain Rivanta Hydropower Private Limited"
+   }
   },
   {
    "id": 220,
@@ -3571,7 +4150,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Dudhkoshi (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1552",
+    "issued": "2083-05-24",
+    "validUntil": "2085-05-23",
+    "promoter": "Inkhu Chepel Hydro Private Limited"
+   }
   },
   {
    "id": 222,
@@ -3603,7 +4188,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Dudhkoshi (SOLUKHUMBU); Mahakulung (SOLUKHUMBU); Sotang (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Universal Power Company Limited",
+    "role": "Applicant",
+    "source": "https://suchanaa.com/directory/universal-power-company-limited"
+   }
   },
   {
    "id": 224,
@@ -3667,7 +4257,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Dovan Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 228,
@@ -3763,7 +4358,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Mahakulung (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1455",
+    "issued": "2082-05-05",
+    "validUntil": "2084-05-04",
+    "promoter": "Ecostream Power Company Private Limited"
+   }
   },
   {
    "id": 234,
@@ -3779,7 +4380,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Likhupike (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1412",
+    "issued": "2082-02-07",
+    "validUntil": "2084-02-06",
+    "promoter": "Glaciers Energy Private Limited"
+   }
   },
   {
    "id": 235,
@@ -3795,7 +4402,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Likhupike (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1513",
+    "issued": "2082-11-25",
+    "validUntil": "2084-11-24",
+    "promoter": "Likhu P.K. Energy Power Private Limited"
+   }
   },
   {
    "id": 236,
@@ -3859,7 +4472,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Likhupike (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1487",
+    "issued": "2082-08-08",
+    "validUntil": "2084-08-07",
+    "promoter": "Alpine Power Private Limited"
+   }
   },
   {
    "id": 240,
@@ -3987,7 +4606,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1427",
+    "issued": "2082-03-16",
+    "validUntil": "2084-03-15",
+    "promoter": "Everbright Energy Private Limited"
+   }
   },
   {
    "id": 248,
@@ -4019,7 +4644,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1434",
+    "issued": "2082-03-24",
+    "validUntil": "2084-03-23",
+    "promoter": "Gham Kheti Guru Company Limited"
+   }
   },
   {
    "id": 250,
@@ -4036,7 +4667,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Nechasalyan (SOLUKHUMBU); Ainselukhark (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sahas Urja Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 251,
@@ -4052,7 +4688,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Thulung Dudhkoshi (SOLUKHUMBU); Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Solu Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 252,
@@ -4068,7 +4709,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Upper Solu Hydro Electric Company Limited",
+    "role": "Developer",
+    "source": "https://en.wikipedia.org/wiki/Solu_Hydropower_Station"
+   }
   },
   {
    "id": 253,
@@ -4100,7 +4746,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mount Everest Power Development Limited",
+    "role": "Developer",
+    "source": "https://suchanaa.com/directory/mount-everest-power-development-limited/"
+   }
   },
   {
    "id": 255,
@@ -4116,7 +4767,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mid-Solu Hydropower Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 256,
@@ -4148,7 +4804,13 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Solududhakunda (SOLUKHUMBU)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1297",
+    "issued": "2081-08-28",
+    "validUntil": "2083-08-27",
+    "promoter": "Salleri Chialsa Vidyut Company Limited"
+   }
   },
   {
    "id": 258,
@@ -4228,7 +4890,12 @@
     "OKHALDHUNGA"
    ],
    "localLevel": "Molung (OKHALDHUNGA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Molung Hydropower Co. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 263,
@@ -4244,7 +4911,12 @@
     "OKHALDHUNGA"
    ],
    "localLevel": "Molung (OKHALDHUNGA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Aayu Malun Hydropower Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://nifrabank.com/project-coverage/energy/aayu-malun-khola-hydropower-project-21-mw-ror-project"
+   }
   },
   {
    "id": 264,
@@ -4276,7 +4948,13 @@
     "OKHALDHUNGA"
    ],
    "localLevel": "Khijidemba (OKHALDHUNGA); Molung (OKHALDHUNGA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1312",
+    "issued": "2081-11-11",
+    "validUntil": "2083-11-10",
+    "promoter": "Noble Energy Private Limited"
+   }
   },
   {
    "id": 266,
@@ -4292,7 +4970,13 @@
     "OKHALDHUNGA"
    ],
    "localLevel": "Manebhanjyang (OKHALDHUNGA); Siddhicharan (OKHALDHUNGA); Sunkoshi (OKHALDHUNGA)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1377",
+    "issued": "2081-12-20",
+    "validUntil": "2083-12-19",
+    "promoter": "Yangring Energy Private Limited"
+   }
   },
   {
    "id": 267,
@@ -4361,7 +5045,13 @@
     "RAMECHHAP"
    ],
    "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP)",
-   "flags": "Multi-province: Koshi; Bagmati"
+   "flags": "Multi-province: Koshi; Bagmati",
+   "surveyLicense": {
+    "number": "1491",
+    "issued": "2082-08-24",
+    "validUntil": "2084-08-23",
+    "promoter": "Skyline Energy Private Limited"
+   }
   },
   {
    "id": 271,
@@ -4377,7 +5067,12 @@
     "OKHALDHUNGA"
    ],
    "localLevel": "Molung (OKHALDHUNGA)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sepli Hydropower Devt. Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 272,
@@ -4430,7 +5125,12 @@
     "SOLUKHUMBU"
    ],
    "localLevel": "Likhupike (SOLUKHUMBU); Umakunda (RAMECHHAP)",
-   "flags": "Multi-province: Koshi; Bagmati"
+   "flags": "Multi-province: Koshi; Bagmati",
+   "company": {
+    "name": "PAN Himalaya Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 275,
@@ -4464,7 +5164,12 @@
     "RAMECHHAP"
    ],
    "localLevel": "Khijidemba (OKHALDHUNGA); Umakunda (RAMECHHAP); Likhu Tamakoshi (RAMECHHAP)",
-   "flags": "Multi-province: Koshi; Bagmati"
+   "flags": "Multi-province: Koshi; Bagmati",
+   "company": {
+    "name": "Green Ventures Ltd",
+    "role": "Developer",
+    "source": "https://www.renewableenergyworld.com/?p=728963866"
+   }
   },
   {
    "id": 277,
@@ -4499,7 +5204,12 @@
     "RAMECHHAP"
    ],
    "localLevel": "Likhu (OKHALDHUNGA); Likhu Tamakoshi (RAMECHHAP)",
-   "flags": "Multi-province: Koshi; Bagmati"
+   "flags": "Multi-province: Koshi; Bagmati",
+   "company": {
+    "name": "Swet Ganga Hydropower and Construction Ltd",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/newsdetail/laxmi-bank-and-four-other-banks-to-provide-consortium-loan-to-lower-likhu-hydropower-project"
+   }
   },
   {
    "id": 279,
@@ -4633,7 +5343,13 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1523",
+    "issued": "2082-12-12",
+    "validUntil": "2084-12-11",
+    "promoter": "Prabhu Jalabiddhut Bikash (P) Ltd."
+   }
   },
   {
    "id": 287,
@@ -4649,7 +5365,12 @@
     "KHOTANG"
    ],
    "localLevel": "Rupakot Majhuwagadhi (KHOTANG); Sakela (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sapsu Kalika Hydropower Co. Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 288,
@@ -4729,7 +5450,12 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Halesi Urja Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 293,
@@ -4745,7 +5471,13 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1410",
+    "issued": "2082-02-02",
+    "validUntil": "2084-02-01",
+    "promoter": "Ecostream Power Company Private Limited"
+   }
   },
   {
    "id": 294,
@@ -4825,7 +5557,13 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1409",
+    "issued": "2082-02-02",
+    "validUntil": "2084-02-01",
+    "promoter": "Terai Village Energy Private Limited"
+   }
   },
   {
    "id": 299,
@@ -4841,7 +5579,13 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG); Ainselukhark (KHOTANG); Rupakot Majhuwagadhi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1358",
+    "issued": "2081-12-07",
+    "validUntil": "2083-12-06",
+    "promoter": "Mandakini Hydropower Ltd"
+   }
   },
   {
    "id": 300,
@@ -4857,7 +5601,13 @@
     "KHOTANG"
    ],
    "localLevel": "Kepilasagadhi (KHOTANG)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1436",
+    "issued": "2082-03-24",
+    "validUntil": "2084-03-23",
+    "promoter": "Mercury Energy Private Limited"
+   }
   },
   {
    "id": 301,
@@ -4873,7 +5623,12 @@
     "ILAM"
    ],
    "localLevel": "Deumai (ILAM); Fakphokthum (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Water Energy Solution Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 302,
@@ -4889,7 +5644,13 @@
     "ILAM"
    ],
    "localLevel": "Mangsebung (ILAM); Deumai (ILAM); Mai (ILAM)",
-   "flags": ""
+   "flags": "",
+   "surveyLicense": {
+    "number": "1428",
+    "issued": "2082-03-16",
+    "validUntil": "2084-03-15",
+    "promoter": "Big Storage Energy Private Limited"
+   }
   },
   {
    "id": 303,
@@ -4905,7 +5666,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Suryodaya (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sanvi Energy Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 304,
@@ -4921,7 +5687,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Asian Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 305,
@@ -4937,7 +5708,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Suryodaya (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sanvi Energy Limited",
+    "role": "Developer",
+    "source": "https://www.sharesansar.com/newsdetail/jogmai-cascade-hydropower-project-resumes-power-generation-after-restoration-2026-07-09"
+   }
   },
   {
    "id": 306,
@@ -4969,7 +5745,12 @@
     "ILAM"
    ],
    "localLevel": "Deumai (ILAM); Illam (ILAM); Mai (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sanima Mai Hydropower Limited",
+    "role": "Developer",
+    "source": "https://maihydro.com/"
+   }
   },
   {
    "id": 308,
@@ -4985,7 +5766,12 @@
     "ILAM"
    ],
    "localLevel": "Sandakpur (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Panchakanya Mai Hydropower Limited",
+    "role": "Developer",
+    "source": "https://panchakanya.com/Energy"
+   }
   },
   {
    "id": 309,
@@ -5001,7 +5787,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Sandakpur (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sagarmatha Jalbidhyut Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 310,
@@ -5017,7 +5808,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Samling Power Company Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 311,
@@ -5049,7 +5845,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Super Mai Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 313,
@@ -5065,7 +5866,12 @@
     "ILAM"
    ],
    "localLevel": "Mai (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Sanima Mai Hydropower Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 314,
@@ -5113,7 +5919,12 @@
     "ILAM"
    ],
    "localLevel": "Maijogmai (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Mai Khola Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://maikholahydropower.com.np/about-us.php"
+   }
   },
   {
    "id": 317,
@@ -5145,7 +5956,12 @@
     "ILAM"
    ],
    "localLevel": "Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Nepal Electricity Authority",
+    "role": "Developer",
+    "source": "https://en.wikipedia.org/wiki/Puwa_Khola_Hydropower_Station"
+   }
   },
   {
    "id": 319,
@@ -5161,7 +5977,12 @@
     "ILAM"
    ],
    "localLevel": "Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Peoples Power Limited",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 320,
@@ -5177,7 +5998,12 @@
     "ILAM"
    ],
    "localLevel": "Deumai (ILAM); Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Puwa Khola 1 Hydropower Private Ltd.",
+    "role": "Developer",
+    "source": "https://www.renewableenergyworld.com/?p=728931618"
+   }
   },
   {
    "id": 321,
@@ -5193,7 +6019,12 @@
     "ILAM"
    ],
    "localLevel": "Illam (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Joshi Hydropower Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 322,
@@ -5209,7 +6040,12 @@
     "ILAM"
    ],
    "localLevel": "Rong (ILAM); Suryodaya (ILAM)",
-   "flags": ""
+   "flags": "",
+   "company": {
+    "name": "Siddhi Hydropower Company Pvt. Ltd.",
+    "role": "Developer",
+    "source": "https://www.ippan.org.np/wp-content/uploads/2026/04/Overall-Corporate-Members.pdf"
+   }
   },
   {
    "id": 323,
