@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useRef, useState } from 'react'
+import { allProvinces } from '../config/provinces.ts'
 import { useMapZoom } from '../hooks/useMapZoom.ts'
 import { allBranches, branchKeysOf, buildTree } from '../lib/buildTree.ts'
 import { activeFilterCount, applyFilters, type Filters, NO_FILTERS } from '../lib/filters.ts'
@@ -10,6 +11,8 @@ import { CategoryFilter } from './CategoryFilter.tsx'
 import { DataWarnings } from './DataWarnings.tsx'
 import { DetailPanel } from './DetailPanel.tsx'
 import './Explorer.css'
+import { Footer } from './Footer.tsx'
+import { ProvinceFilter } from './ProvinceFilter.tsx'
 import { SearchBox } from './SearchBox.tsx'
 import { SummaryBar } from './SummaryBar.tsx'
 import { Toolbar } from './Toolbar.tsx'
@@ -25,6 +28,8 @@ function toggled(set: ReadonlySet<string>, key: string): Set<string> {
 export function Explorer({ data }: { data: LoadResult }) {
   // Data flow: all files -> filters -> full tree and totals -> search -> shown tree.
   const projects = useMemo(() => data.provinces.flatMap((p) => p.projects), [data])
+  const withData = useMemo(() => new Set(data.provinces.map((p) => p.province)), [data])
+  const provinceList = useMemo(() => allProvinces([...withData]), [withData])
   const [filters, setFilters] = useState<Filters>(NO_FILTERS)
   const filtered = useMemo(() => applyFilters(projects, filters), [projects, filters])
   const forCategoryCounts = useMemo(
@@ -52,10 +57,15 @@ export function Explorer({ data }: { data: LoadResult }) {
     [searching, matches, fullTree],
   )
 
+  // Provinces with no file yet, listed under the map while all provinces are shown.
+  const comingSoon =
+    filters.province === '' && !searching ? provinceList.filter((name) => !withData.has(name)) : []
+
   // Search results start fully open, so while searching we track what the user
   // closed. What was open before the search comes back when it is cleared.
   const [opened, setOpened] = useState<ReadonlySet<string>>(
-    () => new Set(fullTree.map((basin) => basin.key)),
+    // Provinces and their basins start open, so the basins show at once.
+    () => new Set(fullTree.flatMap((province) => [province.key, ...province.branches.map((b) => b.key)])),
   )
   const [closedInSearch, setClosedInSearch] = useState<ReadonlySet<string>>(new Set())
 
@@ -91,7 +101,7 @@ export function Explorer({ data }: { data: LoadResult }) {
   return (
     <div className="app">
       <SummaryBar
-        provinces={data.provinces.map((p) => p.province)}
+        provinces={filters.province ? [filters.province] : data.provinces.map((p) => p.province)}
         sources={[...new Set(data.provinces.map((p) => p.source).filter(Boolean))]}
         shown={filtered}
         allCount={projects.length}
@@ -113,6 +123,12 @@ export function Explorer({ data }: { data: LoadResult }) {
         }
         filters={
           <>
+            <ProvinceFilter
+              provinces={provinceList}
+              withData={withData}
+              value={filters.province}
+              onChange={(province) => setFilters((f) => ({ ...f, province }))}
+            />
             <CategoryFilter
               projects={forCategoryCounts}
               hiddenCategories={filters.hiddenCategories}
@@ -138,6 +154,7 @@ export function Explorer({ data }: { data: LoadResult }) {
           zoom={zoom.zoom}
           tree={shownTree}
           fullBranches={fullBranches}
+          comingSoon={comingSoon}
           searching={searching}
           emptyMessage={
             filtered.length === 0
@@ -153,6 +170,7 @@ export function Explorer({ data }: { data: LoadResult }) {
           <DetailPanel key={shownSelected.key} project={shownSelected} onClose={closePanel} />
         )}
       </div>
+      <Footer />
     </div>
   )
 }

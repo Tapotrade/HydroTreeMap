@@ -19,6 +19,23 @@
 }
 .source { margin-left: auto; text-align: right; }
 
+/* Link to the River Basin Atlas page; also used there for the way back. */
+.header-link {
+  display: inline-flex;
+  align-items: center;
+  height: var(--control-h);
+  padding: 0 14px;
+  margin-left: auto;
+  font-weight: 600;
+  color: var(--water-deep);
+  text-decoration: none;
+  white-space: nowrap;
+  background: #fff;
+  border-radius: var(--radius);
+}
+.header-link:hover { background: #e3f0f4; }
+.source + .header-link { margin-left: 0; }
+
 @media (max-width: 899px) {
   .summary { gap: 8px 24px; padding-block: 10px; }
   .brand { width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
@@ -26,4 +43,5 @@
   .totals { gap: 24px; }
   .totals dd { font-size: 1.25rem; }
   .source { width: 100%; margin: 0; text-align: left; }
+  .header-link { margin-left: 0; }
 }

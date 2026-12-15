@@ -40,6 +40,11 @@ export interface Project extends ProjectRecord {
   key: string
   /** File the record came from, e.g. "koshi-projects.json". */
   file: string
+  /**
+   * The province named at the top of that file: the map's first level.
+   * Not the record's own `province`, which can name two, e.g. "Koshi; Bagmati".
+   */
+  fileProvince: string
 }
 
 export interface ProvinceData {

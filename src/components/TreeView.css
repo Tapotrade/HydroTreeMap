@@ -4,6 +4,7 @@
   --half: calc(var(--gap) / 2);
   --anchor: 24px;
   --header: 36px;
+  --w-province: 170px;
   --w-basin: 190px;
   --w-subBasin: 230px;
   --w-river: 230px;
@@ -50,6 +51,8 @@
   font-variant-numeric: tabular-nums;
 }
 .found { display: block; margin-top: 2px; font-size: 0.85rem; font-weight: 600; color: var(--water-deep); }
+.level-province > .branch { color: #fff; background: var(--ink); border-color: var(--ink); }
+.level-province > .branch :is(.meta, .found) { color: #c9d6db; }
 .level-basin > .branch { color: #fff; background: var(--water-deep); border-color: var(--water-deep); }
 .level-basin > .branch :is(.meta, .found) { color: #d5e8ee; }
 .level-subBasin > .branch { background: #d3e7ed; border-color: #9cc3d0; }
@@ -73,13 +76,28 @@
 .project .flag { margin-top: 6px; }
 .project[aria-pressed='true'] { border-color: var(--water-deep); box-shadow: 0 0 0 2px var(--water-deep); }
 
+/* Provinces without a data file yet: listed, muted, not clickable. */
+.coming-soon { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.coming-soon .node {
+  flex-direction: column;
+  width: var(--w-province);
+  padding: 10px 12px;
+  color: var(--ink-soft);
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--control-border);
+}
+.coming-soon .node:hover { border-color: var(--control-border); }
+
 /* ---------- Connectors ----------
    Each child draws a line up from its own position. Siblings' lines overlap
    into one channel that ends at the last child, and .children clips the part
    above where the channel starts. Lines thin out like a river into tributaries. */
 .children { --stroke: 2px; }
+.level-province > .children { --stroke: 6px; }
 .level-basin > .children { --stroke: 5px; }
 .level-subBasin > .children { --stroke: 3px; }
+.level-province { --out: 6px; }
 .level-basin { --out: 5px; }
 .level-subBasin { --out: 3px; }
 .level-river { --out: 2px; }
@@ -112,6 +130,7 @@
     color: var(--ink-soft);
     background: var(--ground);
   }
+  .column-province { width: var(--w-province); }
   .column-basin { width: var(--w-basin); }
   .column-subBasin { width: var(--w-subBasin); }
   .column-river { width: var(--w-river); }
@@ -120,6 +139,7 @@
   .roots { width: max-content; }
   .roots > li { margin-bottom: 20px; }
   li:has(> .node) { display: flex; align-items: flex-start; }
+  .level-province > .node { width: var(--w-province); }
   .level-basin > .node { width: var(--w-basin); }
   .level-subBasin > .node { width: var(--w-subBasin); }
   .level-river > .node { width: var(--w-river); }

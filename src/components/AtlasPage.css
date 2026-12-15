@@ -1,0 +1,133 @@
+/* River Basin Atlas page (#atlas). The header reuses .summary and .header-link from SummaryBar.css. */
+.atlas-page { display: flex; flex-direction: column; min-height: 100dvh; }
+.atlas-body { flex: 1; display: flex; align-items: flex-start; gap: 28px; padding: 20px var(--gutter) 40px; }
+
+/* ---------- Basin list and river search ---------- */
+.atlas-nav {
+  position: sticky;
+  top: 16px;
+  flex: none;
+  width: 230px;
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+}
+.atlas-search { display: flex; flex-direction: column; gap: 4px; margin-bottom: 16px; }
+.atlas-search input { width: 100%; }
+.atlas-nav-heading {
+  margin: 12px 0 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.atlas-nav a {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 6px;
+}
+.atlas-nav a span { font-size: 0.85rem; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.atlas-nav a:hover { background: var(--card); }
+.atlas-nav a[aria-current='page'] { color: #fff; background: var(--water-deep); }
+.atlas-nav a[aria-current='page'] span { color: #c8dfe7; }
+.atlas-results a { flex-direction: column; gap: 0; }
+.atlas-empty { padding: 7px 10px; color: var(--ink-soft); }
+
+/* ---------- One basin ---------- */
+.atlas-main { flex: 1; min-width: 0; }
+.basin-head h2 { font-size: 1.6rem; line-height: 1.2; }
+.basin-head p { margin-top: 2px; color: var(--ink-soft); }
+.basin-pages { font-size: 0.85rem; }
+.basin-notes { display: grid; gap: 6px; margin-top: 14px; }
+
+.basin-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 24px; margin-top: 20px; }
+.basin-side { display: grid; gap: 20px; align-content: start; }
+.atlas-main section {
+  padding: 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.atlas-main h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.section-hint { margin-bottom: 12px; font-size: 0.85rem; color: var(--ink-soft); }
+
+/* River tree: nested lists with a connector line, like the project map. */
+.river-tree, .river-tree ul { display: grid; gap: 8px; }
+.river-tree ul { margin: 8px 0 0 14px; padding-left: 14px; border-left: 3px solid var(--connector); }
+.river {
+  padding: 8px 10px;
+  background: var(--ground);
+  border-radius: 8px;
+}
+.river-tree > li > .river { color: #fff; background: var(--water-deep); }
+.river-tree > li > .river :is(dt, .river-note) { color: #c8dfe7; }
+.river-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; }
+.river-name .badge { margin: 0; }
+.river-facts { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 2px; font-size: 0.85rem; }
+.river-facts div { display: flex; gap: 4px; }
+.river-facts dt { color: var(--ink-soft); }
+.river-facts dd { font-variant-numeric: tabular-nums; }
+.river-note { margin-top: 2px; font-size: 0.85rem; color: var(--ink-soft); }
+
+.features { display: grid; }
+.features div { display: grid; grid-template-columns: 11em 1fr; gap: 10px; padding: 7px 0; border-top: 1px solid var(--line); }
+.features div:first-child { border-top: 0; }
+.features dt { font-size: 0.87rem; font-weight: 600; color: var(--ink-soft); }
+.features dd { font-size: 0.92rem; overflow-wrap: anywhere; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips li { padding: 2px 10px; font-size: 0.88rem; background: #d3e7ed; border-radius: 99px; }
+.plain-list { display: grid; gap: 3px; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+
+.atlas-source { margin-top: 24px; font-size: 0.82rem; color: var(--ink-soft); }
+
+/* ---------- Phones and tablets ---------- */
+@media (max-width: 899px) {
+  .atlas-body { flex-direction: column; align-items: stretch; gap: 16px; padding-top: 14px; }
+  .atlas-nav { position: static; width: auto; max-height: none; }
+  .atlas-nav > div ul { display: flex; flex-wrap: wrap; gap: 4px; }
+  .atlas-nav > div a { background: var(--card); border: 1px solid var(--line); }
+  .basin-grid { grid-template-columns: 1fr; }
+  .features div { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* ---------- Sketch map of Nepal (AtlasMap.tsx) ---------- */
+.atlas-map {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.atlas-map > svg { display: block; width: 100%; max-height: 420px; }
+.map-nepal { fill: #e3eef1; stroke: var(--water-deep); stroke-width: 1.5; stroke-linejoin: round; }
+.map-compass { font-size: 16px; letter-spacing: 0.4em; fill: var(--ink-faint); }
+.map-extent { fill: rgb(31 122 153 / 0.12); stroke: var(--water); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.pin-dot { fill: var(--water); stroke: #fff; stroke-width: 2; }
+.pin-dot.block { fill: #b07a00; }
+.pin-approx { fill: none; stroke: var(--ink-soft); stroke-width: 1.2; stroke-dasharray: 2 2; }
+.map-pin text { font-size: 17px; font-weight: 600; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; }
+.map-pin:hover .pin-dot, .map-pin:focus-visible .pin-dot { fill: var(--water-deep); }
+.map-pin[aria-current='page'] .pin-dot { fill: var(--water-deep); stroke: #fff; stroke-width: 3; r: 9; }
+.map-pin[aria-current='page'] text { font-size: 20px; fill: var(--water-deep); }
+.atlas-map figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.atlas-map figcaption span { display: inline-flex; align-items: center; gap: 6px; }
+.atlas-map figcaption .map-caveat { flex-basis: 100%; }
+
+@media (max-width: 899px) {
+  /* The drawing shrinks to about half size on a phone, so its text is drawn larger. */
+  .map-pin text { font-size: 26px; }
+  .map-pin[aria-current='page'] text { font-size: 28px; }
+  .map-compass { font-size: 22px; }
+}

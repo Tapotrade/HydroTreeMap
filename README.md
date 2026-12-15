@@ -1,6 +1,6 @@
 # HydroTreeMap
 
-Nepal hydropower projects shown as a tree: Basin → Sub-basin → River → Project.
+Nepal hydropower projects shown as a tree: Province → Basin → Sub-basin → River → Project.
 It is a static site (Vite, React and TypeScript) that reads JSON files from `data/`.
 
 ## Run it
@@ -34,6 +34,8 @@ npm run build    # static site in dist/, which you can host anywhere
 3. Run `npm test`, then `npm run dev` (or `npm run build`). You do not need to change any code.
 
 How the files are combined:
+
+- **The file's `"province"` decides where its projects are listed.** It is the first level of the map and the choice in the Province selector. Use one of the seven names in `src/config/provinces.ts` (Koshi, Madhesh, Bagmati, Gandaki, Lumbini, Karnali, Sudurpashchim). Until a province has a file, the map lists it as "Data coming soon" and the selector shows it greyed out. A record's own `province` field (which can say "Koshi; Bagmati") is shown in the side panel but does not move it.
 
 - **Ids only need to be unique within one file.** Each file can start again at 1.
 - **Names must match exactly to merge.** A basin, sub-basin or river with exactly the same name in two files becomes one branch, and its totals cover both files. `Sun Koshi` and `Sunkoshi` stay separate branches. The site never renames anything.
@@ -76,6 +78,16 @@ A project can name the company behind it:
 - **Done so far: all of Koshi**, 107 of 329 projects. Most of the rest are survey licences and applications, which are rarely online. Projects with a survey licence already show its promoter.
 - Searching for a company name finds its projects.
 
+## River Basin Atlas page
+
+The **River Basin Atlas** button in the header opens a second page (`#atlas`, or `#atlas/koshi` for one basin). It shows Nepal's 10 river basins and 4 Southern Blocks from the *River Basin Atlas of Nepal* (WECS): each basin's salient features, its rivers and tributaries as a tree (length, catchment area and where each joins), sub-basins and gauging stations.
+
+- **The data is `data/river-atlas.json`**, copied by hand from the atlas's tables, flow line diagrams and river system maps. Values are strings exactly as printed, with the atlas's own page numbers. The PDF is not stored in this repository.
+- **Where the atlas disagrees with itself**, both values are kept and the basin's `notes` say so (for example Marsyangdi is 176 km in the Gandaki table but 169 km on its diagram).
+- **Not yet linked to the project map.** River names in the atlas and in the project files are spelled differently (`Sunkoshi` / `Sun Koshi`), so nothing is matched automatically.
+- **West Rapti and the Southern Blocks** have no flow line diagram in the atlas, so their rivers come from the text and maps, mostly without lengths or areas.
+- The page loads separately, so the project map does not download it.
+
 ## Where things are
 
 ```
@@ -87,7 +99,7 @@ src/
   hooks/useMapZoom.ts    zoom level for the map
   components/            one file per piece of the page, each with its own .css
   styles/base.css        colours, spacing and the shared buttons and inputs
-tests/                   npm test: checks every total against the raw JSON
+tests/                   npm test: checks every total against the raw JSON, and the atlas river tree
 ```
 
 | File | What it does |

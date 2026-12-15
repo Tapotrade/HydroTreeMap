@@ -19,12 +19,14 @@ interface TreeProps {
 }
 
 interface TreeViewProps extends TreeProps {
+  /** Provinces without data yet, listed after the tree. */
+  comingSoon: string[]
   /** The scrolling element, for the zoom controls in the toolbar. */
   mapRef: RefObject<HTMLElement | null>
   zoom: number
 }
 
-export function TreeView({ mapRef, zoom, ...props }: TreeViewProps) {
+export function TreeView({ mapRef, zoom, comingSoon, ...props }: TreeViewProps) {
   return (
     <main className="map" ref={mapRef}>
       {/* CSS zoom, not a transform, so scrolling, pinned nodes and connectors still fit. */}
@@ -39,7 +41,19 @@ export function TreeView({ mapRef, zoom, ...props }: TreeViewProps) {
           <p className="empty">{props.emptyMessage}</p>
         ) : (
           <ul className="roots">
-            {props.tree.map((basin) => <BranchItem key={basin.key} branch={basin} {...props} />)}
+            {props.tree.map((province) => (
+              <BranchItem key={province.key} branch={province} {...props} />
+            ))}
+          </ul>
+        )}
+        {comingSoon.length > 0 && (
+          <ul className="coming-soon" aria-label="Provinces without data yet">
+            {comingSoon.map((name) => (
+              <li key={name} className="node">
+                <span className="name">{name}</span>
+                <span className="meta">Data coming soon</span>
+              </li>
+            ))}
           </ul>
         )}
       </div>

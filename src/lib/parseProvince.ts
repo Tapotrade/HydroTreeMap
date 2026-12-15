@@ -55,6 +55,7 @@ export function parseProvince(file: string, json: unknown): ProvinceData {
   if (!data || !Array.isArray(data.projects)) {
     throw new Error('the file has no "projects" list')
   }
+  const province = typeof data.province === 'string' ? data.province : file
   const projects: Project[] = []
   const problems: string[] = []
   const seenIds = new Set<number>()
@@ -67,12 +68,12 @@ export function parseProvince(file: string, json: unknown): ProvinceData {
       return
     }
     seenIds.add(record.id)
-    projects.push({ ...record, key: `${file}:${record.id}`, file })
+    projects.push({ ...record, key: `${file}:${record.id}`, file, fileProvince: province })
   })
 
   return {
     file,
-    province: typeof data.province === 'string' ? data.province : file,
+    province,
     source: typeof data.source === 'string' ? data.source : '',
     projects,
     problems,

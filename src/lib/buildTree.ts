@@ -1,10 +1,11 @@
 import type { Project } from './types.ts'
 
 /** The branch levels, root first. Projects are the leaves below the last one. */
-export const LEVELS = ['basin', 'subBasin', 'river'] as const
+export const LEVELS = ['province', 'basin', 'subBasin', 'river'] as const
 export type Level = (typeof LEVELS)[number]
 
 export const LEVEL_LABELS: Record<Level, string> = {
+  province: 'Province',
   basin: 'Basin',
   subBasin: 'Sub-basin',
   river: 'River',
@@ -25,6 +26,11 @@ export interface Branch extends Totals {
   projects: Project[]
 }
 
+/** The name a project has at one level. Provinces come from the file, see `Project.fileProvince`. */
+export function valueAt(project: Project, level: Level): string {
+  return level === 'province' ? project.fileProvince : project[level]
+}
+
 export function totalsOf(projects: Project[]): Totals {
   return { count: projects.length, mw: projects.reduce((sum, p) => sum + p.mw, 0) }
 }
@@ -32,7 +38,7 @@ export function totalsOf(projects: Project[]): Totals {
 /** Keys of the branches that contain a project, root first. */
 export function branchKeysOf(project: Project): string[] {
   return LEVELS.map((_, depth) =>
-    JSON.stringify(LEVELS.slice(0, depth + 1).map((level) => project[level])),
+    JSON.stringify(LEVELS.slice(0, depth + 1).map((level) => valueAt(project, level))),
   )
 }
 
@@ -41,9 +47,10 @@ export function buildTree(projects: Project[], depth = 0): Branch[] {
   const level = LEVELS[depth]
   const groups = new Map<string, Project[]>()
   for (const project of projects) {
-    const group = groups.get(project[level])
+    const name = valueAt(project, level)
+    const group = groups.get(name)
     if (group) group.push(project)
-    else groups.set(project[level], [project])
+    else groups.set(name, [project])
   }
   const isLast = depth === LEVELS.length - 1
   return [...groups].map(([name, members]) => ({

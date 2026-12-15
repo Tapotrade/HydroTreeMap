@@ -1,0 +1,2863 @@
+{
+ "source": {
+  "title": "River Basin Atlas of Nepal",
+  "publisher": "Government of Nepal, Water and Energy Commission Secretariat (WECS), Singhadurbar, Kathmandu",
+  "note": "Copied by hand from the atlas PDF: the salient-features tables, the river flow line diagrams and the river system maps. Values are kept exactly as printed, including where the atlas disagrees with itself. Page numbers are the atlas's own printed page numbers.",
+  "disclaimer": "From the atlas: basin and sub-basin areas were delineated in GIS from Survey Department and SRTM 30m DEMs and may differ from other published data. River flow data are MIKE SHE model results and may differ from DHM observed data."
+ },
+ "basins": [
+  {
+   "name": "Koshi",
+   "kind": "Basin",
+   "mainRiver": "Saptakoshi (Sunkoshi, Arun and Tamor)",
+   "atlasPages": {
+    "features": 25,
+    "flowLine": 28,
+    "riverSystem": 29
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 26°26'20\" to 28°12'23\" N; Longitudes: 85°23'11\" to 88°12'06\" E"
+    ],
+    [
+     "Catchment area",
+     "27818 sq.km (Nepal) and 28327 sq.km (China)"
+    ],
+    [
+     "Major rivers",
+     "Tamor (183 km), Arun (164 km), Dudhkoshi (132 km), Likhu (83 km), Tamakoshi (92 km), Sunkoshi (282 km), Indrawati (66 km)"
+    ],
+    [
+     "River length",
+     "Sunkoshi: 453 km (China to Nepal-India border), Sunkoshi: 342 km (up to Nepal-India border), Arun: 615 km (China to Nepal-India border) and Arun: 221 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 8,848.86 m.; Minimum - 63 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "59 Meteorological stations; 22 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "5"
+    ],
+    [
+     "Average annual rainfall",
+     "1,667 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "1,826.5 cumec; 57,601 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, 01.04.2023)",
+     "44; 1005 MW"
+    ],
+    [
+     "Agriculture land",
+     "624,516 ha."
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "81,813 ha. (2025); 106,399 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "2,915,792"
+    ],
+    [
+     "Forest land",
+     "1,294,200 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 1254 MCM; Domestic demand: 175 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Koshi, Bagmati, and Madhesh; Districts: 21; Local Bodies: (99 Gaupalika; 44 Nagarpalika; 12 Upa-mahanagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Sunkoshi",
+    "Indrawati",
+    "Tamakoshi",
+    "Likhu",
+    "Dudhkoshi",
+    "Arun",
+    "Tamor",
+    "Triyuga",
+    "Saptakoshi"
+   ],
+   "totalArea": "56,145 km²",
+   "rivers": [
+    {
+     "name": "Saptakoshi",
+     "length": "",
+     "area": "56,145 km²",
+     "joins": "",
+     "at": "",
+     "note": "Formed at 282.1 km where the Sunkoshi, Arun and Tamor meet. Reaches the Nepal-India border at 341.7 km."
+    },
+    {
+     "name": "Sunkoshi",
+     "length": "",
+     "area": "18113 km²",
+     "joins": "Saptakoshi",
+     "at": "282.1 km",
+     "note": "Main stem from the China border (0.0 km). Meets Arun and Tamor at 282.1 km to form the Saptakoshi."
+    },
+    {
+     "name": "Bhotekoshi",
+     "length": "32 km",
+     "area": "2367 km²",
+     "joins": "Sunkoshi",
+     "at": "16.2 km",
+     "china": "BK China (80 km), 1999 km²"
+    },
+    {
+     "name": "Balefi",
+     "length": "60 km",
+     "area": "683 km²",
+     "joins": "Sunkoshi",
+     "at": "30.6 km"
+    },
+    {
+     "name": "Indrawati",
+     "length": "66 km",
+     "area": "1227 km²",
+     "joins": "Sunkoshi",
+     "at": "46.3 km"
+    },
+    {
+     "name": "Roshi",
+     "length": "67 km",
+     "area": "562 km²",
+     "joins": "Sunkoshi",
+     "at": "75.9 km"
+    },
+    {
+     "name": "Tamakoshi",
+     "length": "92 km",
+     "area": "4115 km²",
+     "joins": "Sunkoshi",
+     "at": "100.6 km",
+     "china": "TK China (47 km), 1440 km²"
+    },
+    {
+     "name": "Likhu",
+     "length": "83 km",
+     "area": "1048 km²",
+     "joins": "Sunkoshi",
+     "at": "133.2 km"
+    },
+    {
+     "name": "Dudhkoshi",
+     "length": "132 km",
+     "area": "4053 km²",
+     "joins": "Sunkoshi",
+     "at": "166.9 km"
+    },
+    {
+     "name": "Arun",
+     "length": "164 km",
+     "area": "30026 km²",
+     "joins": "Saptakoshi",
+     "at": "282.1 km",
+     "china": "Peng Qu (393 km), 24888 km²",
+     "note": "Marked 181.1 km where it meets the Sunkoshi."
+    },
+    {
+     "name": "Tamor",
+     "length": "183 km",
+     "area": "6051 km²",
+     "joins": "Saptakoshi",
+     "at": "282.1 km"
+    },
+    {
+     "name": "Triyuga",
+     "length": "97 km",
+     "area": "1261 km²",
+     "joins": "Saptakoshi",
+     "at": "336.2 km"
+    }
+   ],
+   "landmarks": [
+    "Koshi Barrage, 337 km",
+    "Nepal-India border, 341.7 km"
+   ],
+   "stations": [
+    "Barbise-610, 30 km",
+    "Pachuwarghat-630, 57 km",
+    "Busti-647, 50 km",
+    "Kurkot-652, 205 km",
+    "Sanghutar-660, 68 km",
+    "Rabuwabazar-670, 98 km",
+    "Kampughat-680, 238 km",
+    "Hampchuwar-681, 180 km",
+    "Uwagaun-600.1, 48 km",
+    "Turkeghat-604.5, 99 km",
+    "Simle-606, 163 km",
+    "Mulghat-690, 157 km",
+    "Majhitar-684, 103 km",
+    "Chatara-695, 288 km"
+   ],
+   "notes": [
+    "Hydrological station labels are copied as printed (name-number, km)."
+   ]
+  },
+  {
+   "name": "Gandaki",
+   "kind": "Basin",
+   "mainRiver": "Narayani (Trishuli and Kali Gandaki)",
+   "atlasPages": {
+    "features": 45,
+    "flowLine": 48,
+    "riverSystem": 49
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 27°20'47\" to 29°19'53\" N; Longitudes: 81°13'57\" to 82°36'08\" E"
+    ],
+    [
+     "Catchment area",
+     "32,148 sq.km. (Nepal); 4,349 sq.km. (China)"
+    ],
+    [
+     "Major rivers",
+     "Kerun Khola (China -119 km), Trishuli (183 km), Budhigandaki (146 km), Marsyangdi (176 km), Daraudi (70 km), Madi (77 km), Seti (148 km), Kaligandaki (403 km), East Rapti (142 km) and Narayani River (109 km)"
+    ],
+    [
+     "River length",
+     "411 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 8,167 m.; Minimum - 79 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "79 Meteorological stations; 27 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "5"
+    ],
+    [
+     "Average annual rainfall",
+     "1,823 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "1,952.3 cumec; 61,568 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "49; 808.7 MW"
+    ],
+    [
+     "Agriculture land",
+     "668,857 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "2"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "64,838 ha. (2025); 96,933 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "4,848,295"
+    ],
+    [
+     "Forest land",
+     "1,326,400 ha."
+    ],
+    [
+     "Total water demand (2025)",
+     "Irrigation demand: 1155 MCM; Domestic demand: 312 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Bagmati, Gandaki, and Lumbini; Districts: 21; Local Bodies: (112 Gaupalika; 46 Nagarpalika; 1 Upa-mahanagarpalika; 2 Mahanagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Kali Gandaki",
+    "Marsyangdi",
+    "Daraudi",
+    "Budhi Gandaki",
+    "Trishuli",
+    "Seti East",
+    "Madi",
+    "East Rapti",
+    "Narayani"
+   ],
+   "totalArea": "36,497 km²",
+   "rivers": [
+    {
+     "name": "Narayani",
+     "length": "",
+     "area": "36,497 km²",
+     "joins": "",
+     "at": "",
+     "note": "Below Devghat, where the Kali Gandaki and Trishuli meet."
+    },
+    {
+     "name": "Trishuli",
+     "length": "166 km",
+     "area": "19738 km²",
+     "joins": "Narayani",
+     "at": "165.8 km",
+     "china": "BK China (120 km), 2961 km²",
+     "note": "Main stem from the China border (0.0 km). Meets the Kali Gandaki at Devghat (165.8 km) to form the Narayani."
+    },
+    {
+     "name": "Budhigandaki",
+     "length": "146 km",
+     "area": "4975 km²",
+     "joins": "Trishuli",
+     "at": "97.8 km",
+     "china": "BG China (47 km), 1368 km²"
+    },
+    {
+     "name": "Marsyangdi",
+     "length": "169 km",
+     "area": "4772 km²",
+     "joins": "Trishuli",
+     "at": "132.4 km"
+    },
+    {
+     "name": "Daraudi",
+     "length": "70 km",
+     "area": "606 km²",
+     "joins": "Marsyangdi",
+     "at": "161.2 km"
+    },
+    {
+     "name": "Seti",
+     "length": "148 km",
+     "area": "2936 km²",
+     "joins": "Trishuli",
+     "at": "147.6 km"
+    },
+    {
+     "name": "Madi",
+     "length": "82 km",
+     "area": "1117 km²",
+     "joins": "Seti",
+     "at": "115.6 km"
+    },
+    {
+     "name": "Kali Gandaki",
+     "length": "376 km",
+     "area": "11818 km²",
+     "joins": "Narayani",
+     "at": "165.8 km",
+     "china": "20 km²"
+    },
+    {
+     "name": "Myagdi",
+     "length": "79 km",
+     "area": "1089 km²",
+     "joins": "Kali Gandaki",
+     "at": "127.2 km"
+    },
+    {
+     "name": "Modi",
+     "length": "56 km",
+     "area": "672 km²",
+     "joins": "Kali Gandaki",
+     "at": "150.3 km"
+    },
+    {
+     "name": "Aandi Khola",
+     "length": "70 km",
+     "area": "477 km²",
+     "joins": "Kali Gandaki",
+     "at": "188.3 km"
+    },
+    {
+     "name": "Badigad",
+     "length": "86 km",
+     "area": "1986 km²",
+     "joins": "Kali Gandaki",
+     "at": "202.4 km"
+    },
+    {
+     "name": "Rapti",
+     "length": "142 km",
+     "area": "3035 km²",
+     "joins": "Narayani",
+     "at": "214.8 km"
+    }
+   ],
+   "landmarks": [
+    "Gandak Barrage, 259.7 km",
+    "Nepal-India border, 274.8 km"
+   ],
+   "stations": [
+    "Mangalghat-404.7, 49.5 km",
+    "Nayapul-406.5, 46.3 km",
+    "Setibeni-410, 184.3 km",
+    "Andhimuhan-415.1, 68.1 km",
+    "Ansing-419.1, 267.1 km",
+    "Kotagaun-420, 362.2 km",
+    "Phoolbari-430, 48.33 km",
+    "Damauli-430.5, 114.1 km",
+    "Shisaghat-438, 62.9 km",
+    "Bhakundebesi-439.35, 100.3 km",
+    "Bimalnagar-439.7, 142.9 km",
+    "Arughat-445, 109.5 km",
+    "Betrawati-449.91, 33.1 km",
+    "Kalikhola-450.9, 135.1 km",
+    "Devghat-450, 168.6 km"
+   ],
+   "notes": [
+    "The table prints the longitudes as 81°13'57\" to 82°36'08\" E, the same as the Babai Basin. That range lies west of Gandaki, so it looks like a printing error in the atlas.",
+    "Some lengths differ between the table and the diagram (for example Marsyangdi 176 km in the table, 169 km on the diagram). Both are kept as printed."
+   ]
+  },
+  {
+   "name": "Karnali",
+   "kind": "Basin",
+   "mainRiver": "Karnali (Humla Karnali and Mugu Karnali)",
+   "atlasPages": {
+    "features": 65,
+    "flowLine": 68,
+    "riverSystem": 69
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 28°19'28\" to 30°26'50\" N; Longitudes: 80°33'27\" to 83°40'49\" E"
+    ],
+    [
+     "Catchment area",
+     "43,153 sq.km. (Nepal); 3,040 sq.km. (China)"
+    ],
+    [
+     "Major rivers",
+     "Humla Karnali (137 km), Mugukarnali (116 km), Tila (124 km), Karnali (345 km), West Seti (233 km), Bheri (296 km)"
+    ],
+    [
+     "River length",
+     "603 km (Total from China to Nepal-India border), 491 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 7,739 m.; Minimum - 129 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "39 Meteorological stations; 16 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "4"
+    ],
+    [
+     "Average annual rainfall",
+     "1,225 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "1,255.9 cumec; 38,411 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "4; 22.9 MW"
+    ],
+    [
+     "Agriculture land",
+     "466,369 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "2"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "69,341 ha. (2025); 94,641 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "2,660,036"
+    ],
+    [
+     "Forest land",
+     "1,677,900 ha."
+    ],
+    [
+     "Total water demand (2025)",
+     "Irrigation demand: 1424 MCM; Domestic demand: 230 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Karnali, Sudurpaschim, Gandaki, and Lumbini; Districts: 22; Local Bodies: (91 Gaupalika; 44 Nagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Humla Karnali",
+    "Mugu Karnali",
+    "Tila",
+    "West Seti",
+    "Bheri",
+    "Karnali"
+   ],
+   "totalArea": "46,193 km²",
+   "rivers": [
+    {
+     "name": "Karnali",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main stem from 0 km, where the Humla Karnali and Mugu Karnali meet. Splits into the Karnali and Karnali - West branch at 312.7 km."
+    },
+    {
+     "name": "Humla Karnali",
+     "length": "137 km",
+     "area": "9017 km²",
+     "joins": "Karnali",
+     "at": "0 km",
+     "china": "Mapchu (113 km), 3050 km²"
+    },
+    {
+     "name": "Mugu Karnali",
+     "length": "116 km",
+     "area": "5314 km²",
+     "joins": "Karnali",
+     "at": "0 km"
+    },
+    {
+     "name": "Namlang Nadi",
+     "length": "159 km",
+     "area": "3530 km²",
+     "joins": "Mugu Karnali",
+     "at": "49.6 km"
+    },
+    {
+     "name": "Tila",
+     "length": "124 km",
+     "area": "3320 km²",
+     "joins": "Karnali",
+     "at": "81.9 km"
+    },
+    {
+     "name": "Lohore Khola",
+     "length": "58 km",
+     "area": "1017 km²",
+     "joins": "Karnali",
+     "at": "141.7 km"
+    },
+    {
+     "name": "Seti - West",
+     "length": "233 km",
+     "area": "7370 km²",
+     "joins": "Karnali",
+     "at": "217.3 km"
+    },
+    {
+     "name": "Kalanga",
+     "length": "59 km",
+     "area": "558 km²",
+     "joins": "Seti - West",
+     "at": "117.2 km"
+    },
+    {
+     "name": "Budhiganga",
+     "length": "100 km",
+     "area": "1739 km²",
+     "joins": "Seti - West",
+     "at": "206.1 km"
+    },
+    {
+     "name": "Thuligad",
+     "length": "84 km",
+     "area": "890 km²",
+     "joins": "Karnali",
+     "at": "232.2 km"
+    },
+    {
+     "name": "Bheri",
+     "length": "296 km",
+     "area": "13626 km²",
+     "joins": "Karnali",
+     "at": "293.6 km",
+     "note": "Its line on the diagram starts at Jagdula Khola (0 km)."
+    },
+    {
+     "name": "Jagdula Khola",
+     "length": "38 km",
+     "area": "",
+     "joins": "Bheri",
+     "at": "0 km"
+    },
+    {
+     "name": "Thulibheri",
+     "length": "161 km",
+     "area": "4439 km²",
+     "joins": "Bheri",
+     "at": "41.3 km"
+    },
+    {
+     "name": "Sanibheri",
+     "length": "128 km",
+     "area": "2725 km²",
+     "joins": "Bheri",
+     "at": "98.4 km"
+    },
+    {
+     "name": "Chhera Khola",
+     "length": "64 km",
+     "area": "1016 km²",
+     "joins": "Bheri",
+     "at": "140.2 km"
+    }
+   ],
+   "landmarks": [
+    "Karnali - West branch splits off, 312.7 km",
+    "Nepal-India border, 344.5 km"
+   ],
+   "stations": [
+    "Asaraghat-240, 115.8 km",
+    "Benighat-250, 215.9 km",
+    "Chitra-256.5, 83.8 km",
+    "Gopaghat-259.2, 149.8 km",
+    "Rimna-265, 95.8 km",
+    "Samaijighat-269.5, 213.7 km",
+    "Jamu-270, 285.1 km",
+    "Chisapani-280, 307.1 km"
+   ],
+   "notes": [
+    "The table gives 3,040 sq.km in China; the diagram gives 3050 km² for the Mapchu."
+   ]
+  },
+  {
+   "name": "Mahakali",
+   "kind": "Basin",
+   "mainRiver": "Mahakali (border river with India)",
+   "atlasPages": {
+    "features": 85,
+    "flowLine": 87,
+    "riverSystem": 87
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 28°48'51\" to 30°28'23\" N; Longitudes: 80°03'30\" to 81°06'31\" E"
+    ],
+    [
+     "Catchment area",
+     "15,769 sq.km. (Nepal and India)"
+    ],
+    [
+     "Major rivers",
+     "Chameliya (92 km), Rangun (46 km), Surnayagad (80 km)"
+    ],
+    [
+     "River length",
+     "351 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 7,112 m.; Minimum - 154 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "6 Meteorological stations; 4 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "0"
+    ],
+    [
+     "Average annual rainfall",
+     "1,925 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "719.8 cumec; 22,700 MCM"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "3; 46.5 MW"
+    ],
+    [
+     "Agriculture land",
+     "81,986 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "1"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "3,178 ha. (2025); 22,391 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "562,928"
+    ],
+    [
+     "Forest land",
+     "282,900 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 762 MCM; Domestic demand: 38 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Sudurpashchim; Districts: 5; Local Bodies: (17 Gaupalika; 10 Nagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Chamelia-Mahakali",
+    "Surnaygad",
+    "Rangun",
+    "Mahakali Lower",
+    "Mahakali in India"
+   ],
+   "totalArea": "",
+   "rivers": [
+    {
+     "name": "Mahakali",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main stem from 0 km (Limpiyadhura) to 303.7 at the border, as marked."
+    },
+    {
+     "name": "Tingkar Khola",
+     "length": "23.2",
+     "area": "3320 km²",
+     "joins": "Mahakali",
+     "at": "55.5"
+    },
+    {
+     "name": "Tempa Khola",
+     "length": "15.2",
+     "area": "58 km²",
+     "joins": "Mahakali",
+     "at": "74.8"
+    },
+    {
+     "name": "Pathang Khola",
+     "length": "15.6",
+     "area": "121 km²",
+     "joins": "Mahakali",
+     "at": "87.6"
+    },
+    {
+     "name": "Darma Yankti",
+     "length": "92.2",
+     "area": "1368 km²",
+     "joins": "Mahakali",
+     "at": "94.9",
+     "side": "India"
+    },
+    {
+     "name": "Kala Gad",
+     "length": "29.6",
+     "area": "47 km²",
+     "joins": "Mahakali",
+     "at": "103.2"
+    },
+    {
+     "name": "Lasku Khola",
+     "length": "10",
+     "area": "40 km²",
+     "joins": "Mahakali",
+     "at": "109.5"
+    },
+    {
+     "name": "Thali Gad",
+     "length": "10.2",
+     "area": "37 km²",
+     "joins": "Mahakali",
+     "at": "120.0"
+    },
+    {
+     "name": "Bhartola Gad",
+     "length": "14.1",
+     "area": "51 km²",
+     "joins": "Mahakali",
+     "at": "134.0"
+    },
+    {
+     "name": "Goriganga",
+     "length": "114.5",
+     "area": "2247 km²",
+     "joins": "Mahakali",
+     "at": "138.0",
+     "side": "India"
+    },
+    {
+     "name": "Baku Gad",
+     "length": "11.7",
+     "area": "24 km²",
+     "joins": "Mahakali",
+     "at": "148.0"
+    },
+    {
+     "name": "Lali Gad",
+     "length": "10.1",
+     "area": "23 km²",
+     "joins": "Mahakali",
+     "at": "152.9"
+    },
+    {
+     "name": "Chamelia",
+     "length": "91.5",
+     "area": "2743 km²",
+     "joins": "Mahakali",
+     "at": "161.2"
+    },
+    {
+     "name": "Parmoli Gad",
+     "length": "19.4",
+     "area": "69 km²",
+     "joins": "Mahakali",
+     "at": "162.5"
+    },
+    {
+     "name": "Nal Gad",
+     "length": "13.1",
+     "area": "46 km²",
+     "joins": "Mahakali",
+     "at": "177.2"
+    },
+    {
+     "name": "Garma Gad",
+     "length": "19.4",
+     "area": "81 km²",
+     "joins": "Mahakali",
+     "at": "185.8"
+    },
+    {
+     "name": "Sarju",
+     "length": "129.2",
+     "area": "4058 km²",
+     "joins": "Mahakali",
+     "at": "202.1",
+     "side": "India"
+    },
+    {
+     "name": "Matela Gad",
+     "length": "12.9",
+     "area": "23 km²",
+     "joins": "Mahakali",
+     "at": "213.3"
+    },
+    {
+     "name": "Surnaya Gad",
+     "length": "80.0",
+     "area": "1277 km²",
+     "joins": "Mahakali",
+     "at": "222.2"
+    },
+    {
+     "name": "Rupali Gad",
+     "length": "25.8",
+     "area": "47 km²",
+     "joins": "Mahakali",
+     "at": "225.2"
+    },
+    {
+     "name": "Kulau Khola",
+     "length": "14.2",
+     "area": "21 km²",
+     "joins": "Mahakali",
+     "at": "232.1"
+    },
+    {
+     "name": "Sisne Gad",
+     "length": "31.2",
+     "area": "67 km²",
+     "joins": "Mahakali",
+     "at": "235.4"
+    },
+    {
+     "name": "Ladiya",
+     "length": "71.3",
+     "area": "743 km²",
+     "joins": "Mahakali",
+     "at": "245.3",
+     "side": "India"
+    },
+    {
+     "name": "Rangun Khola",
+     "length": "45.6",
+     "area": "588 km²",
+     "joins": "Mahakali",
+     "at": "252.8"
+    },
+    {
+     "name": "Sodani Khola",
+     "length": "13.0",
+     "area": "59 km²",
+     "joins": "Mahakali",
+     "at": "257.6"
+    },
+    {
+     "name": "Gatadi Khola",
+     "length": "14.2",
+     "area": "29 km²",
+     "joins": "Mahakali",
+     "at": "282.8"
+    },
+    {
+     "name": "Tikeni Khola",
+     "length": "18.4",
+     "area": "41 km²",
+     "joins": "Mahakali",
+     "at": "291.0"
+    }
+   ],
+   "landmarks": [
+    "Pancheshwor Dam (on the River System map)",
+    "Border, 303.7"
+   ],
+   "stations": [],
+   "notes": [
+    "This diagram prints lengths and distances without a unit, and is marked \"Not in Scale\".",
+    "Rivers marked India join from the Indian bank.",
+    "The table gives the river length as 351 km; the diagram ends at 303.7."
+   ]
+  },
+  {
+   "name": "Babai",
+   "kind": "Basin",
+   "mainRiver": "Babai",
+   "atlasPages": {
+    "features": 97,
+    "flowLine": 99,
+    "riverSystem": 100
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 27°56'39\" to 28°33'15\" N; Longitudes: 81°13'57\" to 82°36'08\" E"
+    ],
+    [
+     "Catchment area",
+     "3,579 sq.km."
+    ],
+    [
+     "Major rivers",
+     "Sharada (110 km), Guhar (25 km)"
+    ],
+    [
+     "River length",
+     "241 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 2,809 m.; Minimum - 132 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "10 Meteorological stations; 3 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "2"
+    ],
+    [
+     "Average annual rainfall",
+     "1,514 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "79.9 cumec; 2,520 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "0"
+    ],
+    [
+     "Agriculture land",
+     "123,945 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "1"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "61,662 ha. (2025); 67,686 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "791,543"
+    ],
+    [
+     "Forest land",
+     "203,500 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 1,616 MCM; Domestic demand: 77 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Karnali, and Lumbini; Districts: 4; Local Bodies: (11 Gaupalika; 8 Nagarpalika, 2 Upa-mahanagarpalika)"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "3566.07 km²",
+   "rivers": [
+    {
+     "name": "Babai",
+     "length": "240.41 km",
+     "area": "3566.07 km²",
+     "joins": "",
+     "at": "",
+     "note": "Main stem, starting as the Simaltara Khola (0.00 km), to the Nepal-India border at 240.41 km."
+    },
+    {
+     "name": "Simaltara Khola",
+     "length": "5.02 km",
+     "area": "10.40 km²",
+     "joins": "Babai",
+     "at": "0.00 km"
+    },
+    {
+     "name": "Balim Khola",
+     "length": "12.94 km",
+     "area": "21.56 km²",
+     "joins": "Babai",
+     "at": "7.18 km"
+    },
+    {
+     "name": "Dhumle Sota",
+     "length": "3.96 km",
+     "area": "4.06 km²",
+     "joins": "Babai",
+     "at": "8.03 km"
+    },
+    {
+     "name": "Gogali Khola",
+     "length": "9.81 km",
+     "area": "11.63 km²",
+     "joins": "Babai",
+     "at": "8.93 km"
+    },
+    {
+     "name": "Katwa Khola",
+     "length": "21.61 km",
+     "area": "81.62 km²",
+     "joins": "Babai",
+     "at": "11.92 km"
+    },
+    {
+     "name": "Bardhane Khola",
+     "length": "5.68 km",
+     "area": "5.71 km²",
+     "joins": "Babai",
+     "at": "19.39 km"
+    },
+    {
+     "name": "Ambakholi Khola",
+     "length": "3.44 km",
+     "area": "5.07 km²",
+     "joins": "Babai",
+     "at": "23.78 km"
+    },
+    {
+     "name": "Jangawa Khola",
+     "length": "28.43 km",
+     "area": "87.39 km²",
+     "joins": "Babai",
+     "at": "31.05 km"
+    },
+    {
+     "name": "Hapur Khola",
+     "length": "28.03 km",
+     "area": "138.75 km²",
+     "joins": "Babai",
+     "at": "41.14 km"
+    },
+    {
+     "name": "Guhar Khola",
+     "length": "24.56 km",
+     "area": "216.43 km²",
+     "joins": "Babai",
+     "at": "47.21 km"
+    },
+    {
+     "name": "Tui Khola",
+     "length": "29.93 km",
+     "area": "72.34 km²",
+     "joins": "Babai",
+     "at": "52.59 km"
+    },
+    {
+     "name": "Kwang Khola",
+     "length": "8.36 km",
+     "area": "15.82 km²",
+     "joins": "Babai",
+     "at": "53.51 km"
+    },
+    {
+     "name": "Duriya Khola",
+     "length": "7.93 km",
+     "area": "5.47 km²",
+     "joins": "Babai",
+     "at": "57.29 km"
+    },
+    {
+     "name": "Patu Khola",
+     "length": "27.83 km",
+     "area": "118.29 km²",
+     "joins": "Babai",
+     "at": "58.42 km"
+    },
+    {
+     "name": "Maya Khola",
+     "length": "17.12 km",
+     "area": "13.07 km²",
+     "joins": "Babai",
+     "at": "61.29 km"
+    },
+    {
+     "name": "Chire Gad",
+     "length": "18.52 km",
+     "area": "46.58 km²",
+     "joins": "Babai",
+     "at": "63.81 km"
+    },
+    {
+     "name": "Barau Khola",
+     "length": "11.22 km",
+     "area": "17.98 km²",
+     "joins": "Babai",
+     "at": "67.51 km"
+    },
+    {
+     "name": "Langewa Khola",
+     "length": "6.89 km",
+     "area": "9.87 km²",
+     "joins": "Babai",
+     "at": "69.84 km"
+    },
+    {
+     "name": "Baula Khola",
+     "length": "20.45 km",
+     "area": "67.22 km²",
+     "joins": "Babai",
+     "at": "70.50 km"
+    },
+    {
+     "name": "Guiya Khola",
+     "length": "3.34 km",
+     "area": "2.49 km²",
+     "joins": "Babai",
+     "at": "71.74 km"
+    },
+    {
+     "name": "Chyati Khola",
+     "length": "14.53 km",
+     "area": "25.14 km²",
+     "joins": "Babai",
+     "at": "75.87 km"
+    },
+    {
+     "name": "Twang Khola",
+     "length": "13.67 km",
+     "area": "48.63 km²",
+     "joins": "Babai",
+     "at": "81.06 km"
+    },
+    {
+     "name": "Ambrai Khola",
+     "length": "5.64 km",
+     "area": "9.73 km²",
+     "joins": "Babai",
+     "at": "81.43 km"
+    },
+    {
+     "name": "Malai Khola",
+     "length": "27.18 km",
+     "area": "71.07 km²",
+     "joins": "Babai",
+     "at": "93.02 km"
+    },
+    {
+     "name": "Gotheri Khola",
+     "length": "3.42 km",
+     "area": "3.09 km²",
+     "joins": "Babai",
+     "at": "95.27 km"
+    },
+    {
+     "name": "Kunti Khola",
+     "length": "3.27 km",
+     "area": "3.79 km²",
+     "joins": "Babai",
+     "at": "99.78 km"
+    },
+    {
+     "name": "Kalleri Khola",
+     "length": "15.71 km",
+     "area": "66.24 km²",
+     "joins": "Babai",
+     "at": "110.18 km"
+    },
+    {
+     "name": "Sharada Khola",
+     "length": "110.71 km",
+     "area": "973.64 km²",
+     "joins": "Babai",
+     "at": "115.74 km"
+    },
+    {
+     "name": "Mankotko Khola",
+     "length": "5.26 km",
+     "area": "6.60 km²",
+     "joins": "Babai",
+     "at": "118.23 km"
+    },
+    {
+     "name": "Khote Khola",
+     "length": "4.10 km",
+     "area": "7.21 km²",
+     "joins": "Babai",
+     "at": "143.31 km"
+    },
+    {
+     "name": "Salleri Khola",
+     "length": "4.03 km",
+     "area": "5.30 km²",
+     "joins": "Babai",
+     "at": "148.25 km"
+    },
+    {
+     "name": "Talbas Khola",
+     "length": "3.46 km",
+     "area": "4.44 km²",
+     "joins": "Babai",
+     "at": "153.10 km"
+    },
+    {
+     "name": "Dhanuke Khola",
+     "length": "5.25 km",
+     "area": "5.84 km²",
+     "joins": "Babai",
+     "at": "160.97 km"
+    },
+    {
+     "name": "Mumo Khola",
+     "length": "9.19 km",
+     "area": "16.54 km²",
+     "joins": "Babai",
+     "at": "162.76 km"
+    },
+    {
+     "name": "Mirung Khola",
+     "length": "7.39 km",
+     "area": "16.08 km²",
+     "joins": "Babai",
+     "at": "164.29 km"
+    },
+    {
+     "name": "Kalapani Khola",
+     "length": "6.61 km",
+     "area": "11.95 km²",
+     "joins": "Babai",
+     "at": "166.66 km"
+    },
+    {
+     "name": "Bangetal Khola",
+     "length": "7.52 km",
+     "area": "10.00 km²",
+     "joins": "Babai",
+     "at": "170.10 km"
+    },
+    {
+     "name": "Mul Khola",
+     "length": "9.05 km",
+     "area": "14.65 km²",
+     "joins": "Babai",
+     "at": "174.11 km"
+    },
+    {
+     "name": "Baghdare Khola",
+     "length": "10.34 km",
+     "area": "23.76 km²",
+     "joins": "Babai",
+     "at": "174.46 km"
+    },
+    {
+     "name": "Ratmati Khola",
+     "length": "14.96 km",
+     "area": "26.50 km²",
+     "joins": "Babai",
+     "at": "175.01 km"
+    },
+    {
+     "name": "Kali Nala",
+     "length": "13.47 km",
+     "area": "41.10 km²",
+     "joins": "Babai",
+     "at": "182.80 km"
+    },
+    {
+     "name": "Bhada Khola",
+     "length": "36.15 km",
+     "area": "114.73 km²",
+     "joins": "Babai",
+     "at": "226.10 km"
+    },
+    {
+     "name": "Gyang Khola",
+     "length": "22.19 km",
+     "area": "87.88 km²",
+     "joins": "Babai",
+     "at": "232.86 km"
+    }
+   ],
+   "landmarks": [
+    "Nepal-India border, 240.41 km"
+   ],
+   "stations": [],
+   "notes": [
+    "The diagram is marked \"Not in scale\". Units come from its legend: catchment in km², chainage and tributary length in km.",
+    "The catchment figures on this diagram are faint; they were read at high zoom."
+   ]
+  },
+  {
+   "name": "West Rapti",
+   "kind": "Basin",
+   "mainRiver": "West Rapti (Madi in the upper reach)",
+   "atlasPages": {
+    "features": 113,
+    "flowLine": null,
+    "riverSystem": 116
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 27°40'35\" to 28°34'21\" N; Longitudes: 81°39'23\" to 83°09'39\" E"
+    ],
+    [
+     "Catchment area",
+     "6,971 sq.km."
+    ],
+    [
+     "Major rivers",
+     "Madi (127 km), Jhimruk (96 km), Rapti (195 km)"
+    ],
+    [
+     "River length",
+     "322 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 3,665 m.; Minimum - 125 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "8 Meteorological stations; 8 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "4"
+    ],
+    [
+     "Average annual rainfall",
+     "1,587 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "176 cumec; 5,550 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "1; 12.5 MW"
+    ],
+    [
+     "Agriculture land",
+     "144,528 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "4"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "61,490 ha. (2025); 63,829 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "1,041,930"
+    ],
+    [
+     "Forest land",
+     "501,800 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 1,494 MCM; Domestic demand: 55 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Karnali, and Lumbini; Districts: 9; Local Bodies: (27 Gaupalika; 10 Nagarpalika, 2 Upamahanagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Madi",
+    "Jhimruk",
+    "Lower West Rapti"
+   ],
+   "totalArea": "6971 km²",
+   "rivers": [
+    {
+     "name": "Dangdung Khola",
+     "length": "",
+     "area": "",
+     "joins": "Madi",
+     "at": "",
+     "note": "Name of the West Rapti at its source, at Jaljala in Rolpa District."
+    },
+    {
+     "name": "Chunbang Khola",
+     "length": "",
+     "area": "",
+     "joins": "Madi",
+     "at": "",
+     "note": "Right tributary, from Manjan Danda in West Rukum. Below its meeting with the Dangdung Khola the river is called Madi."
+    },
+    {
+     "name": "Madi",
+     "length": "127 km",
+     "area": "",
+     "joins": "Rapti",
+     "at": "",
+     "note": "Upper reach of the West Rapti."
+    },
+    {
+     "name": "Chiura Gad",
+     "length": "",
+     "area": "",
+     "joins": "Madi",
+     "at": "about 30 km"
+    },
+    {
+     "name": "Lungri Khola",
+     "length": "",
+     "area": "",
+     "joins": "Madi",
+     "at": "about 80 km"
+    },
+    {
+     "name": "Jhimruk Khola",
+     "length": "96 km",
+     "area": "",
+     "joins": "Madi",
+     "at": "about 140 km",
+     "note": "Below this point the river is called Rapti."
+    },
+    {
+     "name": "Rapti",
+     "length": "195 km",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Flows west along the Deukhuri Valley in Dang, past Bhalubang (about 170 km)."
+    },
+    {
+     "name": "Dunduwa Khola",
+     "length": "",
+     "area": "",
+     "joins": "Rapti",
+     "at": "about 330 km"
+    },
+    {
+     "name": "Simang",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Arjang",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Arjun",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Sit",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Rangsing",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Muguwa",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    }
+   ],
+   "landmarks": [
+    "Bhalubang, about 170 km",
+    "Leaves Nepal after more than 340 km"
+   ],
+   "stations": [],
+   "notes": [
+    "The atlas has no flow-line diagram for this basin. Distances come from its text and say \"about\".",
+    "The text spells it Dunduwa Khola; the map labels it Duduwa."
+   ]
+  },
+  {
+   "name": "Bagmati",
+   "kind": "Basin",
+   "mainRiver": "Bagmati",
+   "atlasPages": {
+    "features": 131,
+    "flowLine": 133,
+    "riverSystem": 133
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 26°44'29\" to 27°49'04\" N; Longitudes: 85°01'21\" to 85°57'25\" E"
+    ],
+    [
+     "Catchment area",
+     "3,844 sq.km."
+    ],
+    [
+     "Major rivers",
+     "Bishnumati (17 km), Kulekhnani (39 km), Marin (75 km)"
+    ],
+    [
+     "River length",
+     "207 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 2,940 m.; Minimum - 69 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "27 Meteorological stations; 13 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "3"
+    ],
+    [
+     "Average annual rainfall",
+     "1,795 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "127.7 cumec; 4028 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "6; 41.9 MW"
+    ],
+    [
+     "Agriculture land",
+     "1,246 sq.km."
+    ],
+    [
+     "Existing big irrigation systems",
+     "1"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "48,662 ha. (2025); 57,016 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "3,738,216"
+    ],
+    [
+     "Forest land",
+     "2,020 sq.km."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 1068 MCM; Domestic demand: 359.7 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Bagmati and Madhes; Districts: 8; Local Bodies: (19 Gaupalika; 33 Nagarpalika, 2 Mahanagarpalika)"
+    ]
+   ],
+   "subBasins": [
+    "Upper Bagmati",
+    "Middle Bagmati",
+    "Lower Bagmati"
+   ],
+   "totalArea": "3844 km²",
+   "rivers": [
+    {
+     "name": "Bagmati",
+     "length": "207 km",
+     "area": "3844 km²",
+     "joins": "",
+     "at": "",
+     "note": "Main stem from 0 km to the India border at 207 km."
+    },
+    {
+     "name": "Manahara Khola",
+     "length": "30km",
+     "area": "257 km²",
+     "joins": "Bagmati",
+     "at": "29 km"
+    },
+    {
+     "name": "Bishnumati Khola",
+     "length": "12km",
+     "area": "102 km²",
+     "joins": "Bagmati",
+     "at": "32 km"
+    },
+    {
+     "name": "Balkhu Khola",
+     "length": "18km",
+     "area": "44 km²",
+     "joins": "Bagmati",
+     "at": "33 km"
+    },
+    {
+     "name": "Nakhu Khola",
+     "length": "27km",
+     "area": "57 km²",
+     "joins": "Bagmati",
+     "at": "36 km"
+    },
+    {
+     "name": "Kulekhani Khola",
+     "length": "36km",
+     "area": "222 km²",
+     "joins": "Bagmati",
+     "at": "59 km"
+    },
+    {
+     "name": "Kokhajor Khola",
+     "length": "52 km",
+     "area": "355 km²",
+     "joins": "Bagmati",
+     "at": "107 km"
+    },
+    {
+     "name": "Marin Khola",
+     "length": "52 km",
+     "area": "538 km²",
+     "joins": "Bagmati",
+     "at": "135 km"
+    },
+    {
+     "name": "Jhanjh Nadi",
+     "length": "87 km",
+     "area": "27 km²",
+     "joins": "Bagmati",
+     "at": "197 km"
+    },
+    {
+     "name": "Manusmara Nadi",
+     "length": "78km",
+     "area": "264 km²",
+     "joins": "Bagmati",
+     "at": "206 km"
+    }
+   ],
+   "landmarks": [
+    "Sundarijal-970 kw, 6.5 km (hydropower)",
+    "Kulekhani-I-60 mw, 20.4 km (hydropower)",
+    "Bagmati Nadi-22mw, 59.5 km (hydropower)",
+    "Bagmati Barrage- 70 km",
+    "India border, 207 km"
+   ],
+   "stations": [
+    "Gaurighat -530, 24 km",
+    "Khokana -550, 41 km",
+    "Bhorleni -581, 53 km",
+    "Padheradovan -589, 68km",
+    "Karmaiya - 590, 69.5km"
+   ],
+   "notes": [
+    "The diagram gives Marin Khola 52 km; the table gives Marin 75 km.",
+    "Distances on this diagram are not all on one scale: stations and the barrage are marked 24 to 70 km, while tributaries further up are marked 107 to 206 km. They are kept as printed."
+   ]
+  },
+  {
+   "name": "Kamala",
+   "kind": "Basin",
+   "mainRiver": "Kamala",
+   "atlasPages": {
+    "features": 143,
+    "flowLine": 145,
+    "riverSystem": 145
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 26°36'18\" to 27°16'43\" N; Longitudes: 85°49'50\" to 86°36'25\" E"
+    ],
+    [
+     "Catchment area",
+     "2,219 sq.km."
+    ],
+    [
+     "Major rivers",
+     "Tawa (44 km), Chadaha (38 km) and Charnath Khola (33 km)"
+    ],
+    [
+     "River length",
+     "126 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 2,203 m.; Minimum - 68 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "4 Meteorological stations; 2 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "1"
+    ],
+    [
+     "Average annual rainfall",
+     "1,629 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "111.7 cumec; 3,523 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "0"
+    ],
+    [
+     "Agriculture land",
+     "80,916 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "1"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "48,663 ha. (2025); 57,016 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "655,074"
+    ],
+    [
+     "Forest land",
+     "114,300 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 1030 MCM; Domestic demand: 43 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Bagmati, Koshi, and Madhesh; Districts: 4; Local Bodies: (7 Gaupalika; 14 Nagarpalika)"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "2219 km²",
+   "rivers": [
+    {
+     "name": "Kamala",
+     "length": "126.24 km",
+     "area": "2219 km²",
+     "joins": "",
+     "at": "",
+     "note": "Main stem from 0 km to the India border at 126.24 km."
+    },
+    {
+     "name": "Pathiparan Khola",
+     "length": "5.37",
+     "area": "21.22 km²",
+     "joins": "Kamala",
+     "at": "0 km"
+    },
+    {
+     "name": "Adheri Khola",
+     "length": "7.1",
+     "area": "21.05 km²",
+     "joins": "Kamala",
+     "at": "0.85"
+    },
+    {
+     "name": "Gwang Khola",
+     "length": "21.84",
+     "area": "96.6 km²",
+     "joins": "Kamala",
+     "at": "2.69"
+    },
+    {
+     "name": "Chadaha Khola",
+     "length": "37.8",
+     "area": "306.8 km²",
+     "joins": "Kamala",
+     "at": "19.33"
+    },
+    {
+     "name": "Bhiman Khola",
+     "length": "10.16",
+     "area": "18.14 km²",
+     "joins": "Kamala",
+     "at": "19.38"
+    },
+    {
+     "name": "Sunkhani Khola",
+     "length": "7.84",
+     "area": "12.75 km²",
+     "joins": "Kamala",
+     "at": "24.98"
+    },
+    {
+     "name": "Kirkhire Khola",
+     "length": "10.42",
+     "area": "14.95 km²",
+     "joins": "Kamala",
+     "at": "26.53"
+    },
+    {
+     "name": "Dholi Khola",
+     "length": "11.29",
+     "area": "11.69 km²",
+     "joins": "Kamala",
+     "at": "34.44"
+    },
+    {
+     "name": "Bichitra Khola",
+     "length": "10.14",
+     "area": "27.13 km²",
+     "joins": "Kamala",
+     "at": "37.62"
+    },
+    {
+     "name": "Tamani Khola",
+     "length": "9.16",
+     "area": "15.78 km²",
+     "joins": "Kamala",
+     "at": "42.13"
+    },
+    {
+     "name": "Thakur Khola",
+     "length": "26.27",
+     "area": "107.72 km²",
+     "joins": "Kamala",
+     "at": "45.88"
+    },
+    {
+     "name": "Talakha Khola",
+     "length": "7.97",
+     "area": "15.36 km²",
+     "joins": "Kamala",
+     "at": "51.35"
+    },
+    {
+     "name": "Tawa Khola",
+     "length": "43.6",
+     "area": "477.1 km²",
+     "joins": "Kamala",
+     "at": "57.2"
+    },
+    {
+     "name": "Belsot Khola",
+     "length": "18.67",
+     "area": "38.76 km²",
+     "joins": "Kamala",
+     "at": "65.56"
+    },
+    {
+     "name": "Nimain Khola",
+     "length": "8.70",
+     "area": "14.54 km²",
+     "joins": "Kamala",
+     "at": "77.15"
+    },
+    {
+     "name": "Selar Khola",
+     "length": "16.27",
+     "area": "64.1 km²",
+     "joins": "Kamala",
+     "at": "80.2"
+    },
+    {
+     "name": "Bhedwa Khola",
+     "length": "14.5",
+     "area": "31.1 km²",
+     "joins": "Kamala",
+     "at": "91.1"
+    },
+    {
+     "name": "Charnath Khola",
+     "length": "15.89",
+     "area": "77.2 km²",
+     "joins": "Kamala",
+     "at": "92.4"
+    },
+    {
+     "name": "Suklaha Khola",
+     "length": "18.98",
+     "area": "138.4 km²",
+     "joins": "Kamala",
+     "at": "104.9"
+    },
+    {
+     "name": "Ghurmi Khola",
+     "length": "38.12",
+     "area": "57.7 km²",
+     "joins": "Kamala",
+     "at": "108.7"
+    },
+    {
+     "name": "Katania Khola",
+     "length": "14.9",
+     "area": "43 km²",
+     "joins": "Kamala",
+     "at": "109.9"
+    }
+   ],
+   "landmarks": [
+    "India border, 126.24 km"
+   ],
+   "stations": [],
+   "notes": [
+    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
+    "Some lengths differ from the table: Charnath Khola 15.89 on the diagram, 33 km in the table."
+   ]
+  },
+  {
+   "name": "Kankai",
+   "kind": "Basin",
+   "mainRiver": "Kankai (Mai Khola in the upper reach)",
+   "atlasPages": {
+    "features": 157,
+    "flowLine": 159,
+    "riverSystem": 159
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 26°2611 to 27°06'25\" N; Longitudes: 87°40'48\" to 88°08'08\" E"
+    ],
+    [
+     "Catchment area",
+     "1,332 sq.km."
+    ],
+    [
+     "Major rivers",
+     "Deumai (36 km), Puwakhola (42 km) and Jogmai Khola (30 km)"
+    ],
+    [
+     "River length",
+     "126 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 3,617 m.; Minimum - 67 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "3 Meteorological stations; 3 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     "1"
+    ],
+    [
+     "Average annual rainfall",
+     "1,999 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "55.8 cumec; 1,760 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "15; 30.3 MW"
+    ],
+    [
+     "Agriculture land",
+     "43,089 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     "1"
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "21,814 ha. (2025); 26,351 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "270,458"
+    ],
+    [
+     "Forest land",
+     "77,500 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 466 MCM; Domestic demand: 20.5 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Koshi; Districts: 2; Local Bodies: (6 Gaupalika; 6 Nagarpalika)"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "1332 km²",
+   "rivers": [
+    {
+     "name": "Kankaimai",
+     "length": "",
+     "area": "1332 km²",
+     "joins": "",
+     "at": "",
+     "note": "Lower reach, to the India border at 125.69 km."
+    },
+    {
+     "name": "Mai Khola",
+     "length": "93.62",
+     "area": "1280 km²",
+     "joins": "Kankaimai",
+     "at": "93.62",
+     "note": "Upper reach, from 0 km. Called the Kankaimai below 93.62 km."
+    },
+    {
+     "name": "Rate Khola",
+     "length": "20.53",
+     "area": "19.8 km²",
+     "joins": "Mai Khola",
+     "at": "9.09"
+    },
+    {
+     "name": "Soti Khola",
+     "length": "3.66",
+     "area": "4.9 km²",
+     "joins": "Mai Khola",
+     "at": "12.53"
+    },
+    {
+     "name": "Dhuwa Khola",
+     "length": "11.2",
+     "area": "20.1 km²",
+     "joins": "Mai Khola",
+     "at": "15.2"
+    },
+    {
+     "name": "Ingala Khola",
+     "length": "10.4",
+     "area": "29.2 km²",
+     "joins": "Mai Khola",
+     "at": "16.95"
+    },
+    {
+     "name": "Malu Khola",
+     "length": "7.58",
+     "area": "21.78 km²",
+     "joins": "Mai Khola",
+     "at": "21.36"
+    },
+    {
+     "name": "Jogmai Khola",
+     "length": "30",
+     "area": "154.4 km²",
+     "joins": "Mai Khola",
+     "at": "32.64"
+    },
+    {
+     "name": "Karphok Khola",
+     "length": "13.75",
+     "area": "25.88 km²",
+     "joins": "Mai Khola",
+     "at": "39.97"
+    },
+    {
+     "name": "Puwa Khola",
+     "length": "42.1",
+     "area": "159.5 km²",
+     "joins": "Mai Khola",
+     "at": "40.91"
+    },
+    {
+     "name": "Sya Khola",
+     "length": "10.23",
+     "area": "22.59 km²",
+     "joins": "Mai Khola",
+     "at": "64.05"
+    },
+    {
+     "name": "Deumai Khola",
+     "length": "36.41",
+     "area": "286.23 km²",
+     "joins": "Mai Khola",
+     "at": "66.91"
+    },
+    {
+     "name": "Mewa Khola",
+     "length": "8.57",
+     "area": "13.23 km²",
+     "joins": "Mai Khola",
+     "at": "67.64"
+    },
+    {
+     "name": "Rikhuwa Khola",
+     "length": "11.70",
+     "area": "16.99 km²",
+     "joins": "Mai Khola",
+     "at": "74.57"
+    },
+    {
+     "name": "Sandhuwa Khola",
+     "length": "4.95",
+     "area": "7.78 km²",
+     "joins": "Mai Khola",
+     "at": "78.72"
+    },
+    {
+     "name": "Lakshmi Khola",
+     "length": "12.52",
+     "area": "12.04 km²",
+     "joins": "Mai Khola",
+     "at": "81.1"
+    },
+    {
+     "name": "Lodhiya Khola",
+     "length": "16.3",
+     "area": "37.5 km²",
+     "joins": "Mai Khola",
+     "at": "82.62"
+    },
+    {
+     "name": "Garuwa Khola",
+     "length": "11.36",
+     "area": "32.3 km²",
+     "joins": "Mai Khola",
+     "at": "85.0"
+    },
+    {
+     "name": "Chepti Khola",
+     "length": "7.85",
+     "area": "5.8 km²",
+     "joins": "Mai Khola",
+     "at": "89.3"
+    },
+    {
+     "name": "Lal Khola",
+     "length": "15.89",
+     "area": "20.76 km²",
+     "joins": "Mai Khola",
+     "at": "91.77"
+    },
+    {
+     "name": "Satasi Khola",
+     "length": "17.8",
+     "area": "34.32 km²",
+     "joins": "Kankaimai",
+     "at": "111.29"
+    }
+   ],
+   "landmarks": [
+    "Mai Khola becomes Kankaimai, 93.62 km",
+    "India border, 125.69 km"
+   ],
+   "stations": [],
+   "notes": [
+    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
+    "The table's latitude is printed as \"26°2611\"."
+   ]
+  },
+  {
+   "name": "Mechi",
+   "kind": "Basin",
+   "mainRiver": "Mechi (border river with India)",
+   "atlasPages": {
+    "features": 169,
+    "flowLine": 171,
+    "riverSystem": 171
+   },
+   "features": [
+    [
+     "Basin location",
+     "Latitudes: 26°21'40\" to 26°57'04\" N; Longitudes: 87°58'35\" to 88°11'17\" E"
+    ],
+    [
+     "Catchment area",
+     "708 sq.km. (Nepal); 98 sq.km. (India)"
+    ],
+    [
+     "Major rivers",
+     "Siddi Khola (24 km), Ninda (35 km), Deuniya (36 km)"
+    ],
+    [
+     "River length",
+     "62 km (up to Nepal-India border)"
+    ],
+    [
+     "Elevation",
+     "Maximum - 2,169 m.; Minimum - 59 m."
+    ],
+    [
+     "Hydro-meteorological stations",
+     "2 Meteorological stations; 0 Hydrological stations"
+    ],
+    [
+     "Flood forecasting stations",
+     ""
+    ],
+    [
+     "Average annual rainfall",
+     "2,735 mm"
+    ],
+    [
+     "Average river flow (Nepal - India border)",
+     "40.8 cumec; 1,287 MCM (annual)"
+    ],
+    [
+     "Existing hydropower stations and Capacity (DOED, March 2023)",
+     "0"
+    ],
+    [
+     "Agriculture land",
+     "41,151 ha."
+    ],
+    [
+     "Existing big irrigation systems",
+     ""
+    ],
+    [
+     "Total irrigated area in basin (as per inventory of IMP, 2019)",
+     "3,136 ha. (2025); 14,140 ha. (2050)"
+    ],
+    [
+     "Total population (estimated from Population Census, 2021)",
+     "381,049"
+    ],
+    [
+     "Forest land",
+     "20,400 ha."
+    ],
+    [
+     "Total water demand (for 2025)",
+     "Irrigation demand: 67 MCM; Domestic demand: 24 MLD"
+    ],
+    [
+     "Administrative units",
+     "Pradesh: Koshi Lumbini; Districts: 2; Local Bodies: (4 Gaupalika; 5 Nagarpalika)"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "",
+   "rivers": [
+    {
+     "name": "Mechi",
+     "length": "62.0",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main stem from 0 km to the India border at 62.0."
+    },
+    {
+     "name": "Siddhi Khola",
+     "length": "24.18",
+     "area": "80.6 km²",
+     "joins": "Mechi",
+     "at": "15.2"
+    },
+    {
+     "name": "Raising Khola",
+     "length": "9.23",
+     "area": "8.5 km²",
+     "joins": "Mechi",
+     "at": "32.1"
+    },
+    {
+     "name": "Paliya Khola",
+     "length": "19.27",
+     "area": "39.84 km²",
+     "joins": "Mechi",
+     "at": "44.44"
+    },
+    {
+     "name": "Ninda Khola",
+     "length": "35.0",
+     "area": "236 km²",
+     "joins": "Mechi",
+     "at": "50.02"
+    },
+    {
+     "name": "Jhilmile Khola",
+     "length": "11.28",
+     "area": "22.6 km²",
+     "joins": "Mechi",
+     "at": "58.92"
+    },
+    {
+     "name": "Deuniya Khola",
+     "length": "36.39",
+     "area": "120.5 km²",
+     "joins": "Mechi",
+     "at": "60.84"
+    },
+    {
+     "name": "Hadia",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    }
+   ],
+   "landmarks": [
+    "India border, 62.0"
+   ],
+   "stations": [],
+   "notes": [
+    "This diagram prints tributary lengths and distances without a unit, and is marked \"Not in Scale\".",
+    "The table leaves flood forecasting stations and big irrigation systems blank.",
+    "The text says the Ninda Khola has the largest catchment, 236.03 km², with a length of 35.02 km.",
+    "The table lists \"Pradesh: Koshi Lumbini\", although the text places the whole basin in Koshi Pradesh."
+   ]
+  },
+  {
+   "name": "Southern Block 1",
+   "kind": "Southern Block",
+   "mainRiver": "Mohana, Khutiya and Dodha",
+   "atlasPages": {
+    "features": 179,
+    "flowLine": null,
+    "riverSystem": 181
+   },
+   "features": [
+    [
+     "Location",
+     "Between the Mahakali Basin and the West Rapti Basin, in the far west. The Karnali and Babai basins split it into two parts."
+    ],
+    [
+     "Drainage area",
+     "4,821 km² (up to Nepal-India Border), about 3.3 % land of the country"
+    ],
+    [
+     "Elevation",
+     "125 m to 1959 m"
+    ],
+    [
+     "Physiography",
+     "About 78.5% Terai; Siwalik about 21.5 percent"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "4,821 km²",
+   "rivers": [
+    {
+     "name": "Mohana",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main river, in Kailali."
+    },
+    {
+     "name": "Khutiya",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main river, in Kailali."
+    },
+    {
+     "name": "Dodha",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Main river, in Kanchanpur."
+    },
+    {
+     "name": "Chaudhara",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Shyali",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Banhara",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Surmi",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Godavari",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Manohara",
+     "length": "",
+     "area": "",
+     "joins": "Mohana",
+     "at": ""
+    },
+    {
+     "name": "Shivaganga",
+     "length": "",
+     "area": "",
+     "joins": "Khutiya",
+     "at": ""
+    },
+    {
+     "name": "Godkhola-Karha nadi",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Kiran",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Small river system in the eastern sub-block, Banke district."
+    },
+    {
+     "name": "Jethan nala",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Small river system in the eastern sub-block, Banke district."
+    }
+   ],
+   "landmarks": [],
+   "stations": [],
+   "notes": [
+    "The atlas has no salient-features table or flow-line diagram for the Southern Blocks. These details come from its text (page 179)."
+   ]
+  },
+  {
+   "name": "Southern Block 2A",
+   "kind": "Southern Block",
+   "mainRiver": "Banganga, Tinau, Dano, Rohini, Mahao and Jharahi",
+   "atlasPages": {
+    "features": 179,
+    "flowLine": null,
+    "riverSystem": 193
+   },
+   "features": [
+    [
+     "Location",
+     "Between the West Rapti Basin and the Gandaki Basin, in Lumbini Province"
+    ],
+    [
+     "Drainage area",
+     "about 4,395 km² (up to Nepal-India Border), about 3.0% land of the country"
+    ],
+    [
+     "Elevation",
+     "79 m to 2268 m"
+    ],
+    [
+     "Physiography",
+     "About 69.4% Terai; Middle Mountain about 9.9% and Siwalik about 20.7%"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "4,395 km²",
+   "rivers": [
+    {
+     "name": "Banganga",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Mahabharat range."
+    },
+    {
+     "name": "Tinau",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Mahabharat range."
+    },
+    {
+     "name": "Dano",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    },
+    {
+     "name": "Rohini",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    },
+    {
+     "name": "Mahao",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    },
+    {
+     "name": "Jharahi",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    }
+   ],
+   "landmarks": [],
+   "stations": [],
+   "notes": [
+    "The text writes \"Rohini Mahao and Jharahi\" without a comma, so Rohini and Mahao may be one name."
+   ]
+  },
+  {
+   "name": "Southern Block 2B",
+   "kind": "Southern Block",
+   "mainRiver": "Lal Bakeya, Pasaha, Tilabe and Sirsiya",
+   "atlasPages": {
+    "features": 179,
+    "flowLine": null,
+    "riverSystem": 193
+   },
+   "features": [
+    [
+     "Location",
+     "Between the Gandaki Basin and the Bagmati Basin, in Madhesh and Bagmati Provinces"
+    ],
+    [
+     "Districts",
+     "Bara, Parsa, Makwanpur and Rautahat"
+    ],
+    [
+     "Drainage area",
+     "about 3,397 km² (up to Nepal-India Border), about 2.3% land of the country"
+    ],
+    [
+     "Elevation",
+     "70 meter to 2135 meter"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "3,397 km²",
+   "rivers": [
+    {
+     "name": "Lal Bakeya",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Mahabharat range."
+    },
+    {
+     "name": "Pasaha",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    },
+    {
+     "name": "Tilabe",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    },
+    {
+     "name": "Sirsiya",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Originates from the Chure hills."
+    }
+   ],
+   "landmarks": [],
+   "stations": [],
+   "notes": []
+  },
+  {
+   "name": "Southern Block 3",
+   "kind": "Southern Block",
+   "mainRiver": "Khando, Balan, Rato and Lakhandehi",
+   "atlasPages": {
+    "features": 179,
+    "flowLine": null,
+    "riverSystem": 205
+   },
+   "features": [
+    [
+     "Location",
+     "Between the Bagmati Basin and the Koshi Basin, in Madhesh Pradesh. The Kamala Basin splits it into two parts."
+    ],
+    [
+     "Districts",
+     "Sarlahi, Mahottari, Dhanusa, Siraha and Saptari"
+    ],
+    [
+     "Drainage area",
+     "about 4,425 km² (up to Nepal-India Border), about 3% land of the country"
+    ],
+    [
+     "Elevation",
+     "60 m to 964 m"
+    ],
+    [
+     "Physiography",
+     "About 81% Terai; Siwalik 19 %"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "4,425 km²",
+   "rivers": [
+    {
+     "name": "Khando",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Balan",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Rato",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Lakhandehi",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Jhim",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Bake",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Ratu",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Jaladh",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Gagan",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    }
+   ],
+   "landmarks": [],
+   "stations": [],
+   "notes": [
+    "The main rivers come from the atlas's River Basin of Nepal page (page 6)."
+   ]
+  },
+  {
+   "name": "Southern Block 4",
+   "kind": "Southern Block",
+   "mainRiver": "Budhi, Lohandra, Chisang, Bakraha, Ratuwa, Kamal and Biring",
+   "atlasPages": {
+    "features": 179,
+    "flowLine": null,
+    "riverSystem": 217
+   },
+   "features": [
+    [
+     "Location",
+     "Between the Koshi Basin and the Mechi Basin, in Koshi Province. The Kankai Basin splits it into two parts."
+    ],
+    [
+     "Districts",
+     "Sunsari, Morang, Ilam, Jhapa, Panchthar and Dhankuta"
+    ],
+    [
+     "Drainage area",
+     "about 3,978 km² (up to Nepal-India Border), about 2.7 % land of the country"
+    ],
+    [
+     "Elevation",
+     "60 meter to 2410 meter"
+    ],
+    [
+     "Physiography",
+     "About 81.4 % Terai; Middle Mountain about 7.5% and Siwalik about 11.1%"
+    ]
+   ],
+   "subBasins": [],
+   "totalArea": "3,978 km²",
+   "rivers": [
+    {
+     "name": "Budhi",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Lohandra",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Chisang",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Bakraha",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Ratuwa",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Kamal",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Biring",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": ""
+    },
+    {
+     "name": "Sunsari",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    },
+    {
+     "name": "Kesaula",
+     "length": "",
+     "area": "",
+     "joins": "",
+     "at": "",
+     "note": "Named on the River System map."
+    }
+   ],
+   "landmarks": [],
+   "stations": [],
+   "notes": [
+    "The text writes the districts as \"SunsintoMorang\"; read here as Sunsari and Morang."
+   ]
+  }
+ ]
+}

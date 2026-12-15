@@ -20,17 +20,19 @@ for (const file of files) {
 
   test(`${file}: every record is used, unchanged`, () => {
     assert.deepEqual(parsed.problems, [])
-    assert.deepEqual(parsed.projects.map(({ key: _k, file: _f, ...record }) => record), raw)
+    assert.deepEqual(parsed.projects.map(({ key: _k, file: _f, fileProvince: _p, ...record }) => record), raw)
   })
 
   test(`${file}: every branch total matches the raw records`, () => {
     const tree = buildTree(parsed.projects)
+    assert.deepEqual(tree.map((b) => b.name), [parsed.province], 'one province per file')
     assert.equal(tree.reduce((sum, b) => sum + b.count, 0), raw.length)
     for (const branch of allBranches(tree)) {
-      const [basin, subBasin, river] = JSON.parse(branch.key)
+      const [province, basin, subBasin, river] = JSON.parse(branch.key)
+      assert.equal(province, parsed.province, branch.key)
       const members = raw.filter(
         (r) =>
-          r.basin === basin &&
+          (basin === undefined || r.basin === basin) &&
           (subBasin === undefined || r.subBasin === subBasin) &&
           (river === undefined || r.river === river),
       )
@@ -42,15 +44,28 @@ for (const file of files) {
 
 const sample = read(files[0]).projects
 
-test('two province files share basins without clashing ids, and repeats are reported', () => {
-  const a = parseProvince('a-projects.json', { projects: sample.slice(0, 3) })
+test('two files of one province share basins without clashing ids, and repeats are reported', () => {
+  const a = parseProvince('a-projects.json', { province: 'Koshi', projects: sample.slice(0, 3) })
   const b = parseProvince('b-projects.json', {
+    province: 'Koshi',
     projects: [sample[0], { ...sample[1], id: 2, project: 'Somewhere else' }],
   })
   const all = [...a.projects, ...b.projects]
   assert.equal(new Set(all.map((p) => p.key)).size, 5)
   assert.equal(buildTree(all)[0].count, 5)
   assert.deepEqual(findCrossFileRepeats(all).map((p) => p.key), [`b-projects.json:${sample[0].id}`])
+})
+
+test('provinces come from the file, are the first level, and can be filtered', () => {
+  const koshi = parseProvince('koshi-projects.json', { province: 'Koshi', projects: sample.slice(0, 2) })
+  // A record's own province can name two; the file decides where it is listed.
+  const bagmati = parseProvince('bagmati-projects.json', {
+    province: 'Bagmati',
+    projects: [{ ...sample[2], id: 1, province: 'Koshi; Bagmati' }],
+  })
+  const all = [...koshi.projects, ...bagmati.projects]
+  assert.deepEqual(buildTree(all).map((b) => [b.name, b.count]), [['Koshi', 2], ['Bagmati', 1]])
+  assert.deepEqual(applyFilters(all, { ...NO_FILTERS, province: 'Bagmati' }), bagmati.projects)
 })
 
 test('unusable records are reported, not repaired', () => {
@@ -85,9 +100,9 @@ test('companies: role follows the category, and search finds them', () => {
 test('filters: unticked categories and "more than" capacity', () => {
   const { projects } = parseProvince('x-projects.json', { projects: sample })
   assert.deepEqual(applyFilters(projects, NO_FILTERS), projects)
-  const noOperation = applyFilters(projects, { hiddenCategories: ['Operation'], minMw: 0 })
+  const noOperation = applyFilters(projects, { ...NO_FILTERS, hiddenCategories: ['Operation'] })
   assert.equal(noOperation.length, sample.filter((r) => r.category !== 'Operation').length)
-  const over5 = applyFilters(projects, { hiddenCategories: [], minMw: 5 })
+  const over5 = applyFilters(projects, { ...NO_FILTERS, minMw: 5 })
   assert.equal(over5.length, sample.filter((r) => r.mw > 5).length)
   assert.ok(over5.every((p) => p.mw !== 5), 'exactly 5 MW is not "more than 5 MW"')
 })

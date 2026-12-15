@@ -1,0 +1,17 @@
+/* Page footer: one quiet line under the map; wraps on phones. */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 24px;
+  padding: 10px var(--gutter);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  background: var(--card);
+  border-top: 1px solid var(--line);
+}
+.site-footer-note { font-weight: 600; color: var(--ink); }
+
+@media (max-width: 899px) {
+  .site-footer { flex-direction: column; align-items: center; text-align: center; }
+}
