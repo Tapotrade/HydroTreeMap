@@ -135,8 +135,53 @@
 .sheet-tab:hover { border-color: var(--brand); }
 .sheet-tab[aria-pressed='true'] { font-weight: 600; color: #fff; background: var(--brand-button); border-color: var(--brand-button); }
 .sheet-tab[aria-pressed='true'] span { color: #fff; }
-.sheet-frame { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: #fff; cursor: zoom-in; }
-.sheet-frame img { display: block; width: 100%; height: auto; }
+/* The page zooms inside a fixed window the shape of the page; the window scrolls when zoomed. */
+.sheet-viewer { position: relative; }
+.sheet-frame {
+  aspect-ratio: 2381 / 1683;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  cursor: zoom-in;
+}
+.sheet-frame[data-zoomed='false'] { overflow: hidden; }
+.sheet-frame[data-zoomed='true'] { cursor: grab; }
+.sheet-frame[data-dragging='true'] { cursor: grabbing; user-select: none; }
+.sheet-frame img { display: block; max-width: none; height: auto; }
+.sheet-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  background: rgb(255 255 255 / 0.94);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  box-shadow: var(--shadow);
+}
+.sheet-zoom button {
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-radius: 99px;
+  transition: background-color 0.15s ease, transform 0.08s ease;
+}
+@media (hover: hover) {
+  .sheet-zoom button:hover:not(:disabled) { background: var(--brand-soft); color: var(--brand-strong); }
+}
+.sheet-zoom button:active:not(:disabled) { transform: scale(0.9); }
+.sheet-zoom button:disabled { color: var(--ink-faint); cursor: default; }
+.sheet-zoom .sheet-zoom-reset { font-size: 0.82rem; font-weight: 600; }
+.sheet-zoom output { min-width: 44px; text-align: center; font-size: 0.82rem; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
 .atlas-sheets figcaption {
   display: flex;
   flex-wrap: wrap;
