@@ -78,6 +78,14 @@ A project can name the company behind it:
 - **Done so far: all of Koshi**, 107 of 329 projects. Most of the rest are survey licences and applications, which are rarely online. Projects with a survey licence already show its promoter.
 - Searching for a company name finds its projects.
 
+## Madhesh project data
+
+`data/madhesh-projects.json` contains 34 projects (343.27 MW) transcribed from the user-provided `2. MADHESH-projects.csv`. The CSV includes 10 operating, 3 construction, 15 survey-license, 3 construction-application and 3 survey-application projects. Solar and cogeneration records are grouped under **Non-river energy** rather than assigned an unsupported watershed. River projects retain their named rivers and basins. The CSV does not include company or survey-licence details, so none have been inferred or added.
+
+## Bagmati project data
+
+`data/bagmati-projects.json` contains 318 projects (10,138.793 MW) transcribed from the user-provided `3 .BAGMATI-projects.csv`: 69 operating, 76 construction, 61 survey-license, 6 construction-application and 106 survey-application projects. Solar projects are grouped under **Non-river energy**. Basin assignments use the CSV river and district fields; 17 projects with unclear sub-basins are marked **Sub-basin unverified**. Sixteen entries match projects in Koshi and two match projects in Madhesh, so the app will report cross-file repeats. The CSV does not include company or survey-licence details, so none have been inferred or added.
+
 ## River Basin Atlas page
 
 The **River Basin Atlas** button in the header opens a second page (`#atlas`, or `#atlas/koshi` for one basin). It shows Nepal's 10 river basins and 4 Southern Blocks from the *River Basin Atlas of Nepal* (WECS): each basin's salient features, its rivers and tributaries as a tree (length, catchment area and where each joins), sub-basins and gauging stations.
@@ -88,6 +96,10 @@ The **River Basin Atlas** button in the header opens a second page (`#atlas`, or
 - **Not yet linked to the project map.** River names in the atlas and in the project files are spelled differently (`Sunkoshi` / `Sun Koshi`), so nothing is matched automatically.
 - **West Rapti and the Southern Blocks** have no flow line diagram in the atlas, so their rivers come from the text and maps, mostly without lengths or areas.
 - The page loads separately, so the project map does not download it.
+
+## Electricity Learning Guide
+
+The **Electricity guide** button beside the River Basin Atlas opens `#electricity`. It uses a selectable sketch to explain the path from hydropower intake, turbine and generator through transformers, transmission, substations and local distribution to a home. Additional sections cover hydropower plant types and a power estimate, project-to-grid milestones, Nepal's example voltage levels, seasonal supply, and Nepal-India trade concepts such as schedules, border metering and transfer capability. Nepal-specific context is paraphrased from the user-provided *Nepal Hydro Grid India Trading Sketch Manual*. Its line status, capacities, prices, rules and market procedures are time-sensitive; the guide does not present them as current data. The guide is introductory and is not a wiring, engineering or maintenance manual.
 
 ## Where things are
 

@@ -1,4 +1,5 @@
 import { parseProvince } from './parseProvince.ts'
+import { allProvinces } from '../config/provinces.ts'
 import type { ProvinceData } from './types.ts'
 
 /**
@@ -38,5 +39,11 @@ export async function loadProvinces(): Promise<LoadResult> {
       result.failures.push(`${files[i].file} could not be loaded: ${reason}`)
     }
   })
+  const provinceOrder = new Map(
+    allProvinces(result.provinces.map(({ province }) => province)).map((name, index) => [name, index]),
+  )
+  result.provinces.sort(
+    (a, b) => (provinceOrder.get(a.province) ?? 0) - (provinceOrder.get(b.province) ?? 0),
+  )
   return result
 }

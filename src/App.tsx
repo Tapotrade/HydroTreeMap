@@ -5,6 +5,8 @@ import { loadProvinces, type LoadResult } from './lib/loadProvinces.ts'
 
 /** Loaded only when opened, so the project map does not download the atlas. */
 const AtlasPage = lazy(() => import('./components/AtlasPage.tsx'))
+/** Loaded only when opened, so the project map does not download the learning guide. */
+const ElectricityPage = lazy(() => import('./components/ElectricityPage.tsx'))
 
 export function App() {
   const hash = useHash()
@@ -12,6 +14,13 @@ export function App() {
     return (
       <Suspense fallback={<p className="page-message">Loading the atlas…</p>}>
         <AtlasPage slug={hash.slice('atlas/'.length)} />
+      </Suspense>
+    )
+  }
+  if (hash === 'electricity' || hash.startsWith('electricity/')) {
+    return (
+      <Suspense fallback={<p className="page-message">Loading the electricity guide…</p>}>
+        <ElectricityPage slug={hash.slice('electricity/'.length)} />
       </Suspense>
     )
   }

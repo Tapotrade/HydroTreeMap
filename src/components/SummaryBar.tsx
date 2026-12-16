@@ -35,7 +35,10 @@ export function SummaryBar({ provinces, sources, shown, allCount }: Props) {
         </div>
       </dl>
       {sources.length > 0 && <p className="source">Source: {sources.join('; ')}</p>}
-      <a className="header-link" href="#atlas">River Basin Atlas</a>
+      <nav className="header-actions" aria-label="Explore more">
+        <a className="header-link header-link-secondary" href="#electricity">Electricity guide</a>
+        <a className="header-link" href="#atlas">River Basin Atlas</a>
+      </nav>
     </header>
   )
 }

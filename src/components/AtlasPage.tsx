@@ -29,7 +29,10 @@ export default function AtlasPage({ slug }: { slug: string }) {
           <h1>River Basin Atlas of Nepal</h1>
           <p>{atlas.basins.length} basins and blocks · {riverCount} rivers · {atlas.source.publisher}</p>
         </div>
-        <a className="header-link" href="#">← Back to project map</a>
+        <nav className="header-actions" aria-label="Explore more">
+          <a className="header-link header-link-secondary" href="#electricity">Electricity guide</a>
+          <a className="header-link" href="#">← Back to project map</a>
+        </nav>
       </header>
 
       <div className="atlas-body">

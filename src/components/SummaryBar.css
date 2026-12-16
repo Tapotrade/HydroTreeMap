@@ -21,13 +21,13 @@
 }
 .source { margin-left: auto; text-align: right; }
 
-/* Link to the River Basin Atlas page; also used there for the way back. */
+/* Links to the atlas and learning guide; also used on those pages for navigation. */
+.header-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
 .header-link {
   display: inline-flex;
   align-items: center;
   height: var(--control-h);
   padding: 0 14px;
-  margin-left: auto;
   font-weight: 600;
   color: #fff;
   text-decoration: none;
@@ -36,7 +36,9 @@
   border-radius: var(--radius);
 }
 .header-link:hover { background: var(--brand-strong); }
-.source + .header-link { margin-left: 0; }
+.header-link-secondary { color: var(--brand-strong); background: var(--brand-soft); }
+.header-link-secondary:hover { color: #fff; background: var(--brand-strong); }
+.source + .header-actions { margin-left: 0; }
 
 @media (max-width: 899px) {
   .summary { gap: 8px 24px; padding-block: 10px; }
@@ -45,5 +47,5 @@
   .totals { gap: 24px; }
   .totals dd { font-size: 1.25rem; }
   .source { width: 100%; margin: 0; text-align: left; }
-  .header-link { margin-left: 0; }
+  .header-actions { margin-left: 0; }
 }

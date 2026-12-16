@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { allProvinces } from '../src/config/provinces.ts'
 import { allBranches, buildTree, isUnverified } from '../src/lib/buildTree.ts'
 import { applyFilters, NO_FILTERS } from '../src/lib/filters.ts'
 import { findCrossFileRepeats, parseProvince } from '../src/lib/parseProvince.ts'
@@ -13,6 +14,14 @@ const read = (file: string): { projects: ProjectRecord[] } =>
   JSON.parse(readFileSync(new URL(file, DATA), 'utf8'))
 /** Adds MW as whole kW, so the expected sums carry no floating-point error. */
 const kw = (records: { mw: number }[]) => records.reduce((sum, r) => sum + Math.round(r.mw * 1000), 0)
+
+test('province order is stable regardless of file discovery order', () => {
+  assert.deepEqual(allProvinces(['Bagmati', 'Madhesh', 'Koshi']).slice(0, 3), [
+    'Koshi',
+    'Madhesh',
+    'Bagmati',
+  ])
+})
 
 for (const file of files) {
   const raw = read(file).projects
@@ -42,7 +51,7 @@ for (const file of files) {
   })
 }
 
-const sample = read(files[0]).projects
+const sample = read('koshi-projects.json').projects
 
 test('two files of one province share basins without clashing ids, and repeats are reported', () => {
   const a = parseProvince('a-projects.json', { province: 'Koshi', projects: sample.slice(0, 3) })
